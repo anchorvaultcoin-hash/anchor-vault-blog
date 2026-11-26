@@ -2,30 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/ru/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/zh/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-zh.html</loc>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-en.html</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-en.html</loc>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-zh.html</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -37,25 +37,49 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya-en.html</loc>
-    <lastmod>2026-08-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya.html</loc>
     <lastmod>2026-08-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/uyazvimost-coldcard-sid-frazy-generirovalis-ne-zh.html</loc>
-    <lastmod>2026-08-05</lastmod>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya-en.html</loc>
+    <lastmod>2026-08-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/odin-izolirovannyy-klyuch-zh.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/odin-izolirovannyy-klyuch-en.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/odin-izolirovannyy-klyuch.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya-zh.html</loc>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/uyazvimost-coldcard-sid-frazy-generirovalis-ne-en.html</loc>
+    <lastmod>2026-08-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/uyazvimost-coldcard-sid-frazy-generirovalis-ne-zh.html</loc>
     <lastmod>2026-08-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -67,13 +91,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya-zh.html</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu-zh.html</loc>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu.html</loc>
     <lastmod>2026-08-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -85,13 +103,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu.html</loc>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu-zh.html</loc>
     <lastmod>2026-08-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-zh.html</loc>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili.html</loc>
     <lastmod>2026-08-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -103,14 +121,8 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili.html</loc>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-zh.html</loc>
     <lastmod>2026-08-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne-zh.html</loc>
-    <lastmod>2026-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -121,13 +133,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne.html</loc>
-    <lastmod>2026-08-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/krah-multipodpisi-pochemu-2026-god-stal-godom-zh.html</loc>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne-zh.html</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -139,13 +145,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/krah-multipodpisi-pochemu-2026-god-stal-godom.html</loc>
-    <lastmod>2026-08-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/3600.html</loc>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/krah-multipodpisi-pochemu-2026-god-stal-godom-zh.html</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -157,13 +157,37 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/3600.html</loc>
+    <lastmod>2026-08-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/multipodpis-ne-spasla-kak-36-millionov-utekli-iz.html</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/propala-kripta-bez-krazhi-sid-frazy-chto-takoe-zh.html</loc>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne.html</loc>
+    <lastmod>2026-08-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/krah-multipodpisi-pochemu-2026-god-stal-godom.html</loc>
+    <lastmod>2026-08-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu-zh.html</loc>
+    <lastmod>2026-07-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/poddelnoe-prilozhenie-koshelka-kak-moshenniki-zh.html</loc>
     <lastmod>2026-07-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -175,7 +199,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu-zh.html</loc>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/propala-kripta-bez-krazhi-sid-frazy-chto-takoe-zh.html</loc>
     <lastmod>2026-07-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -187,19 +211,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu.html</loc>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/otravlenie-adresa-en.html</loc>
     <lastmod>2026-07-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/propala-kripta-bez-krazhi-sid-frazy-chto-takoe.html</loc>
-    <lastmod>2026-07-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/poddelnoe-prilozhenie-koshelka-kak-moshenniki-zh.html</loc>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/otravlenie-adresa-zh.html</loc>
     <lastmod>2026-07-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -217,13 +235,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/otravlenie-adresa-zh.html</loc>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/propala-kripta-bez-krazhi-sid-frazy-chto-takoe.html</loc>
     <lastmod>2026-07-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/otravlenie-adresa-en.html</loc>
+    <loc>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu.html</loc>
     <lastmod>2026-07-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
