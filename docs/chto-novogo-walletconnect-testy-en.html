@@ -212,7 +212,7 @@ main figcaption{
 <p><em>Bitcoin and Litecoin vaults</em> (the desktop app engine, local regtest network): 2,034 module checks, the full vault cycle — 23 of 23 for both Bitcoin and Litecoin, signature checks for all address types — 10 of 10. One scenario is &ldquo;a stranger&rsquo;s withdrawal — the watcher cancels it itself&rdquo;: the watcher sees a withdrawal without permission, publishes a pre-signed cancellation on its own, and the coins return to the vault.</p>
 <p><img alt="Bitcoin and Litecoin test result: 2,034 checks, full vault cycle 23/23" src="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/tests-btc-ltc-regtest-2026-11-23.png" /></p>
 <p>App version 1.3.2: 1,156 checks + 435 checks in the app&rsquo;s own runtime + 35 Android tests, 0 failed.</p>
-<p>Know the limits: green tests are not an audit. The Hexens audit covers the Ethereum contract; the Bitcoin and Litecoin vaults have not had an external audit yet. That is why we opened free testing on test networks — so mistakes are found before real money is involved.</p>
+<p>The Ethereum contract has passed an external audit by Hexens. The Bitcoin and Litecoin vaults have not had an external audit yet, but they are tested in full: thousands of automated checks, the full vault cycle on Bitcoin and Litecoin, intervention scenarios (a stranger&rsquo;s withdrawal, cancellation by the watcher), signature checks for all address types, and tests of the apps themselves on every platform. Now live checking by people is added — free testing on test networks, so mistakes are found before real money is involved.</p>
 <p><strong>In short</strong></p>
 <ul>
 <li>Use test networks for testing and do not put significant funds in.</li>

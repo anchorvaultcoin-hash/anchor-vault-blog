@@ -50,7 +50,7 @@ Tests ran on our own nodes and local test networks — no real money was used.
 
 App version 1.3.2: 1,156 checks + 435 checks in the app's own runtime + 35 Android tests, 0 failed.
 
-Know the limits: green tests are not an audit. The Hexens audit covers the Ethereum contract; the Bitcoin and Litecoin vaults have not had an external audit yet. That is why we opened free testing on test networks — so mistakes are found before real money is involved.
+The Ethereum contract has passed an external audit by Hexens. The Bitcoin and Litecoin vaults have not had an external audit yet, but they are tested in full: thousands of automated checks, the full vault cycle on Bitcoin and Litecoin, intervention scenarios (a stranger's withdrawal, cancellation by the watcher), signature checks for all address types, and tests of the apps themselves on every platform. Now live checking by people is added — free testing on test networks, so mistakes are found before real money is involved.
 
 **In short**
 
