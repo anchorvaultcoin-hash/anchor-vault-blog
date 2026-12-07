@@ -205,6 +205,14 @@ main figcaption{
 <li>The web dashboard in Russian, English and Chinese.</li>
 <li>Video reviews in Russian and English.</li>
 </ul>
+<p><strong>How we tested</strong></p>
+<p>Tests ran on our own nodes and local test networks — no real money was used.</p>
+<p><em>Ethereum contract</em> (<code>forge test</code>, Foundry): 370 tests in 7 suites, 0 failed. They include attack checks: replaying someone else&rsquo;s signature, a bad signature, paying the welcome bonus twice. Separately, 5 invariants are checked with random calls (128,000 calls each), and none was violated. The main one is solvency: the contract balance is always at least what it owes to users.</p>
+<p><img alt="forge test result: 370 tests passed, 0 failed" src="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/tests-ethereum-forge-2026-11-23.png" /></p>
+<p><em>Bitcoin and Litecoin vaults</em> (the desktop app engine, local regtest network): 2,034 module checks, the full vault cycle — 23 of 23 for both Bitcoin and Litecoin, signature checks for all address types — 10 of 10. One scenario is &ldquo;a stranger&rsquo;s withdrawal — the watcher cancels it itself&rdquo;: the watcher sees a withdrawal without permission, publishes a pre-signed cancellation on its own, and the coins return to the vault.</p>
+<p><img alt="Bitcoin and Litecoin test result: 2,034 checks, full vault cycle 23/23" src="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/tests-btc-ltc-regtest-2026-11-23.png" /></p>
+<p>App version 1.3.2: 1,156 checks + 435 checks in the app&rsquo;s own runtime + 35 Android tests, 0 failed.</p>
+<p>Know the limits: green tests are not an audit. The Hexens audit covers the Ethereum contract; the Bitcoin and Litecoin vaults have not had an external audit yet. That is why we opened free testing on test networks — so mistakes are found before real money is involved.</p>
 <p><strong>In short</strong></p>
 <ul>
 <li>Use test networks for testing and do not put significant funds in.</li>
