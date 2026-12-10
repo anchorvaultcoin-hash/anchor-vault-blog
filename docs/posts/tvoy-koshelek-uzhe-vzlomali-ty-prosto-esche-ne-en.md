@@ -1,5 +1,5 @@
 ---
-title: Your wallet’s already been compromised. You just don’t know it yet.
+title: If your wallet phrase is stolen: how to keep your money safe
 description: Humanity Protocol, Coldcard, Drift Protocol. $9.5 billion in losses over six months. And not a single code exploit — only people.
 date: 2026-08-01
 lang: en

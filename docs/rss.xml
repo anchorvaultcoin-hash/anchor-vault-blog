@@ -150,13 +150,13 @@
     <description>Самая опасная ситуация в обычном криптокошельке проста: если злоумышленник получил доступ к приватному ключу или seed-фразе, он может получить контроль над</description>
   </item>
   <item>
-    <title>Your wallet’s already been compromised. You just don’t know it yet.</title>
+    <title>If your wallet phrase is stolen: how to keep your money safe</title>
     <link>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne-en.html</link>
     <guid>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne-en.html</guid>
     <description>Humanity Protocol, Coldcard, Drift Protocol. $9.5 billion in losses over six months. And not a single code exploit — only people.</description>
   </item>
   <item>
-    <title>你的钱包已经被盗了，只是你还不知道而已。</title>
+    <title>如果钱包助记词被盗：如何保住资金</title>
     <link>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne-zh.html</link>
     <guid>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne-zh.html</guid>
     <description>Humanity Protocol、Coldcard、Drift Protocol。半年损失95亿美元。代码一次都没被攻破——问题全在人。</description>
@@ -198,7 +198,7 @@
     <description>У них было шесть ключей вместо одного. Это должно было защитить. Разбираем, почему не защитило.</description>
   </item>
   <item>
-    <title>Твой кошелёк уже взломали. Ты просто ещё не знаешь.</title>
+    <title>Если украдут фразу от кошелька: как сохранить деньги</title>
     <link>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne.html</link>
     <guid>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne.html</guid>
     <description>Humanity Protocol, Coldcard, Drift Protocol. $9,5 млрд ущерба за полгода. И ни одного взлома кода — только люди.</description>

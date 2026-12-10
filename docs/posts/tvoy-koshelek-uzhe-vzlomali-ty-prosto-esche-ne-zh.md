@@ -1,5 +1,5 @@
 ---
-title: 你的钱包已经被盗了，只是你还不知道而已。
+title: 如果钱包助记词被盗：如何保住资金
 description: Humanity Protocol、Coldcard、Drift Protocol。半年损失95亿美元。代码一次都没被攻破——问题全在人。
 date: 2026-08-01
 lang: zh

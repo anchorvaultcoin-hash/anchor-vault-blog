@@ -1,5 +1,5 @@
 ---
-title: Твой кошелёк уже взломали. Ты просто ещё не знаешь.
+title: Если украдут фразу от кошелька: как сохранить деньги
 description: Humanity Protocol, Coldcard, Drift Protocol. $9,5 млрд ущерба за полгода. И ни одного взлома кода — только люди.
 date: 2026-08-01
 lang: ru
@@ -7,7 +7,7 @@ slug: tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne
 group: tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne
 ---
 
-Ты думаешь, что в безопасности?
+Одной фразы от кошелька мало, чтобы деньги были в безопасности.
 
 ![Хакеры поняли: взламывать людей выгоднее, чем взламывать код](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne.jpg)
 *Хакеры поняли: взламывать людей выгоднее, чем взламывать код*
