@@ -355,9 +355,9 @@ SHARE_LABELS = {
     "zh": {"copy": "复制链接", "copied": "已复制"},
 }
 UI = {
-    "ru": {"blog": "Блог", "about": "О сервисе", "back": "← Все статьи", "guide": "Как пользоваться", "open": "Открыть пульт"},
-    "en": {"blog": "Blog", "about": "About", "back": "← All articles", "guide": "How it works", "open": "Open panel"},
-    "zh": {"blog": "博客", "about": "关于我们", "back": "← 所有文章", "guide": "使用指南", "open": "打开控制台"},
+    "ru": {"blog": "Блог", "about": "О сервисе", "back": "← Все статьи", "guide": "Как пользоваться", "open": "Открыть пульт", "readx": "Читать в X", "tgch": "Telegram-канал", "about_t": "AnchorVaultCoin — некастодиальный сейф для Ethereum, Bitcoin и Litecoin: каждая операция подтверждается отдельным ключом.", "more": "Подробнее"},
+    "en": {"blog": "Blog", "about": "About", "back": "← All articles", "guide": "How it works", "open": "Open panel", "readx": "Follow on X", "tgch": "Telegram channel", "about_t": "AnchorVaultCoin is a non-custodial vault for Ethereum, Bitcoin and Litecoin: every operation is confirmed with a separate key.", "more": "Learn more"},
+    "zh": {"blog": "博客", "about": "关于我们", "back": "← 所有文章", "guide": "使用指南", "open": "打开控制台", "readx": "关注 X", "tgch": "Telegram 频道", "about_t": "AnchorVaultCoin 是用于以太坊、比特币和莱特币的非托管保险库：每项操作都需独立密钥确认。", "more": "了解更多"},
 }
 
 # Статья-гайд "как пользоваться" — по одной на каждый язык, все три уже
@@ -415,8 +415,8 @@ def page(title, description, canonical, body, lang="ru", jsonld="", lang_switch=
 <footer class="bottom"><div class="wrap">
   <div>© {datetime.now().year} {SITE_NAME}<span id="vc"><span id="vcn"></span></span></div>
   <div class="soc-row">
-    <a class="soc-btn" href="https://x.com/Anchorvaultcoin">{IC_X}<span>Читать в X</span></a>
-    <a class="soc-btn" href="https://t.me/AnchorVaultCoin">{IC_TG}<span>Telegram-канал</span></a>
+    <a class="soc-btn" href="https://x.com/Anchorvaultcoin">{IC_X}<span>{ui["readx"]}</span></a>
+    <a class="soc-btn" href="https://t.me/AnchorVaultCoin">{IC_TG}<span>{ui["tgch"]}</span></a>
   </div>
 </div></footer>
 {COUNTER_JS}
@@ -588,9 +588,8 @@ def main():
 </div>
 
 <hr>
-<p class="meta">AnchorVaultCoin — сервис хранения и переводов криптовалюты,
-где каждая операция подтверждается двумя отдельными ключами.
-<a href="{SITE_URL}/">Подробнее</a>.</p>'''
+<p class="meta">{UI.get(lang, UI["ru"])["about_t"]}
+<a href="{SITE_URL}/{'' if lang=='ru' else '?lang='+lang}">{UI.get(lang, UI["ru"])["more"]}</a>.</p>'''
 
         with open(os.path.join(OUT_DIR, f"{slug}.html"), "w", encoding="utf-8") as f:
             f.write(page(f"{title} — {SITE_NAME}", desc, url, article, lang, jsonld, lang_switch, hreflang_tags))

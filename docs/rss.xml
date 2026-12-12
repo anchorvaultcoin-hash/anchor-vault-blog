@@ -4,7 +4,7 @@
   <link>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/</link>
   <description>Разборы реальных краж, простые объяснения и практические советы о том, как не потерять свои монеты.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 12 Dec 2026 04:00:43 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 04:10:33 +0000</lastBuildDate>
   <item>
     <title>How to Use a Crypto Safe: 3 Addresses and Three Levels of Protection</title>
     <link>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-en.html</link>
@@ -114,6 +114,12 @@
     <description>Coldcard признал: часть сид-фраз создавалась предсказуемо, а не случайно — из-за этого больше $89 млн ушло со счетов, где всё было сделано правильно.</description>
   </item>
   <item>
+    <title>轻松一点：持有大额加密资产时，备用地址最好单独保管。</title>
+    <link>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu-zh.html</link>
+    <guid>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu-zh.html</guid>
+    <description>做到完全隔离，万一主钱包被攻破，你就得被迫：</description>
+  </item>
+  <item>
     <title>А теперь немного с юмором. Когда держишь крупную сумму в крипте, резервный адрес лучше хранить отдельно.</title>
     <link>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu.html</link>
     <guid>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu.html</guid>
@@ -124,12 +130,6 @@
     <link>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu-en.html</link>
     <guid>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu-en.html</guid>
     <description>So separate that if your primary wallet is compromised, you&#x27;d have to:</description>
-  </item>
-  <item>
-    <title>А теперь немного с юмором. Если держишь крупную сумму в крипте, резервный адрес лучше хранить отдельно.</title>
-    <link>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu-zh.html</link>
-    <guid>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu-zh.html</guid>
-    <description>做到完全隔离，万一主钱包被攻破，你就得被迫：</description>
   </item>
   <item>
     <title>Что произойдёт, если украли приватный ключ или seed-фразу? Разбираем защиту AnchorVaultCoin</title>
@@ -204,7 +204,7 @@
     <description>И как некастодиальные хранилища меняют правила игры</description>
   </item>
   <item>
-    <title>没有泄露助记词，加密货币却消失了：什么是授权钓鱼（approval-фишинг）</title>
+    <title>没有泄露助记词，加密货币却消失了：什么是授权钓鱼（approval 钓鱼）</title>
     <link>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/propala-kripta-bez-krazhi-sid-frazy-chto-takoe-zh.html</link>
     <guid>https://anchorvaultcoin-hash.github.io/anchor-vault-blog/propala-kripta-bez-krazhi-sid-frazy-chto-takoe-zh.html</guid>
     <description>如果你发现钱不见了，而助记词从未给任何人看过——别急着认为这是漏洞或错误。</description>
