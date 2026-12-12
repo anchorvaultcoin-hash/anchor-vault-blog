@@ -1,237 +1,106 @@
 ---
-title: How to Use AnchorVaultCoin: A Step-by-Step Guide for Beginners
-
-AnchorVaultCoin (ANCR) is a stablecoin designed to hold a 1:1 peg with the US dollar. If you're new to crypto, this guide will walk you through everything you need to know — from setting up a wallet to making your first transaction.
-
-## 1. Set Up a Wallet
-
-Before you can hold or use ANCR, you'll need a compatible wallet. Most users go with a software wallet like MetaMask or Trust Wallet, but hardware wallets (Ledger, Trezor) offer stronger security for larger amounts.
-
-1. Download and install your chosen wallet.
-2. Create a new wallet and write down your seed phrase. Store it somewhere safe — offline, ideally. Anyone with access to that phrase controls your funds.
-3. Add the AnchorVaultCoin network to your wallet if it's not already listed. You'll need the network RPC details, which are available on the official AnchorVaultCoin website.
-
-## 2. Buy ANCR
-
-Once your wallet is set up, you can purchase ANCR on supported exchanges. The process is the same as buying any other crypto:
-
-1. Create an account on an exchange that lists ANCR (check the official site for current listings).
-2. Complete identity verification if required.
-3. Deposit funds — either fiat currency or another crypto like USDC or USDT.
-4. Place a buy order for ANCR and confirm the transaction.
-
-## 3. Receive ANCR
-
-If someone is sending you ANCR, they'll need your wallet address. Here's how to share it:
-
-1. Open your wallet and select ANCR.
-2. Tap "Receive" to display your address (or QR code).
-3. Copy the address and share it with the sender. Double-check that you're sharing the correct address — a typo means lost funds.
-
-## 4. Send ANCR
-
-Sending ANCR is straightforward:
-
-1. Open your wallet and select ANCR.
-2. Tap "Send" and enter the recipient's address.
-3. Enter the amount and review the network fee.
-4. Confirm the transaction. It should process within a few minutes.
-
-## 5. Store ANCR Safely
-
-Security is the most important part of handling any crypto. A few rules to live by:
-
-- **Never share your seed phrase** with anyone. No legitimate service will ever ask for it.
-- **Use a hardware wallet** for significant amounts. Keeping large balances on an exchange or hot wallet is risky.
-- **Verify addresses** before sending. Malware can swap a copied address for one controlled by an attacker.
-- **Beware of phishing sites.** Always double-check the URL before entering your wallet credentials.
-
-## 6. Monitor Your Balance
-
-You can track your ANCR balance directly in your wallet, or use a block explorer to view transaction history. The block explorer is also useful for verifying that a transaction was confirmed.
-
-## Final Thoughts
-
-AnchorVaultCoin is designed to be simple: a stable, reliable store of value backed 1:1 by the US dollar. But "simple" doesn't mean "careless." Take the time to secure your wallet properly, and always double-check before you send. The habits you build now will serve you well as you explore the broader crypto ecosystem.
-description: In plain terms — how to set up a vault, deposit and withdraw crypto, and what to do if you lose access to your keys.
+title: How to Use AnchorVaultCoin: Create a Vault, Deposit, Withdraw and What to Do If You Lose Your Keys
+description: Step-by-step AnchorVaultCoin guide: how to create a vault, deposit and withdraw, and what to do if you lose your keys — panic withdrawal, emergency address and theft protection.
 date: 2026-08-02
 lang: en
 slug: kak-polzovatsya-anchorvaultcoin-poshagovaya-en
 group: kak-polzovatsya-anchorvaultcoin-poshagovaya
 ---
 
-If you've ever worried about losing access to your crypto — a lost phone, a stolen seed phrase, or just a simple mistake — this guide is for you. AnchorVaultCoin is a new kind of non-custodial wallet: your money stays yours at all times, but withdrawing it requires not one, but two independent confirmations. Let's walk through how it actually works, step by step.
+If you have ever worried about losing access to your crypto — a lost phone, a stolen seed phrase or a simple mistake — this guide is for you. AnchorVaultCoin is a non-custodial vault: your money always stays yours, but a withdrawal needs two independent confirmations instead of one. Let's go through it step by step.
 
-![How to Use AnchorVaultCoin
+**Contents**
 
-This guide walks you through the basics of using AnchorVaultCoin (ANCR) — from setting up a wallet to making your first transaction.
+1. [AnchorVaultCoin in plain words](#what-is)
+2. [How to create a vault — step by step](#create)
+3. [How to withdraw](#withdraw)
+4. [What to do if you lose your keys](#lost-keys)
+5. [Vault levels and fees](#levels)
+6. [Independent audit](#audit)
+7. [FAQ](#faq)
 
-## What You'll Need
+![How to use AnchorVaultCoin](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/kak-polzovatsya-anchorvaultcoin-poshagovaya.jpg)
+*How to use AnchorVaultCoin*
 
-Before you get started, make sure you have:
+## AnchorVaultCoin in plain words {#what-is}
 
-- A compatible wallet (see below)
-- A small amount of ANCR to cover transaction fees
-- A secure place to store your seed phrase
+A regular crypto wallet works like this: one key (the seed phrase) gives full control over the money. Steal the phrase and you steal everything. This is the main cause of most crypto thefts.
 
-## Step 1: Set Up a Wallet
+AnchorVaultCoin works differently. Your funds sit in a personal "vault" inside a smart contract, and every operation — withdrawal, transfer, settings change — needs a signature from a separate authorization key that is not your wallet. Even if your seed phrase leaks, an attacker cannot withdraw to their own address: they simply do not have the second key.
 
-AnchorVaultCoin is supported by standard crypto wallets that handle ERC-20 tokens. Here's how to get going:
+## How to create a vault — step by step {#create}
 
-1. Download a wallet like MetaMask or Trust Wallet.
-2. Create a new wallet and back up your seed phrase. Write it down on paper and keep it offline — never share it with anyone.
-3. Once your wallet is set up, add the ANCR token manually. You'll need the contract address, which you can find on the official AnchorVaultCoin website or in the project's documentation.
+1. **Connect your wallet** — MetaMask or similar, as with any DeFi service.
+2. **Open a new vault.** Choose a level: SAFE, VAULT or FORTRESS — they differ in fee and time lock (see [below](#levels)).
+3. **Set an emergency (backup) address.** Funds go there in the worst case. It can only be changed after a 7-day delay, which protects against a silent swap.
+4. **Deposit funds.** ERC-20 tokens added to the contract are supported: USDT, USDC, WETH, DAI, ANCR and others.
 
-## Step 2: Get ANCR
+## How to withdraw {#withdraw}
 
-You can acquire AnchorVaultCoin in a couple of ways:
+A regular withdrawal is signed with the main authorization key (Main) — an everyday operation with the minimum 0.5% fee. You can also hand a vault to another address: by quick transfer (immediately; the recipient must have set their own emergency address) or by secure transfer — the recipient confirms it within 48 hours, otherwise the funds can be reclaimed.
 
-- **Purchase on an exchange** — if ANCR is listed on a centralized or decentralized exchange, buy it there and withdraw it to your wallet.
-- **Receive from someone** — have another user send ANCR directly to your wallet address.
+## What to do if you lose your keys {#lost-keys}
 
-## Step 3: Make a Transaction
+This is the most common fear among crypto users — and the emergency exit was built exactly for it.
 
-Sending ANCR is straightforward:
+If only the main key is lost, rotate both keys with a signature from the Recovery key: the funds stay in the vault.
 
-1. Open your wallet and select ANCR from your token list.
-2. Click "Send" and enter the recipient's wallet address.
-3. Enter the amount you want to send.
-4. Review the transaction details, including the network fee.
-5. Confirm and wait for the transaction to be processed on-chain.
+If both keys are lost, there is the **panic withdrawal (panicWithdraw)**. It needs no key signatures, but two limits keep it safe:
 
-## Step 4: Track Your Balance
+- funds go only to the emergency address you set in advance — never to whoever called the function;
+- a 20% fee is charged — the price of an exit that works without signatures.
 
-Your ANCR balance updates automatically in your wallet. For more detailed tracking, you can paste your wallet address into a block explorer to see your transaction history and current holdings.
+So even if an attacker controls your main wallet (but has no authorization keys), the most they can do is send your funds to your own emergency address. They cannot steal them.
 
-## Security Tips
+More: [recovery and emergency address](https://anchorvaultcoin.com/en/recovery/).
 
-- **Never share your seed phrase** with anyone, including support staff.
-- **Double-check addresses** before sending — transactions are irreversible.
-- **Use a hardware wallet** for larger amounts.
-- **Beware of phishing sites** — always verify you're on the official AnchorVaultCoin website.
+## Vault levels and fees {#levels}
 
-That's it. You're ready to use AnchorVaultCoin. If you run into issues, check the project's official documentation or reach out to their support channels.](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/kak-polzovatsya-anchorvaultcoin-poshagovaya.png)
-*How to Use AnchorVaultCoin
-
-This guide walks you through the basics of using AnchorVaultCoin (ANCR) — from setting up a wallet to making your first transaction.
-
-## What You'll Need
-
-Before you get started, make sure you have:
-
-- A compatible wallet (see below)
-- A small amount of ANCR to cover transaction fees
-- A secure place to store your seed phrase
-
-## Step 1: Set Up a Wallet
-
-AnchorVaultCoin is supported by standard crypto wallets that handle ERC-20 tokens. Here's how to get going:
-
-1. Download a wallet like MetaMask or Trust Wallet.
-2. Create a new wallet and back up your seed phrase. Write it down on paper and keep it offline — never share it with anyone.
-3. Once your wallet is set up, add the ANCR token manually. You'll need the contract address, which you can find on the official AnchorVaultCoin website or in the project's documentation.
-
-## Step 2: Get ANCR
-
-You can acquire AnchorVaultCoin in a couple of ways:
-
-- **Purchase on an exchange** — if ANCR is listed on a centralized or decentralized exchange, buy it there and withdraw it to your wallet.
-- **Receive from someone** — have another user send ANCR directly to your wallet address.
-
-## Step 3: Make a Transaction
-
-Sending ANCR is straightforward:
-
-1. Open your wallet and select ANCR from your token list.
-2. Click "Send" and enter the recipient's wallet address.
-3. Enter the amount you want to send.
-4. Review the transaction details, including the network fee.
-5. Confirm and wait for the transaction to be processed on-chain.
-
-## Step 4: Track Your Balance
-
-Your ANCR balance updates automatically in your wallet. For more detailed tracking, you can paste your wallet address into a block explorer to see your transaction history and current holdings.
-
-## Security Tips
-
-- **Never share your seed phrase** with anyone, including support staff.
-- **Double-check addresses** before sending — transactions are irreversible.
-- **Use a hardware wallet** for larger amounts.
-- **Beware of phishing sites** — always verify you're on the official AnchorVaultCoin website.
-
-That's it. You're ready to use AnchorVaultCoin. If you run into issues, check the project's official documentation or reach out to their support channels.*
-
-## What is AnchorVaultCoin, in plain terms
-
-A typical crypto wallet works like this: one key (the seed phrase) gives you full control over your funds. Steal the phrase, steal everything. That's the root cause of most crypto thefts.
-
-AnchorVaultCoin works differently. Your funds sit in a personal "vault" inside a smart contract, and any operation — withdrawal, transfer, or settings change — requires a signature from a separate authorization key that isn't your wallet. Even if your seed phrase leaks, an attacker can't move your funds to their own address: they simply don't have the second key.
-
-## How to create a vault, step by step
-
-1. **Connect your wallet.** Just like with any DeFi service — MetaMask or the equivalent.
-2. **Open a new vault.** Pick a level: SAFE, VAULT, or FORTRESS — they differ in fees and available time locks (more on that below).
-3. **Set a backup (emergency) address.** This is where your funds will go in a worst-case scenario if you lose access to both keys. You set it once; you can change it later, but only with a 7-day delay — that's protection against someone swapping the address without your knowledge.
-4. **Deposit funds.** You can top up with a wide range of ERC-20 tokens — not just the "standard" ones with 18 decimals, but also tokens like USDC or WBTC.
-
-## How to withdraw funds
-
-A regular withdrawal requires a signature from the main authorization key — that's your everyday operation, with minimal fees. If you want the recipient's consent "just in case," there's a quick transfer with recipient confirmation, or a more cautious option with a 48-hour escrow (secure transfer).
-
-## What to do if you lose access to your keys
-
-This is the most common fear among crypto users — and it's exactly the scenario the emergency exit is built for.
-
-**panicWithdraw** — an operation that requires no signature at all. Anyone can call it from any address. But two important safeguards keep it safe:
-
-- Funds only go to the backup address you set in advance — never to the address of whoever called the function.
-- A 20% penalty is deducted — that's the price of having this emergency exit open to anyone without a signature.
-
-So even if an attacker gets hold of your main wallet (but doesn't know your backup address or have your authorization keys), the worst they can do is force your funds to your own backup address — losing 20% in the process. They can't steal them.
-
-## Vault levels and fees
-
-| Level | Fee (open/deposit) | Max time lock |
+| Level | Deposit fee | Withdrawal lock |
 |---|---|---|
-| SAFE | 0.50% | none |
-| VAULT | 1.50% | up to 72 hours |
-| FORTRESS | 2.00% | up to 168 hours |
+| SAFE | 0.5% | none |
+| VAULT | 1.5% | up to 72 hours |
+| FORTRESS | 2% | up to 168 hours |
 
-## Full table of operations and their costs
+**All operations and their cost**
 
 | Operation | Fee | Who signs | Where funds go |
 |---|---|---|---|
-| Regular withdrawal | 0.50% | main key | any address |
-| Quick transfer | 0.50% | main key + recipient consent | to recipient |
-| Secure transfer | 0.50% | main key + recipient confirmation | to recipient |
-| Early closure | 5% | backup key | to owner |
-| Return to backup address | 10% | backup key | to backup address |
-| Emergency withdrawal | 15% | backup key | any address |
-| Panic withdrawal (no signature) | 20% | not required | backup address only |
+| Regular withdrawal | 0.5% | main key | any address |
+| Quick vault transfer | 0.5% | main key | new owner |
+| Secure vault transfer | 0.5% | main key + recipient confirmation | new owner |
+| Early close | 5% | recovery key | owner |
+| Return to emergency address | 10% | recovery key | emergency address |
+| Emergency withdrawal | 15% | recovery key | any address |
+| Panic withdrawal | 20% | none | emergency address only |
 
-## Independently audited
+## Independent audit {#audit}
 
-The smart contract is currently undergoing an independent security audit at Hexens (hexens.io) — one of the well-known auditing firms in the crypto industry — as part of their Builder Support Ecosystem Program. As of publication, the audit is in its final stage: the initial report has been received, the issues found have been fixed, and a retest is underway. The final report hasn't been released yet — until then, any claims of a "passed audit" would be premature, and we're not making any.
+The smart contract was audited by Hexens. The audit was completed on 2026-08-10: no critical or high issues, 2 medium issues fixed and the fixes verified by Hexens. [Hexens report (PDF)](https://anchorvaultcoin.com/hexens-audit-anchorvaultcoin-2026-08-10.pdf).
 
-## FAQ
+An audit reduces risk but does not guarantee the absence of bugs.
 
-**Is this a non-custodial wallet?**
-Yes. Only the owner can manage the vault, using their authorization keys. The project creator has no access to anyone else's funds — that's built into the contract architecture, not just a promise.
+## FAQ {#faq}
+
+**Is it non-custodial?**
+Yes. Only the owner controls a vault through their authorization keys. The project's Creator has no access to other people's funds — this is built into the contract, not just a promise.
 
 **What if I lose both keys at once?**
-That's what the panic withdrawal is for — the only operation that doesn't require a signature. Funds don't "burn" or stay locked forever — they go to your backup address.
+That is what the panic withdrawal is for — funds do not burn or stay locked forever; they go to your emergency address (20% fee).
 
 **Can I deposit tokens other than ANCR?**
-Yes, a wide range of ERC-20 tokens is supported.
+Yes: USDT, USDC, WETH, DAI and other added ERC-20 tokens. ANCR is not required to open a vault.
 
-**When is mainnet?**
-The mainnet launch is on hold until the final audit report is released — that's a firm stance for the project.
+**What about Bitcoin and Litecoin?**
+Yes, in the desktop app as a separate module: [Bitcoin Vault](https://anchorvaultcoin.com/en/bitcoin-vault/), [Litecoin Vault](https://anchorvaultcoin.com/en/litecoin-vault/).
 
-**Website:**
-https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/landing.html
+## Read next
 
-**Telegram:**
-https://t.me/AnchorVaultCoin
+- [How to Use a Crypto Safe: 3 Addresses and Three Levels of Protection](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-en.html)
+- [What happens if your private key or seed phrase gets stolen](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-en.html)
+- [The seed phrase was stolen: what happens next](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu-en.html)
+- [Address poisoning: how a copy-paste cost $50 million](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/otravlenie-adresa-en.html)
+- [Security: how the two keys work](https://anchorvaultcoin.com/en/security/)
+- [AnchorVaultCoin FAQ](https://anchorvaultcoin.com/en/faq/)
 
-**X:**
-https://x.com/Anchorvaultcoin
+Website: [anchorvaultcoin.com](https://anchorvaultcoin.com/?lang=en) · [Telegram](https://t.me/AnchorVaultCoin) · [X](https://x.com/Anchorvaultcoin)

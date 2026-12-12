@@ -3,33 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>How to Use AnchorVaultCoin: A Step-by-Step Guide for Beginners — AnchorVaultCoin</title>
-<meta name="description" content="In plain terms — how to set up a vault, deposit and withdraw crypto, and what to do if you lose access to your keys.">
+<title>How to Use AnchorVaultCoin: Create a Vault, Deposit, Withdraw and What to Do If You Lose Your Keys — AnchorVaultCoin</title>
+<meta name="description" content="Step-by-step AnchorVaultCoin guide: how to create a vault, deposit and withdraw, and what to do if you lose your keys — panic withdrawal, emergency address and theft protection.">
 <link rel="canonical" href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya-en.html">
 <link rel="alternate" hreflang="en" href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya-en.html">
 <link rel="alternate" hreflang="ru" href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya.html">
+<link rel="alternate" hreflang="zh" href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya-zh.html">
 <link rel="alternate" hreflang="x-default" href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya-en.html">
 <meta name="yandex-verification" content="c44efc0436415d5b">
 <meta property="og:type" content="article">
-<meta property="og:title" content="How to Use AnchorVaultCoin: A Step-by-Step Guide for Beginners — AnchorVaultCoin">
-<meta property="og:description" content="In plain terms — how to set up a vault, deposit and withdraw crypto, and what to do if you lose access to your keys.">
+<meta property="og:title" content="How to Use AnchorVaultCoin: Create a Vault, Deposit, Withdraw and What to Do If You Lose Your Keys — AnchorVaultCoin">
+<meta property="og:description" content="Step-by-step AnchorVaultCoin guide: how to create a vault, deposit and withdraw, and what to do if you lose your keys — panic withdrawal, emergency address and theft protection.">
 <meta property="og:url" content="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya-en.html">
-<meta property="og:image" content="https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/og.png">
+<meta property="og:image" content="https://anchorvaultcoin.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@Anchorvaultcoin">
-<link rel="icon" href="https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/favicon.png">
+<link rel="icon" href="https://anchorvaultcoin.com/favicon.png">
 <link rel="alternate" type="application/rss+xml" title="AnchorVaultCoin" href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/rss.xml">
 <style>
 :root{
-  --bg:#0b0d11; --bg2:#181e2c; --bg3:#0f1318;
-  --gold:#d4a843; --gold2:#b8911e;
-  --accent:#f97316; --accent2:#fdba74;
-  --text:#e2e8f0; --text2:#94a3b8; --text3:#7c8aa0;
-  --border:#2a3347;
+  --bg:#07101f; --bg2:#0e1c34; --bg3:#0a1529;
+  --gold:#e0b04a; --gold2:#b8862a;
+  --accent:#e0b04a; --accent2:#f3cf7a;
+  --text:#dfe6f3; --text2:#9fb0c8; --text3:#7f90aa;
+  --border:rgba(224,176,74,.28);
 }
 *{box-sizing:border-box}
 body{
-  margin:0; background:var(--bg); color:var(--text);
+  margin:0; background:radial-gradient(1200px 600px at 70% -10%,rgba(224,176,74,.10),transparent 60%),var(--bg); color:var(--text);
   font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
   line-height:1.7; -webkit-font-smoothing:antialiased;
 }
@@ -37,19 +38,25 @@ a{color:var(--gold); text-decoration:none}
 a:hover{color:var(--accent2); text-decoration:underline}
 .wrap{max-width:720px; margin:0 auto; padding:0 20px}
 header.top{
-  border-bottom:1px solid var(--border); background:var(--bg3);
+  border-bottom:1px solid var(--border); background:rgba(7,16,31,.92);
   position:sticky; top:0; z-index:10; backdrop-filter:blur(8px);
 }
-header.top .wrap{display:flex; align-items:center; justify-content:space-between; height:60px}
-.brand{font-weight:700; font-size:17px; color:var(--text); letter-spacing:-.2px}
+header.top .wrap{display:flex; align-items:center; justify-content:space-between; min-height:64px; max-width:1100px; flex-wrap:wrap; gap:8px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text)}.brand:hover{text-decoration:none}.brand b{display:block;font-family:Georgia,serif;font-size:19px;color:var(--gold);line-height:1.1}.brand small{display:block;font-size:11px;color:var(--text2);letter-spacing:.04em}.brand img{border-radius:50%;box-shadow:0 0 14px rgba(224,176,74,.45)}
+.nav{display:flex;align-items:center;flex-wrap:wrap;gap:4px}.nav .open{margin-left:14px;padding:7px 14px;border-radius:9px;background:linear-gradient(180deg,#f0c35c,#c8922c);color:#1a1205;font-weight:700}.nav .open:hover{color:#1a1205;filter:brightness(1.08)}
 .brand span{color:var(--gold)}
 .nav a{color:var(--text2); font-size:14px; margin-left:20px}
 .nav a:hover{color:var(--gold); text-decoration:none}
 .nav .soc{display:inline-flex; align-items:center; gap:6px}
 .nav .soc svg{opacity:.85}
 @media(max-width:560px){.nav .soc span{display:none} .nav .soc{margin-left:16px}}
-main{padding:48px 0 72px}
-h1{font-size:34px; line-height:1.25; margin:0 0 14px; letter-spacing:-.6px}
+main{padding:36px 0 72px}
+main>.wrap{background:linear-gradient(180deg,rgba(14,28,52,.92),rgba(8,17,33,.92));border:1px solid var(--border);border-radius:16px;padding:30px 34px;box-shadow:0 10px 30px rgba(0,0,0,.35);max-width:820px}
+h1{color:var(--gold);font-family:Georgia,serif}
+table{width:100%;border-collapse:collapse;margin:0 0 22px;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--border);padding:8px 12px;text-align:left}th{background:rgba(224,176,74,.10);color:var(--gold)}
+@media(max-width:600px){main>.wrap{padding:20px 16px;border-radius:12px;margin:0 10px}}
+h1{font-size:34px; line-height:1.25; font-weight:700; margin:0 0 14px; letter-spacing:-.6px}
 h2{font-size:23px; margin:38px 0 12px; letter-spacing:-.3px}
 h3{font-size:19px; margin:30px 0 10px; color:var(--gold)}
 p{margin:0 0 18px; color:var(--text)}
@@ -151,166 +158,99 @@ main figcaption{
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BlogPosting",
-"headline":"How to Use AnchorVaultCoin: A Step-by-Step Guide for Beginners",
-"description":"In plain terms — how to set up a vault, deposit and withdraw crypto, and what to do if you lose access to your keys.",
+"headline":"How to Use AnchorVaultCoin: Create a Vault, Deposit, Withdraw and What to Do If You Lose Your Keys",
+"description":"Step-by-step AnchorVaultCoin guide: how to create a vault, deposit and withdraw, and what to do if you lose your keys — panic withdrawal, emergency address and theft protection.",
 "datePublished":"2026-08-02","inLanguage":"en",
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya-en.html"},
-"image":"https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/og.png",
-"author":{"@type":"Organization","name":"AnchorVaultCoin","url":"https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/landing.html"},
+"image":"https://anchorvaultcoin.com/og.png",
+"author":{"@type":"Organization","name":"AnchorVaultCoin","url":"https://anchorvaultcoin.com/"},
 "publisher":{"@type":"Organization","name":"AnchorVaultCoin",
-"logo":{"@type":"ImageObject","url":"https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/og.png"}}}
+"logo":{"@type":"ImageObject","url":"https://anchorvaultcoin.com/og.png"}}}
 </script>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="brand" href="https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/landing.html" style="display:flex;align-items:center;gap:8px">
-    <img src="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/favicon.png" alt="" width="28" height="28" style="border-radius:50%">
-    Anchor<span>Vault</span>Coin
+  <a class="brand" href="https://anchorvaultcoin.com/">
+    <img src="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/favicon.png" alt="" width="40" height="40">
+    <span><b>AnchorVaultCoin</b><small>Ethereum BTC/LTC</small></span>
   </a>
   <nav class="nav">
     <a href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/">Blog</a>
-    <a href="https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/landing.html">About</a>
+    <a href="https://anchorvaultcoin.com/">About</a>
     <a href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-en.html">How it works</a>
     <a class="soc" href="https://x.com/Anchorvaultcoin" aria-label="X"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.11z"/></svg><span>X</span></a>
     <a class="soc" href="https://t.me/AnchorVaultCoin" aria-label="Telegram"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M11.94 15.4l-.2 2.83c.29 0 .41-.12.56-.27l1.35-1.29 2.8 2.05c.51.29.88.141.02-.47l1.85-8.67c.17-.76-.28-1.06-.78-.88L4.4 13.1c-.75.29-.74.71-.13.9l3.5 1.098.12-5.11c.38-.25.73-.11.44.14z"/></svg><span>Telegram</span></a>
-    <span class="soc" style="gap:8px"><span style="color:var(--gold);font-weight:600">EN</span> · <a href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya.html">RU</a></span>
+    <span class="soc" style="gap:8px"><span style="color:var(--gold);font-weight:600">EN</span> · <a href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya.html">RU</a> · <a href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya-zh.html">ZH</a></span>
+    <a class="open" href="https://anchorvaultcoin.com/pulse.html">🚀 Open panel</a>
   </nav>
 </div></header>
 <main><div class="wrap">
 <a class="back" href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/">← All articles</a>
-<h1>How to Use AnchorVaultCoin: A Step-by-Step Guide for Beginners</h1>
+<h1>How to Use AnchorVaultCoin: Create a Vault, Deposit, Withdraw and What to Do If You Lose Your Keys</h1>
 <div class="meta">2026-08-02</div>
-<p>If you&rsquo;ve ever worried about losing access to your crypto — a lost phone, a stolen seed phrase, or just a simple mistake — this guide is for you. AnchorVaultCoin is a new kind of non-custodial wallet: your money stays yours at all times, but withdrawing it requires not one, but two independent confirmations. Let&rsquo;s walk through how it actually works, step by step.</p>
-<p>![How to Use AnchorVaultCoin</p>
-<p>This guide walks you through the basics of using AnchorVaultCoin (ANCR) — from setting up a wallet to making your first transaction.</p>
-<h2>What You&rsquo;ll Need</h2>
-<p>Before you get started, make sure you have:</p>
-<ul>
-<li>A compatible wallet (see below)</li>
-<li>A small amount of ANCR to cover transaction fees</li>
-<li>A secure place to store your seed phrase</li>
-</ul>
-<h2>Step 1: Set Up a Wallet</h2>
-<p>AnchorVaultCoin is supported by standard crypto wallets that handle ERC-20 tokens. Here&rsquo;s how to get going:</p>
+<p>If you have ever worried about losing access to your crypto — a lost phone, a stolen seed phrase or a simple mistake — this guide is for you. AnchorVaultCoin is a non-custodial vault: your money always stays yours, but a withdrawal needs two independent confirmations instead of one. Let&rsquo;s go through it step by step.</p>
+<p><strong>Contents</strong></p>
 <ol>
-<li>Download a wallet like MetaMask or Trust Wallet.</li>
-<li>Create a new wallet and back up your seed phrase. Write it down on paper and keep it offline — never share it with anyone.</li>
-<li>Once your wallet is set up, add the ANCR token manually. You&rsquo;ll need the contract address, which you can find on the official AnchorVaultCoin website or in the project&rsquo;s documentation.</li>
+<li><a href="#what-is">AnchorVaultCoin in plain words</a></li>
+<li><a href="#create">How to create a vault — step by step</a></li>
+<li><a href="#withdraw">How to withdraw</a></li>
+<li><a href="#lost-keys">What to do if you lose your keys</a></li>
+<li><a href="#levels">Vault levels and fees</a></li>
+<li><a href="#audit">Independent audit</a></li>
+<li><a href="#faq">FAQ</a></li>
 </ol>
-<h2>Step 2: Get ANCR</h2>
-<p>You can acquire AnchorVaultCoin in a couple of ways:</p>
-<ul>
-<li><strong>Purchase on an exchange</strong> — if ANCR is listed on a centralized or decentralized exchange, buy it there and withdraw it to your wallet.</li>
-<li><strong>Receive from someone</strong> — have another user send ANCR directly to your wallet address.</li>
-</ul>
-<h2>Step 3: Make a Transaction</h2>
-<p>Sending ANCR is straightforward:</p>
+<p><img alt="How to use AnchorVaultCoin" src="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/kak-polzovatsya-anchorvaultcoin-poshagovaya.jpg" />
+<em>How to use AnchorVaultCoin</em></p>
+<h2 id="what-is">AnchorVaultCoin in plain words</h2>
+<p>A regular crypto wallet works like this: one key (the seed phrase) gives full control over the money. Steal the phrase and you steal everything. This is the main cause of most crypto thefts.</p>
+<p>AnchorVaultCoin works differently. Your funds sit in a personal &ldquo;vault&rdquo; inside a smart contract, and every operation — withdrawal, transfer, settings change — needs a signature from a separate authorization key that is not your wallet. Even if your seed phrase leaks, an attacker cannot withdraw to their own address: they simply do not have the second key.</p>
+<h2 id="create">How to create a vault — step by step</h2>
 <ol>
-<li>Open your wallet and select ANCR from your token list.</li>
-<li>Click &ldquo;Send&rdquo; and enter the recipient&rsquo;s wallet address.</li>
-<li>Enter the amount you want to send.</li>
-<li>Review the transaction details, including the network fee.</li>
-<li>Confirm and wait for the transaction to be processed on-chain.</li>
+<li><strong>Connect your wallet</strong> — MetaMask or similar, as with any DeFi service.</li>
+<li><strong>Open a new vault.</strong> Choose a level: SAFE, VAULT or FORTRESS — they differ in fee and time lock (see <a href="#levels">below</a>).</li>
+<li><strong>Set an emergency (backup) address.</strong> Funds go there in the worst case. It can only be changed after a 7-day delay, which protects against a silent swap.</li>
+<li><strong>Deposit funds.</strong> ERC-20 tokens added to the contract are supported: USDT, USDC, WETH, DAI, ANCR and others.</li>
 </ol>
-<h2>Step 4: Track Your Balance</h2>
-<p>Your ANCR balance updates automatically in your wallet. For more detailed tracking, you can paste your wallet address into a block explorer to see your transaction history and current holdings.</p>
-<h2>Security Tips</h2>
+<h2 id="withdraw">How to withdraw</h2>
+<p>A regular withdrawal is signed with the main authorization key (Main) — an everyday operation with the minimum 0.5% fee. You can also hand a vault to another address: by quick transfer (immediately; the recipient must have set their own emergency address) or by secure transfer — the recipient confirms it within 48 hours, otherwise the funds can be reclaimed.</p>
+<h2 id="lost-keys">What to do if you lose your keys</h2>
+<p>This is the most common fear among crypto users — and the emergency exit was built exactly for it.</p>
+<p>If only the main key is lost, rotate both keys with a signature from the Recovery key: the funds stay in the vault.</p>
+<p>If both keys are lost, there is the <strong>panic withdrawal (panicWithdraw)</strong>. It needs no key signatures, but two limits keep it safe:</p>
 <ul>
-<li><strong>Never share your seed phrase</strong> with anyone, including support staff.</li>
-<li><strong>Double-check addresses</strong> before sending — transactions are irreversible.</li>
-<li><strong>Use a hardware wallet</strong> for larger amounts.</li>
-<li><strong>Beware of phishing sites</strong> — always verify you&rsquo;re on the official AnchorVaultCoin website.</li>
+<li>funds go only to the emergency address you set in advance — never to whoever called the function;</li>
+<li>a 20% fee is charged — the price of an exit that works without signatures.</li>
 </ul>
-<p>That&rsquo;s it. You&rsquo;re ready to use AnchorVaultCoin. If you run into issues, check the project&rsquo;s official documentation or reach out to their support channels.](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/kak-polzovatsya-anchorvaultcoin-poshagovaya.jpg)
-*How to Use AnchorVaultCoin</p>
-<p>This guide walks you through the basics of using AnchorVaultCoin (ANCR) — from setting up a wallet to making your first transaction.</p>
-<h2>What You&rsquo;ll Need</h2>
-<p>Before you get started, make sure you have:</p>
-<ul>
-<li>A compatible wallet (see below)</li>
-<li>A small amount of ANCR to cover transaction fees</li>
-<li>A secure place to store your seed phrase</li>
-</ul>
-<h2>Step 1: Set Up a Wallet</h2>
-<p>AnchorVaultCoin is supported by standard crypto wallets that handle ERC-20 tokens. Here&rsquo;s how to get going:</p>
-<ol>
-<li>Download a wallet like MetaMask or Trust Wallet.</li>
-<li>Create a new wallet and back up your seed phrase. Write it down on paper and keep it offline — never share it with anyone.</li>
-<li>Once your wallet is set up, add the ANCR token manually. You&rsquo;ll need the contract address, which you can find on the official AnchorVaultCoin website or in the project&rsquo;s documentation.</li>
-</ol>
-<h2>Step 2: Get ANCR</h2>
-<p>You can acquire AnchorVaultCoin in a couple of ways:</p>
-<ul>
-<li><strong>Purchase on an exchange</strong> — if ANCR is listed on a centralized or decentralized exchange, buy it there and withdraw it to your wallet.</li>
-<li><strong>Receive from someone</strong> — have another user send ANCR directly to your wallet address.</li>
-</ul>
-<h2>Step 3: Make a Transaction</h2>
-<p>Sending ANCR is straightforward:</p>
-<ol>
-<li>Open your wallet and select ANCR from your token list.</li>
-<li>Click &ldquo;Send&rdquo; and enter the recipient&rsquo;s wallet address.</li>
-<li>Enter the amount you want to send.</li>
-<li>Review the transaction details, including the network fee.</li>
-<li>Confirm and wait for the transaction to be processed on-chain.</li>
-</ol>
-<h2>Step 4: Track Your Balance</h2>
-<p>Your ANCR balance updates automatically in your wallet. For more detailed tracking, you can paste your wallet address into a block explorer to see your transaction history and current holdings.</p>
-<h2>Security Tips</h2>
-<ul>
-<li><strong>Never share your seed phrase</strong> with anyone, including support staff.</li>
-<li><strong>Double-check addresses</strong> before sending — transactions are irreversible.</li>
-<li><strong>Use a hardware wallet</strong> for larger amounts.</li>
-<li><strong>Beware of phishing sites</strong> — always verify you&rsquo;re on the official AnchorVaultCoin website.</li>
-</ul>
-<p>That&rsquo;s it. You&rsquo;re ready to use AnchorVaultCoin. If you run into issues, check the project&rsquo;s official documentation or reach out to their support channels.*</p>
-<h2>What is AnchorVaultCoin, in plain terms</h2>
-<p>A typical crypto wallet works like this: one key (the seed phrase) gives you full control over your funds. Steal the phrase, steal everything. That&rsquo;s the root cause of most crypto thefts.</p>
-<p>AnchorVaultCoin works differently. Your funds sit in a personal &ldquo;vault&rdquo; inside a smart contract, and any operation — withdrawal, transfer, or settings change — requires a signature from a separate authorization key that isn&rsquo;t your wallet. Even if your seed phrase leaks, an attacker can&rsquo;t move your funds to their own address: they simply don&rsquo;t have the second key.</p>
-<h2>How to create a vault, step by step</h2>
-<ol>
-<li><strong>Connect your wallet.</strong> Just like with any DeFi service — MetaMask or the equivalent.</li>
-<li><strong>Open a new vault.</strong> Pick a level: SAFE, VAULT, or FORTRESS — they differ in fees and available time locks (more on that below).</li>
-<li><strong>Set a backup (emergency) address.</strong> This is where your funds will go in a worst-case scenario if you lose access to both keys. You set it once; you can change it later, but only with a 7-day delay — that&rsquo;s protection against someone swapping the address without your knowledge.</li>
-<li><strong>Deposit funds.</strong> You can top up with a wide range of ERC-20 tokens — not just the &ldquo;standard&rdquo; ones with 18 decimals, but also tokens like USDC or WBTC.</li>
-</ol>
-<h2>How to withdraw funds</h2>
-<p>A regular withdrawal requires a signature from the main authorization key — that&rsquo;s your everyday operation, with minimal fees. If you want the recipient&rsquo;s consent &ldquo;just in case,&rdquo; there&rsquo;s a quick transfer with recipient confirmation, or a more cautious option with a 48-hour escrow (secure transfer).</p>
-<h2>What to do if you lose access to your keys</h2>
-<p>This is the most common fear among crypto users — and it&rsquo;s exactly the scenario the emergency exit is built for.</p>
-<p><strong>panicWithdraw</strong> — an operation that requires no signature at all. Anyone can call it from any address. But two important safeguards keep it safe:</p>
-<ul>
-<li>Funds only go to the backup address you set in advance — never to the address of whoever called the function.</li>
-<li>A 20% penalty is deducted — that&rsquo;s the price of having this emergency exit open to anyone without a signature.</li>
-</ul>
-<p>So even if an attacker gets hold of your main wallet (but doesn&rsquo;t know your backup address or have your authorization keys), the worst they can do is force your funds to your own backup address — losing 20% in the process. They can&rsquo;t steal them.</p>
-<h2>Vault levels and fees</h2>
+<p>So even if an attacker controls your main wallet (but has no authorization keys), the most they can do is send your funds to your own emergency address. They cannot steal them.</p>
+<p>More: <a href="https://anchorvaultcoin.com/en/recovery/">recovery and emergency address</a>.</p>
+<h2 id="levels">Vault levels and fees</h2>
 <table>
 <thead>
 <tr>
 <th>Level</th>
-<th>Fee (open/deposit)</th>
-<th>Max time lock</th>
+<th>Deposit fee</th>
+<th>Withdrawal lock</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>SAFE</td>
-<td>0.50%</td>
+<td>0.5%</td>
 <td>none</td>
 </tr>
 <tr>
 <td>VAULT</td>
-<td>1.50%</td>
+<td>1.5%</td>
 <td>up to 72 hours</td>
 </tr>
 <tr>
 <td>FORTRESS</td>
-<td>2.00%</td>
+<td>2%</td>
 <td>up to 168 hours</td>
 </tr>
 </tbody>
 </table>
-<h2>Full table of operations and their costs</h2>
+<p><strong>All operations and their cost</strong></p>
 <table>
 <thead>
 <tr>
@@ -323,71 +263,76 @@ main figcaption{
 <tbody>
 <tr>
 <td>Regular withdrawal</td>
-<td>0.50%</td>
+<td>0.5%</td>
 <td>main key</td>
 <td>any address</td>
 </tr>
 <tr>
-<td>Quick transfer</td>
-<td>0.50%</td>
-<td>main key + recipient consent</td>
-<td>to recipient</td>
+<td>Quick vault transfer</td>
+<td>0.5%</td>
+<td>main key</td>
+<td>new owner</td>
 </tr>
 <tr>
-<td>Secure transfer</td>
-<td>0.50%</td>
+<td>Secure vault transfer</td>
+<td>0.5%</td>
 <td>main key + recipient confirmation</td>
-<td>to recipient</td>
+<td>new owner</td>
 </tr>
 <tr>
-<td>Early closure</td>
+<td>Early close</td>
 <td>5%</td>
-<td>backup key</td>
-<td>to owner</td>
+<td>recovery key</td>
+<td>owner</td>
 </tr>
 <tr>
-<td>Return to backup address</td>
+<td>Return to emergency address</td>
 <td>10%</td>
-<td>backup key</td>
-<td>to backup address</td>
+<td>recovery key</td>
+<td>emergency address</td>
 </tr>
 <tr>
 <td>Emergency withdrawal</td>
 <td>15%</td>
-<td>backup key</td>
+<td>recovery key</td>
 <td>any address</td>
 </tr>
 <tr>
-<td>Panic withdrawal (no signature)</td>
+<td>Panic withdrawal</td>
 <td>20%</td>
-<td>not required</td>
-<td>backup address only</td>
+<td>none</td>
+<td>emergency address only</td>
 </tr>
 </tbody>
 </table>
-<h2>Independently audited</h2>
-<p>The smart contract is currently undergoing an independent security audit at Hexens (hexens.io) — one of the well-known auditing firms in the crypto industry — as part of their Builder Support Ecosystem Program. As of publication, the audit is in its final stage: the initial report has been received, the issues found have been fixed, and a retest is underway. The final report hasn&rsquo;t been released yet — until then, any claims of a &ldquo;passed audit&rdquo; would be premature, and we&rsquo;re not making any.</p>
-<h2>FAQ</h2>
-<p><strong>Is this a non-custodial wallet?</strong>
-Yes. Only the owner can manage the vault, using their authorization keys. The project creator has no access to anyone else&rsquo;s funds — that&rsquo;s built into the contract architecture, not just a promise.</p>
+<h2 id="audit">Independent audit</h2>
+<p>The smart contract was audited by Hexens. The audit was completed on 2026-08-10: no critical or high issues, 2 medium issues fixed and the fixes verified by Hexens. <a href="https://anchorvaultcoin.com/hexens-audit-anchorvaultcoin-2026-08-10.pdf">Hexens report (PDF)</a>.</p>
+<p>An audit reduces risk but does not guarantee the absence of bugs.</p>
+<h2 id="faq">FAQ</h2>
+<p><strong>Is it non-custodial?</strong>
+Yes. Only the owner controls a vault through their authorization keys. The project&rsquo;s Creator has no access to other people&rsquo;s funds — this is built into the contract, not just a promise.</p>
 <p><strong>What if I lose both keys at once?</strong>
-That&rsquo;s what the panic withdrawal is for — the only operation that doesn&rsquo;t require a signature. Funds don&rsquo;t &ldquo;burn&rdquo; or stay locked forever — they go to your backup address.</p>
+That is what the panic withdrawal is for — funds do not burn or stay locked forever; they go to your emergency address (20% fee).</p>
 <p><strong>Can I deposit tokens other than ANCR?</strong>
-Yes, a wide range of ERC-20 tokens is supported.</p>
-<p><strong>When is mainnet?</strong>
-The mainnet launch is on hold until the final audit report is released — that&rsquo;s a firm stance for the project.</p>
-<p><strong>Website:</strong>
-https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/landing.html</p>
-<p><strong>Telegram:</strong>
-https://t.me/AnchorVaultCoin</p>
-<p><strong>X:</strong>
-https://x.com/Anchorvaultcoin</p>
+Yes: USDT, USDC, WETH, DAI and other added ERC-20 tokens. ANCR is not required to open a vault.</p>
+<p><strong>What about Bitcoin and Litecoin?</strong>
+Yes, in the desktop app as a separate module: <a href="https://anchorvaultcoin.com/en/bitcoin-vault/">Bitcoin Vault</a>, <a href="https://anchorvaultcoin.com/en/litecoin-vault/">Litecoin Vault</a>.</p>
+<h2>Read next</h2>
+<ul>
+<li><a href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-en.html">How to Use a Crypto Safe: 3 Addresses and Three Levels of Protection</a></li>
+<li><a href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-en.html">What happens if your private key or seed phrase gets stolen</a></li>
+<li><a href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu-en.html">The seed phrase was stolen: what happens next</a></li>
+<li><a href="https://anchorvaultcoin-hash.github.io/anchor-vault-blog/otravlenie-adresa-en.html">Address poisoning: how a copy-paste cost $50 million</a></li>
+<li><a href="https://anchorvaultcoin.com/en/security/">Security: how the two keys work</a></li>
+<li><a href="https://anchorvaultcoin.com/en/faq/">AnchorVaultCoin FAQ</a></li>
+</ul>
+<p>Website: <a href="https://anchorvaultcoin.com/?lang=en">anchorvaultcoin.com</a> · <a href="https://t.me/AnchorVaultCoin">Telegram</a> · <a href="https://x.com/Anchorvaultcoin">X</a></p>
 
 <div class="share">
-  <a class="share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fanchorvaultcoin-hash.github.io%2Fanchor-vault-blog%2Fkak-polzovatsya-anchorvaultcoin-poshagovaya-en.html&text=How%20to%20Use%20AnchorVaultCoin%3A%20A%20Step-by-Step%20Guide%20for%20Beginners%20%E2%80%94%20In%20plain%20terms%20%E2%80%94%20how%20to%20set%20up%20a%20vault%2C%20deposit%20and%20withdraw%20crypto%2C%20and%20what%20to%20do%20if%20you%20lose%20access%20to%20your%20keys." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.11z"/></svg> X</a>
-  <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fanchorvaultcoin-hash.github.io%2Fanchor-vault-blog%2Fkak-polzovatsya-anchorvaultcoin-poshagovaya-en.html&text=How%20to%20Use%20AnchorVaultCoin%3A%20A%20Step-by-Step%20Guide%20for%20Beginners%20%E2%80%94%20In%20plain%20terms%20%E2%80%94%20how%20to%20set%20up%20a%20vault%2C%20deposit%20and%20withdraw%20crypto%2C%20and%20what%20to%20do%20if%20you%20lose%20access%20to%20your%20keys." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M11.94 15.4l-.2 2.83c.29 0 .41-.12.56-.27l1.35-1.29 2.8 2.05c.51.29.88.141.02-.47l1.85-8.67c.17-.76-.28-1.06-.78-.88L4.4 13.1c-.75.29-.74.71-.13.9l3.5 1.098.12-5.11c.38-.25.73-.11.44.14z"/></svg> Telegram</a>
-  <a class="share-btn" href="https://api.whatsapp.com/send?text=How%20to%20Use%20AnchorVaultCoin%3A%20A%20Step-by-Step%20Guide%20for%20Beginners%20%E2%80%94%20In%20plain%20terms%20%E2%80%94%20how%20to%20set%20up%20a%20vault%2C%20deposit%20and%20withdraw%20crypto%2C%20and%20what%20to%20do%20if%20you%20lose%20access%20to%20your%20keys.%20https%3A%2F%2Fanchorvaultcoin-hash.github.io%2Fanchor-vault-blog%2Fkak-polzovatsya-anchorvaultcoin-poshagovaya-en.html" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-  <a class="share-btn" href="https://www.reddit.com/submit?url=https%3A%2F%2Fanchorvaultcoin-hash.github.io%2Fanchor-vault-blog%2Fkak-polzovatsya-anchorvaultcoin-poshagovaya-en.html&title=How%20to%20Use%20AnchorVaultCoin%3A%20A%20Step-by-Step%20Guide%20for%20Beginners%20%E2%80%94%20In%20plain%20terms%20%E2%80%94%20how%20to%20set%20up%20a%20vault%2C%20deposit%20and%20withdraw%20crypto%2C%20and%20what%20to%20do%20if%20you%20lose%20access%20to%20your%20keys." target="_blank" rel="noopener noreferrer">Reddit</a>
+  <a class="share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fanchorvaultcoin-hash.github.io%2Fanchor-vault-blog%2Fkak-polzovatsya-anchorvaultcoin-poshagovaya-en.html&text=How%20to%20Use%20AnchorVaultCoin%3A%20Create%20a%20Vault%2C%20Deposit%2C%20Withdraw%20and%20What%20to%20Do%20If%20You%20Lose%20Your%20Keys%20%E2%80%94%20Step-by-step%20AnchorVaultCoin%20guide%3A%20how%20to%20create%20a%20vault%2C%20deposit%20and%20withdraw%2C%20and%20what%20to%20do%20if%20you%20lose%20your%20keys%20%E2%80%94%20panic%20withdrawal%2C%20emergency%20address%20and%20theft%20protection." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.11z"/></svg> X</a>
+  <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fanchorvaultcoin-hash.github.io%2Fanchor-vault-blog%2Fkak-polzovatsya-anchorvaultcoin-poshagovaya-en.html&text=How%20to%20Use%20AnchorVaultCoin%3A%20Create%20a%20Vault%2C%20Deposit%2C%20Withdraw%20and%20What%20to%20Do%20If%20You%20Lose%20Your%20Keys%20%E2%80%94%20Step-by-step%20AnchorVaultCoin%20guide%3A%20how%20to%20create%20a%20vault%2C%20deposit%20and%20withdraw%2C%20and%20what%20to%20do%20if%20you%20lose%20your%20keys%20%E2%80%94%20panic%20withdrawal%2C%20emergency%20address%20and%20theft%20protection." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M11.94 15.4l-.2 2.83c.29 0 .41-.12.56-.27l1.35-1.29 2.8 2.05c.51.29.88.141.02-.47l1.85-8.67c.17-.76-.28-1.06-.78-.88L4.4 13.1c-.75.29-.74.71-.13.9l3.5 1.098.12-5.11c.38-.25.73-.11.44.14z"/></svg> Telegram</a>
+  <a class="share-btn" href="https://api.whatsapp.com/send?text=How%20to%20Use%20AnchorVaultCoin%3A%20Create%20a%20Vault%2C%20Deposit%2C%20Withdraw%20and%20What%20to%20Do%20If%20You%20Lose%20Your%20Keys%20%E2%80%94%20Step-by-step%20AnchorVaultCoin%20guide%3A%20how%20to%20create%20a%20vault%2C%20deposit%20and%20withdraw%2C%20and%20what%20to%20do%20if%20you%20lose%20your%20keys%20%E2%80%94%20panic%20withdrawal%2C%20emergency%20address%20and%20theft%20protection.%20https%3A%2F%2Fanchorvaultcoin-hash.github.io%2Fanchor-vault-blog%2Fkak-polzovatsya-anchorvaultcoin-poshagovaya-en.html" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <a class="share-btn" href="https://www.reddit.com/submit?url=https%3A%2F%2Fanchorvaultcoin-hash.github.io%2Fanchor-vault-blog%2Fkak-polzovatsya-anchorvaultcoin-poshagovaya-en.html&title=How%20to%20Use%20AnchorVaultCoin%3A%20Create%20a%20Vault%2C%20Deposit%2C%20Withdraw%20and%20What%20to%20Do%20If%20You%20Lose%20Your%20Keys%20%E2%80%94%20Step-by-step%20AnchorVaultCoin%20guide%3A%20how%20to%20create%20a%20vault%2C%20deposit%20and%20withdraw%2C%20and%20what%20to%20do%20if%20you%20lose%20your%20keys%20%E2%80%94%20panic%20withdrawal%2C%20emergency%20address%20and%20theft%20protection." target="_blank" rel="noopener noreferrer">Reddit</a>
   <button class="share-btn" onclick="navigator.clipboard.writeText('https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya-en.html');this.textContent='Copied'" type="button">Copy link</button>
 </div>
 
@@ -398,7 +343,7 @@ https://x.com/Anchorvaultcoin</p>
 <hr>
 <p class="meta">AnchorVaultCoin — сервис хранения и переводов криптовалюты,
 где каждая операция подтверждается двумя отдельными ключами.
-<a href="https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/landing.html">Подробнее</a>.</p>
+<a href="https://anchorvaultcoin.com/">Подробнее</a>.</p>
 </div></main>
 <footer class="bottom"><div class="wrap">
   <div>© 2026 AnchorVaultCoin<span id="vc"><span id="vcn"></span></span></div>

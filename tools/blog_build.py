@@ -21,7 +21,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 POSTS_DIR = os.path.join(ROOT, "docs", "posts")
 OUT_DIR = os.path.join(ROOT, "docs")
 # Блог живёт отдельным репозиторием, основной сайт — соседним
-SITE_URL = "https://anchorvaultcoin-hash.github.io/anchor-vault-frontend"
+SITE_URL = "https://anchorvaultcoin.com"
 BASE_URL = "https://anchorvaultcoin-hash.github.io/anchor-vault-blog"
 BLOG_URL = BASE_URL
 
@@ -195,15 +195,15 @@ BLOG_DESC = ("Разборы реальных краж, простые объя�
 
 CSS = """
 :root{
-  --bg:#0b0d11; --bg2:#181e2c; --bg3:#0f1318;
-  --gold:#d4a843; --gold2:#b8911e;
-  --accent:#f97316; --accent2:#fdba74;
-  --text:#e2e8f0; --text2:#94a3b8; --text3:#7c8aa0;
-  --border:#2a3347;
+  --bg:#07101f; --bg2:#0e1c34; --bg3:#0a1529;
+  --gold:#e0b04a; --gold2:#b8862a;
+  --accent:#e0b04a; --accent2:#f3cf7a;
+  --text:#dfe6f3; --text2:#9fb0c8; --text3:#7f90aa;
+  --border:rgba(224,176,74,.28);
 }
 *{box-sizing:border-box}
 body{
-  margin:0; background:var(--bg); color:var(--text);
+  margin:0; background:radial-gradient(1200px 600px at 70% -10%,rgba(224,176,74,.10),transparent 60%),var(--bg); color:var(--text);
   font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
   line-height:1.7; -webkit-font-smoothing:antialiased;
 }
@@ -211,19 +211,25 @@ a{color:var(--gold); text-decoration:none}
 a:hover{color:var(--accent2); text-decoration:underline}
 .wrap{max-width:720px; margin:0 auto; padding:0 20px}
 header.top{
-  border-bottom:1px solid var(--border); background:var(--bg3);
+  border-bottom:1px solid var(--border); background:rgba(7,16,31,.92);
   position:sticky; top:0; z-index:10; backdrop-filter:blur(8px);
 }
-header.top .wrap{display:flex; align-items:center; justify-content:space-between; height:60px}
-.brand{font-weight:700; font-size:17px; color:var(--text); letter-spacing:-.2px}
+header.top .wrap{display:flex; align-items:center; justify-content:space-between; min-height:64px; max-width:1100px; flex-wrap:wrap; gap:8px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text)}.brand:hover{text-decoration:none}.brand b{display:block;font-family:Georgia,serif;font-size:19px;color:var(--gold);line-height:1.1}.brand small{display:block;font-size:11px;color:var(--text2);letter-spacing:.04em}.brand img{border-radius:50%;box-shadow:0 0 14px rgba(224,176,74,.45)}
+.nav{display:flex;align-items:center;flex-wrap:wrap;gap:4px}.nav .open{margin-left:14px;padding:7px 14px;border-radius:9px;background:linear-gradient(180deg,#f0c35c,#c8922c);color:#1a1205;font-weight:700}.nav .open:hover{color:#1a1205;filter:brightness(1.08)}
 .brand span{color:var(--gold)}
 .nav a{color:var(--text2); font-size:14px; margin-left:20px}
 .nav a:hover{color:var(--gold); text-decoration:none}
 .nav .soc{display:inline-flex; align-items:center; gap:6px}
 .nav .soc svg{opacity:.85}
 @media(max-width:560px){.nav .soc span{display:none} .nav .soc{margin-left:16px}}
-main{padding:48px 0 72px}
-h1{font-size:34px; line-height:1.25; margin:0 0 14px; letter-spacing:-.6px}
+main{padding:36px 0 72px}
+main>.wrap{background:linear-gradient(180deg,rgba(14,28,52,.92),rgba(8,17,33,.92));border:1px solid var(--border);border-radius:16px;padding:30px 34px;box-shadow:0 10px 30px rgba(0,0,0,.35);max-width:820px}
+h1{color:var(--gold);font-family:Georgia,serif}
+table{width:100%;border-collapse:collapse;margin:0 0 22px;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--border);padding:8px 12px;text-align:left}th{background:rgba(224,176,74,.10);color:var(--gold)}
+@media(max-width:600px){main>.wrap{padding:20px 16px;border-radius:12px;margin:0 10px}}
+h1{font-size:34px; line-height:1.25; font-weight:700; margin:0 0 14px; letter-spacing:-.6px}
 h2{font-size:23px; margin:38px 0 12px; letter-spacing:-.3px}
 h3{font-size:19px; margin:30px 0 10px; color:var(--gold)}
 p{margin:0 0 18px; color:var(--text)}
@@ -349,9 +355,9 @@ SHARE_LABELS = {
     "zh": {"copy": "复制链接", "copied": "已复制"},
 }
 UI = {
-    "ru": {"blog": "Блог", "about": "О сервисе", "back": "← Все статьи", "guide": "Как пользоваться"},
-    "en": {"blog": "Blog", "about": "About", "back": "← All articles", "guide": "How it works"},
-    "zh": {"blog": "博客", "about": "关于我们", "back": "← 所有文章", "guide": "使用指南"},
+    "ru": {"blog": "Блог", "about": "О сервисе", "back": "← Все статьи", "guide": "Как пользоваться", "open": "Открыть пульт"},
+    "en": {"blog": "Blog", "about": "About", "back": "← All articles", "guide": "How it works", "open": "Open panel"},
+    "zh": {"blog": "博客", "about": "关于我们", "back": "← 所有文章", "guide": "使用指南", "open": "打开控制台"},
 }
 
 # Статья-гайд "как пользоваться" — по одной на каждый язык, все три уже
@@ -389,17 +395,18 @@ def page(title, description, canonical, body, lang="ru", jsonld="", lang_switch=
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="brand" href="{SITE_URL}/landing.html" style="display:flex;align-items:center;gap:8px">
-    <img src="{BLOG_URL}/favicon.png" alt="" width="28" height="28" style="border-radius:50%">
-    Anchor<span>Vault</span>Coin
+  <a class="brand" href="{SITE_URL}/">
+    <img src="{BLOG_URL}/favicon.png" alt="" width="40" height="40">
+    <span><b>AnchorVaultCoin</b><small>Ethereum BTC/LTC</small></span>
   </a>
   <nav class="nav">
     <a href="{BLOG_URL}/">{ui["blog"]}</a>
-    <a href="{SITE_URL}/landing.html">{ui["about"]}</a>
+    <a href="{SITE_URL}/">{ui["about"]}</a>
     <a href="{BLOG_URL}/{GUIDE_SLUG.get(lang, GUIDE_SLUG['ru'])}.html">{ui["guide"]}</a>
     <a class="soc" href="https://x.com/Anchorvaultcoin" aria-label="X">{IC_X}<span>X</span></a>
     <a class="soc" href="https://t.me/AnchorVaultCoin" aria-label="Telegram">{IC_TG}<span>Telegram</span></a>
     {lang_switch}
+    <a class="open" href="{SITE_URL}/pulse.html">🚀 {ui["open"]}</a>
   </nav>
 </div></header>
 <main><div class="wrap">
@@ -551,7 +558,7 @@ def main():
 "datePublished":"{date}","inLanguage":"{lang}",
 "mainEntityOfPage":{{"@type":"WebPage","@id":"{url}"}},
 "image":"{SITE_URL}/og.png",
-"author":{{"@type":"Organization","name":"{SITE_NAME}","url":"{SITE_URL}/landing.html"}},
+"author":{{"@type":"Organization","name":"{SITE_NAME}","url":"{SITE_URL}/"}},
 "publisher":{{"@type":"Organization","name":"{SITE_NAME}",
 "logo":{{"@type":"ImageObject","url":"{SITE_URL}/og.png"}}}}}}
 </script>'''.replace("'", '"')
@@ -583,7 +590,7 @@ def main():
 <hr>
 <p class="meta">AnchorVaultCoin — сервис хранения и переводов криптовалюты,
 где каждая операция подтверждается двумя отдельными ключами.
-<a href="{SITE_URL}/landing.html">Подробнее</a>.</p>'''
+<a href="{SITE_URL}/">Подробнее</a>.</p>'''
 
         with open(os.path.join(OUT_DIR, f"{slug}.html"), "w", encoding="utf-8") as f:
             f.write(page(f"{title} — {SITE_NAME}", desc, url, article, lang, jsonld, lang_switch, hreflang_tags))
