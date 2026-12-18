@@ -32,7 +32,7 @@ group: ancr-vs-ankr-kak-ne-pereputat-tokeny
 
 ## Что такое ANCR
 
-ANCR — утилити-токен экосистемы AnchorVaultCoin. Его контракт развёрнут в Ethereum Mainnet. В Etherscan имя токена отображается как **AnchorCoin** — это короткое имя, записанное в контракте; тикер токена — **ANCR**.
+ANCR — утилити-токен экосистемы AnchorVaultCoin. Его контракт развёрнут в Ethereum Mainnet. В сети Ethereum это токен **AnchorVaultCoin (ANCR)**. В материалах проекта бренд всегда указывается полностью: **AnchorVaultCoin**.
 
 По опубликованной документации проекта:
 
