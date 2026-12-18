@@ -71,7 +71,7 @@ AnchorVaultCoin — это некастодиальное хранилище, к
 
 Открытый код без скрытых функций
 
-AnchorVaultCoin построен именно на этих принципах. 351 тест пройден. Аудит Hexens в процессе. Код открыт.
+AnchorVaultCoin построен именно на этих принципах. 351 тест пройден. Аудит Hexens завершен. Код открыт.
 
 Почему AnchorVaultCoin — не «очередной кошелёк»
 Потому что мы честно говорим, чего не делаем:
@@ -86,20 +86,30 @@ AnchorVaultCoin построен именно на этих принципах. 
 
 AnchorVaultCoin — только для защиты активов.
 
-И только для тех, у кого есть что защищать: от $10 000 и выше.
+И только для тех, у кого есть что защищать.
 
 Что делать прямо сейчас?
 Твои деньги заслуживают лучшего, чем «надеюсь, меня не взломают».
 
 AnchorVaultCoin даёт тебе контроль, а не надежду.
 
-Лендинг → https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/landing.html
+Официальный сайт → https://anchorvaultcoin.com
 
 Блог с разборами реальных краж → https://anchorvaultcoin-hash.github.io/anchor-vault-blog/
 
 X (Twitter) → https://x.com/Anchorvaultcoin
 
 Telegram-канал → https://t.me/AnchorVaultCoin
+
+YouTube → https://youtu.be/Dqsqx3xIGIA
+
+Rutube →  https://rutube.ru/video/e6c44dd9d3e4a44c8b091163e14a618e
+
+VK → https://vk.ru/anchorvaultcoin
+
+MAX → https://max.ru/channel_anchorvaultcoin
+
+
 
 Подписывайся. Читай. Проверяй. И переводи свои активы в сейф, который не взломают даже если украдут твой кошелёк.
 
