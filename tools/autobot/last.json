@@ -1,0 +1,22 @@
+{
+ "topic": "hack",
+ "image": "/home/runner/work/anchor-vault-blog/anchor-vault-blog/docs/img/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa.jpg",
+ "image_url": "https://blog.anchorvaultcoin.com/img/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa.jpg",
+ "posts": {
+  "ru": {
+   "title": "Защита криптовалюты от кражи: утечка в Casa",
+   "social": "Провайдер биткоин-кошельков Casa сообщил об утечке данных клиентов. Злоумышленники получили доступ к адресам электронной почты и деталям подписок. Разбираем инцидент, угрозу целевого фишинга и способы защиты цифровых активов от злоумышленников. 🛡️💻🔐",
+   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa.html"
+  },
+  "en": {
+   "title": "Protect crypto from theft: Casa data breach analysis",
+   "social": "Bitcoin wallet provider Casa reported a customer data leak affecting emails and subscription details. We analyze the incident, targeted phishing threats, and how to protect crypto from theft using advanced security practices. 🛡️💻🔐",
+   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa-en.html"
+  },
+  "zh": {
+   "title": "防止加密货币被盗：Casa 数据泄露事件解析",
+   "social": "比特币钱包服务商 Casa 发生客户数据泄露，黑客获取了邮箱地址与订阅详情。本文深入剖析该事件、精准钓鱼威胁，并探讨如何通过有效策略实现钱包被盗后的资产保护。 🛡️💻🔐",
+   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa-zh.html"
+  }
+ }
+}

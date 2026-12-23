@@ -71,3 +71,6 @@
 - [多签没能保住 15 亿美元：Bybit 和 WazirX 的签名者如何&quot;盲签 — AnchorVaultCoin](https://blog.anchorvaultcoin.com/bybit-wazirx-multisig-vslepuyu-zh.html)
 - [Why Everyone Who Holds Crypto Needs a Crypto Vault — AnchorVaultCoin](https://blog.anchorvaultcoin.com/pochemu-kriptoseyf-nuzhen-kazhdomu-en.html)
 - [为什么每个持有加密货币的人都需要加密金库 — AnchorVaultCoin](https://blog.anchorvaultcoin.com/pochemu-kriptoseyf-nuzhen-kazhdomu-zh.html)
+- [Защита криптовалюты от кражи: утечка в Casa](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa.html)
+- [Protect crypto from theft: Casa data breach analysis](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa-en.html)
+- [防止加密货币被盗：Casa 数据泄露事件解析](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa-zh.html)
