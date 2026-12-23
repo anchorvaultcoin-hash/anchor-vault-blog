@@ -59,7 +59,10 @@ def chat(system, user, max_tokens=4000):
             print(r.text[:300]); time.sleep(30 * (attempt + 1)); continue
         if r.status_code >= 400:
             sys.exit(f"Ошибка модели {r.status_code}: {r.text[:500]}")
-        return r.json()["choices"][0]["message"]["content"].strip()
+        try:
+            return r.json()["choices"][0]["message"]["content"].strip()
+        except Exception:
+            print("ответ не JSON:", r.text[:800]); time.sleep(20)
     sys.exit(f"Модель не ответила: {r.status_code} {r.text[:300]}")
 
 
