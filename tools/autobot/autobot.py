@@ -6,7 +6,7 @@
     python3 tools/autobot/autobot.py            # сгенерировать и собрать
     python3 tools/autobot/autobot.py --dry-run  # только текст в stdout, без записи
 
-Ключ модели: GITHUB_TOKEN (GitHub Models, бесплатный лимит) или DEEPSEEK_API_KEY.
+Ключ модели: GEMINI_API_KEY (бесплатно) / GROQ_API_KEY / DEEPSEEK_API_KEY / GitHub Models.
 Результат для публикации в соцсети: tools/autobot/last.json
 """
 import datetime as dt
@@ -39,35 +39,42 @@ BANNED = [r"штраф", r"\bUTXO\b", r"AnchorVault(?!Coin)", r"владел", r
           r"penalt", r"guaranteed (profit|return|safety)", r"罚款"]
 
 # ---------- модель ----------
-def chat(system, user, max_tokens=4000):
-    if os.environ.get("DEEPSEEK_API_KEY"):
-        url, key, model = "https://api.deepseek.com/chat/completions", os.environ["DEEPSEEK_API_KEY"], "deepseek-chat"
-    else:
-        url = "https://models.github.ai/inference/chat/completions"
-        key = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_MODELS_TOKEN")
-        model = os.environ.get("AUTOBOT_MODEL", "openai/gpt-4.1")
-    if not key:
-        sys.exit("Нет ключа модели: GITHUB_TOKEN (GitHub Models) или DEEPSEEK_API_KEY")
-    body = {"model": model, "temperature": 0.7, "max_tokens": max_tokens,
-            "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
-    endpoints = [(url, model)]
-    if "models.github.ai" in url:  # запасной адрес GitHub Models
-        endpoints.append(("https://models.inference.ai.azure.com/chat/completions", model.split("/")[-1]))
-    r = None
-    for attempt in range(6):
-        ep, mdl = endpoints[attempt % len(endpoints)]
-        r = requests.post(ep, json={**body, "model": mdl}, timeout=300, allow_redirects=False,
-                          headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
-                                   "Accept": "application/json"})
-        print("модель:", ep, mdl, r.status_code, r.headers.get("content-type"), r.headers.get("location", ""))
-        try:
-            return r.json()["choices"][0]["message"]["content"].strip()
-        except Exception:
-            print("ответ:", r.text[:500])
-        if r.status_code in (401, 403) and len(endpoints) == 1:
-            break
-        time.sleep(5 if attempt % len(endpoints) == 0 else 30)
-    sys.exit(f"Модель не ответила: {r.status_code if r is not None else '-'}")
+def providers():
+    """Бесплатные по умолчанию: Gemini (ключ aistudio.google.com), Groq; платный запасной — DeepSeek;
+    последним — GitHub Models (без ключа, но не на всех аккаунтах отвечает)."""
+    E = os.environ.get
+    out = []
+    if E("GEMINI_API_KEY"):
+        for m in [E("AUTOBOT_MODEL") or "gemini-2.5-flash", "gemini-flash-latest"]:
+            out.append(("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", E("GEMINI_API_KEY"), m))
+    if E("GROQ_API_KEY"):
+        out.append(("https://api.groq.com/openai/v1/chat/completions", E("GROQ_API_KEY"), "llama-3.3-70b-versatile"))
+    if E("DEEPSEEK_API_KEY"):
+        out.append(("https://api.deepseek.com/chat/completions", E("DEEPSEEK_API_KEY"), "deepseek-chat"))
+    if E("GITHUB_TOKEN"):
+        out.append(("https://models.github.ai/inference/chat/completions", E("GITHUB_TOKEN"), "openai/gpt-4.1"))
+    return out
+
+
+def chat(system, user, max_tokens=8000):
+    prov = providers()
+    if not prov:
+        sys.exit("Нет ключа модели: добавьте секрет GEMINI_API_KEY (бесплатно, aistudio.google.com)")
+    msgs = [{"role": "system", "content": system}, {"role": "user", "content": user}]
+    for attempt in range(2):
+        for url, key, model in prov:
+            try:
+                r = requests.post(url, timeout=300, allow_redirects=False,
+                                  json={"model": model, "temperature": 0.7, "max_tokens": max_tokens, "messages": msgs},
+                                  headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
+                print("модель:", model, r.status_code)
+                txt = r.json()["choices"][0]["message"]["content"].strip()
+                if len(txt) > 200:
+                    return txt
+            except Exception as e:
+                print("  нет ответа:", str(e)[:120], getattr(r, "text", "")[:200] if "r" in dir() else "")
+        time.sleep(60)
+    sys.exit("Ни одна модель не ответила")
 
 
 HEADER_FMT = """Ответ строго в формате:
