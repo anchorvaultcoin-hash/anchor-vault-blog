@@ -45,7 +45,7 @@ def providers():
     E = os.environ.get
     out = []
     if E("GEMINI_API_KEY"):
-        for m in [E("AUTOBOT_MODEL") or "gemini-2.5-flash", "gemini-flash-latest"]:
+        for m in [E("AUTOBOT_MODEL") or "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"]:
             out.append(("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", E("GEMINI_API_KEY"), m))
     if E("GROQ_API_KEY"):
         out.append(("https://api.groq.com/openai/v1/chat/completions", E("GROQ_API_KEY"), "llama-3.3-70b-versatile"))
@@ -61,7 +61,7 @@ def chat(system, user, max_tokens=8000):
     if not prov:
         sys.exit("Нет ключа модели: добавьте секрет GEMINI_API_KEY (бесплатно, aistudio.google.com)")
     msgs = [{"role": "system", "content": system}, {"role": "user", "content": user}]
-    for attempt in range(2):
+    for attempt in range(4):
         for url, key, model in prov:
             r = None
             try:
@@ -74,7 +74,7 @@ def chat(system, user, max_tokens=8000):
                     return txt
             except Exception as e:
                 print("  нет ответа:", str(e)[:120], getattr(r, "text", "")[:200])
-        time.sleep(60)
+        time.sleep(90)  # 503 «высокая нагрузка» у бесплатного тарифа обычно проходит за минуту-две
     sys.exit("Ни одна модель не ответила")
 
 
