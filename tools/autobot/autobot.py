@@ -257,6 +257,73 @@ def build(new_files, slugs, page):
     shutil.rmtree(tmp, ignore_errors=True)
 
 
+DRAFTS_URL = "https://raw.githubusercontent.com/anchorvaultcoin-hash/anchor-vault-frontend/main/bot/drafts.json"
+COMMON = {"Crypto", "Bitcoin", "Ethereum", "Hack", "Hacker", "Hackers", "Exploit", "After", "With", "From", "Says",
+          "Million", "Billion", "Users", "Wallet", "Wallets", "Attack", "Attacker", "Stolen", "Funds", "DeFi", "North",
+          "Korean", "Lazarus", "Phishing", "Scam", "This", "That", "What", "How", "Why", "Over", "Into", "Their", "Drained"}
+
+
+def names(title):
+    return {w.strip("’'\".,:;()") for w in title.split() if w[:1].isupper() and len(w) > 3} - COMMON
+
+
+def pick_hack(state):
+    """Свежая новость о взломе из сборщика (bot/drafts.json в репо сайта), ещё не разобранная
+    и не о том же инциденте, что недавние разборы."""
+    try:
+        drafts = requests.get(DRAFTS_URL, timeout=30).json()
+    except Exception as e:
+        print("сборщик недоступен:", e); return None
+    since = (dt.date.today() - dt.timedelta(days=6)).isoformat()
+    used = set(state.get("hack_links", []))
+    recent = set().union(*[set(n) for n in state.get("hack_names", [])[-12:]]) if state.get("hack_names") else set()
+    for d in sorted(drafts, key=lambda x: x.get("collected", ""), reverse=True):
+        if d.get("collected", "") < since or d["link"] in used or (names(d["title"]) & recent):
+            continue
+        try:
+            html_ = requests.get(d["link"], timeout=30, headers={"User-Agent": "Mozilla/5.0"}).text
+        except Exception:
+            continue
+        txt = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", html_, flags=re.S | re.I)
+        paras = [re.sub(r"<[^>]+>", " ", p_) for p_ in re.findall(r"<p[^>]*>(.*?)</p>", txt, re.S | re.I)]
+        text = re.sub(r"\s+", " ", " ".join(paras)).strip()
+        if len(text) < 800:
+            continue
+        related = [x["title"] for x in drafts if names(x["title"]) & names(d["title"]) and x["link"] != d["link"]][:6]
+        return {"draft": d, "text": text[:7000], "related": related}
+    return None
+
+
+def write_hack(h):
+    d = h["draft"]
+    system = ("Ты — главный редактор блога AnchorVaultCoin о безопасности криптовалюты. Пишешь по-русски подробные, "
+              "интересные разборы свежих взломов. Факты об инциденте берёшь ТОЛЬКО из присланного текста источника "
+              "(не копируешь его, пересказываешь своими словами); чего там нет — не утверждаешь, пишешь «по данным "
+              "источника» и «детали уточняются». Факты о проекте — только из списка ниже.\n\n" + FACTS)
+    user = f"""Напиши разбор свежего инцидента (1200–1600 слов).
+Источник: {d['source']} — {d['title']} ({d['link']}), дата: {d.get('date','')}.
+Другие заголовки по теме: {'; '.join(h['related']) or '—'}
+
+Структура: что случилось (коротко, с цифрами из источника) → как, по имеющимся данным, сработала атака →
+корень проблемы (одна точка отказа, подмена интерфейса, украденные ключи и т.п.) → жизненная ситуация: как такое
+бьёт по обычному пользователю / DAO / бирже (вымышленный пример, явно как пример) → что изменил бы подход
+AnchorVaultCoin и чего он НЕ решает (если механизм атаки не связан с хранением ключей — честно скажи) →
+5–7 практических шагов → вывод. Подзаголовки H2 (##). В конце строка «Источник: [{d['source']}]({d['link']})».
+Один раз дай ссылку на {SITE}/security/ и один раз на {SITE}/ .
+Ключевые фразы (естественно, 1–2 раза): защита криптовалюты от кражи, защита активов при компрометации кошелька, некастодиальный криптовалютный сейф.
+
+ТЕКСТ ИСТОЧНИКА (только для фактов):
+{h['text']}
+
+{HEADER_FMT}"""
+    return parse(chat(system, user))
+
+
+HACK_TOPIC = {"id": "hack", "page": "security",
+              "keys_en": ["protect crypto from theft", "wallet compromise protection", "non-custodial crypto vault"],
+              "keys_zh": ["防止加密货币被盗", "钱包被盗后的资产保护"]}
+
+
 def main():
     dry = "--dry-run" in sys.argv
     state = json.load(open(STATE)) if os.path.exists(STATE) else {"used": []}
@@ -266,10 +333,18 @@ def main():
     pick = os.environ.get("AUTOBOT_TOPIC")
     todo = [t for t in TOPICS if t["id"] not in state["used"]] or TOPICS
     t = next((x for x in TOPICS if x["id"] == pick), None) or todo[0]
-    print("Тема:", t["id"])
+    hack = None
+    # чередование: после плановой статьи — разбор свежего взлома из сборщика (если есть)
+    if pick == "hack" or (not pick and state.get("last_kind") != "hack"):
+        hack = pick_hack(state)
+    if hack:
+        t = HACK_TOPIC
+        print("Разбор взлома:", hack["draft"]["title"])
+    else:
+        print("Тема:", t["id"])
 
     for attempt in range(2):
-        ru_meta, ru_body = write_ru(t)
+        ru_meta, ru_body = write_hack(hack) if hack else write_ru(t)
         bad = lint(ru_meta["title"] + ru_body + ru_meta["social"])
         if not bad:
             break
@@ -291,7 +366,7 @@ def main():
     if os.path.exists(os.path.join(DOCS, group + ".html")):
         group += "-" + date.replace("-", "")
     img_rel = f"img/{group}.jpg"
-    make_image(ru_meta.get("image_prompt") or t["topic"], os.path.join(DOCS, img_rel))
+    make_image(ru_meta.get("image_prompt") or t.get("topic", "crypto hack investigation"), os.path.join(DOCS, img_rel))
     img_url = f"{BLOG}/{img_rel}"
     slugs, titles = {}, {}
     for lang, (m, b) in out.items():
@@ -302,7 +377,12 @@ def main():
     build(titles, slugs, t["page"])
 
     state["last_date"] = date
-    state["used"] = [u for u in state["used"] if u != t["id"]] + [t["id"]]
+    state["last_kind"] = "hack" if hack else "topic"
+    if hack:
+        state["hack_links"] = (state.get("hack_links", []) + [hack["draft"]["link"]])[-200:]
+        state["hack_names"] = (state.get("hack_names", []) + [sorted(names(hack["draft"]["title"]))])[-30:]
+    elif t["id"] in [x["id"] for x in TOPICS]:
+        state["used"] = [u for u in state["used"] if u != t["id"]] + [t["id"]]
     if len(state["used"]) >= len(TOPICS):
         state["used"] = state["used"][-3:]  # круг пройден — начать заново, кроме трёх последних
     json.dump(state, open(STATE, "w"), ensure_ascii=False, indent=1)
