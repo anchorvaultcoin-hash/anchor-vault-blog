@@ -9,7 +9,7 @@ group: chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili
 
 Главная идея
 
-![2 ключа безопасности](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili.jpg)
+![2 ключа безопасности](https://blog.anchorvaultcoin.com/img/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili.jpg)
 *2 ключа безопасности*
 
 Самая опасная ситуация в обычном криптокошельке проста: если злоумышленник получил доступ к приватному ключу или seed-фразе, он может получить контроль над активами этого кошелька.

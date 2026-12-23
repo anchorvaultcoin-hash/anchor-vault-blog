@@ -9,7 +9,7 @@ group: a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu
 
 When you're holding a serious amount of crypto, your backup address should be kept somewhere else entirely.
 
-![Hidden seed phrases](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu.png)
+![Hidden seed phrases](https://blog.anchorvaultcoin.com/img/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu.png)
 *Hidden seed phrases*
 
 Somewhere so far off the grid that if your main wallet gets compromised, you'll need to:

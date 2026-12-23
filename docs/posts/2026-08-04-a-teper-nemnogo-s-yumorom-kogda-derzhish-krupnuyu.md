@@ -9,7 +9,7 @@ group: a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu
 
 Когда держишь крупную сумму в крипте, резервный адрес лучше хранить отдельно.
 
-![спрятанные сид-фразы](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu.jpg)
+![спрятанные сид-фразы](https://blog.anchorvaultcoin.com/img/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu.jpg)
 *спрятанные сид-фразы*
 
 Настолько отдельно, чтобы при компрометации основного кошелька тебе пришлось:

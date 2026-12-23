@@ -9,7 +9,7 @@ group: ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu
 
 Если вы читаете это в панике — пролистайте сразу к разделу «Что делать прямо сейчас». Остальное прочитаете потом.
 
-![Список слов на бумаге — секрет, который открывает доступ ко всем средствам сразу](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu.png)
+![Список слов на бумаге — секрет, который открывает доступ ко всем средствам сразу](https://blog.anchorvaultcoin.com/img/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu.png)
 *Список слов на бумаге — секрет, который открывает доступ ко всем средствам сразу*
 
 Что произойдёт в ближайшие минуты

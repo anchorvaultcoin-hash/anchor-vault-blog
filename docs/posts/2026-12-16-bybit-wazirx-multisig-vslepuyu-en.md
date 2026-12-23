@@ -7,7 +7,7 @@ slug: bybit-wazirx-multisig-vslepuyu-en
 group: bybit-wazirx-multisig-vslepuyu
 ---
 
-![Multisig Did Not Save $1.5B: How Bybit and WazirX Signers Signed Blind](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/bybit-wazirx-multisig-vslepuyu.jpg)
+![Multisig Did Not Save $1.5B: How Bybit and WazirX Signers Signed Blind](https://blog.anchorvaultcoin.com/img/bybit-wazirx-multisig-vslepuyu.jpg)
 
 On 21 February 2025 about $1.46 billion in ETH was taken from Bybit in a single transaction — the largest theft at that time. Half a year earlier, on 18 July 2024, WazirX lost $235 million in a similar way. The scheme was the same in both cases, and it is scarier than any smart-contract exploit.
 

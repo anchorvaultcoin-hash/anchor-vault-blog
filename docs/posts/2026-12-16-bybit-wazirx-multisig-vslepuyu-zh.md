@@ -7,7 +7,7 @@ slug: bybit-wazirx-multisig-vslepuyu-zh
 group: bybit-wazirx-multisig-vslepuyu
 ---
 
-![多签没能保住 15 亿美元：Bybit 和 WazirX 的签名者如何"盲签"](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/bybit-wazirx-multisig-vslepuyu.jpg)
+![多签没能保住 15 亿美元：Bybit 和 WazirX 的签名者如何"盲签"](https://blog.anchorvaultcoin.com/img/bybit-wazirx-multisig-vslepuyu.jpg)
 
 2025 年 2 月 21 日，Bybit 在一笔交易中被盗约 14.6 亿美元的 ETH——当时史上最大的盗窃案。半年前的 2024 年 7 月 18 日，WazirX 以类似方式损失了 2.35 亿美元。两起事件的手法相同，而且比任何智能合约漏洞都更可怕。
 

@@ -7,7 +7,7 @@ slug: vzlom-binance-6-3-mlrd
 group: vzlom-binance-6-3-mlrd
 ---
 
-![Взлом Binance на $6,3 млрд: криптография устояла, авторизация — нет](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/vzlom-binance-6-3-mlrd.jpg)
+![Взлом Binance на $6,3 млрд: криптография устояла, авторизация — нет](https://blog.anchorvaultcoin.com/img/vzlom-binance-6-3-mlrd.jpg)
 
 29 октября с горячих кошельков Binance на десяти сетях вывели около $6,3 млрд. 3 ноября биржа опубликовала пост-мортем — и там нет взлома криптографии. Признаков утечки приватного ключа Binance не нашла.
 

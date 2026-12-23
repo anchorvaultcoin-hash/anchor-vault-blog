@@ -20,7 +20,7 @@ pinned: true
 6. [Независимый аудит](#audit)
 7. [Частые вопросы](#faq)
 
-![инструкция как пользоваться AnchorVaultCoin](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/kak-polzovatsya-anchorvaultcoin-poshagovaya.jpg)
+![инструкция как пользоваться AnchorVaultCoin](https://blog.anchorvaultcoin.com/img/kak-polzovatsya-anchorvaultcoin-poshagovaya.jpg)
 *инструкция как пользоваться AnchorVaultCoin*
 
 ## Что такое AnchorVaultCoin простыми словами {#what-is}
@@ -97,10 +97,10 @@ AnchorVaultCoin устроен иначе. Ваши средства лежат 
 
 ## Читайте также
 
-- [Как пользоваться криптосейфом: 3 адреса и три уровня защиты](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri.html)
-- [Что произойдёт, если украли приватный ключ или seed-фразу](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili.html)
-- [Украли сид-фразу: что происходит дальше](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu.html)
-- [Отравление адреса: как копипаст стоил $50 миллионов](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/otravlenie-adresa.html)
+- [Как пользоваться криптосейфом: 3 адреса и три уровня защиты](https://blog.anchorvaultcoin.com/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri.html)
+- [Что произойдёт, если украли приватный ключ или seed-фразу](https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili.html)
+- [Украли сид-фразу: что происходит дальше](https://blog.anchorvaultcoin.com/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu.html)
+- [Отравление адреса: как копипаст стоил $50 миллионов](https://blog.anchorvaultcoin.com/otravlenie-adresa.html)
 - [Безопасность: как работают два ключа](https://anchorvaultcoin.com/security/)
 - [Частые вопросы об AnchorVaultCoin](https://anchorvaultcoin.com/faq/)
 

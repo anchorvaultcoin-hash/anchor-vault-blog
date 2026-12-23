@@ -9,7 +9,7 @@ group: otravlenie-adresa
 
 I'll start with a story that turns the usual security advice on its head.
 
-![The trial translation was successful — and it was precisely this that served as the signal for the thief.](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/otravlenie-adresa.jpg)
+![The trial translation was successful — and it was precisely this that served as the signal for the thief.](https://blog.anchorvaultcoin.com/img/otravlenie-adresa.jpg)
 *The trial translation was successful — and it was precisely this that served as the signal for the thief.*
 
 In December 2025, someone was about to transfer $50 million in USDT. They acted prudently: first sent a test amount of $50, confirmed the funds arrived, and only then sent the full sum. That's what every security guide recommends.

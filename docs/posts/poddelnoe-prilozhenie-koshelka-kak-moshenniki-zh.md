@@ -11,7 +11,7 @@ group: poddelnoe-prilozhenie-koshelka-kak-moshenniki
 
 一个普通应用如何导致加密货币丢失
 
-![伪造加密货币钱包：骗子如何通过应用程序窃取加密货币](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/poddelnoe-prilozhenie-koshelka-kak-moshenniki.png)
+![伪造加密货币钱包：骗子如何通过应用程序窃取加密货币](https://blog.anchorvaultcoin.com/img/poddelnoe-prilozhenie-koshelka-kak-moshenniki.png)
 *伪造加密货币钱包：骗子如何通过应用程序窃取加密货币*
 
 2021年11月，加密货币用户遭遇了最具代表性的骗局之一：诈骗者在微软商店中上架了一个伪造的Ledger Live应用。人们搜索管理硬件钱包的官方工具，找到一个相似名称，安装程序，并将能够访问资金的数据交给了诈骗者。

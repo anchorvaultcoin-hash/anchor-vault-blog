@@ -10,7 +10,7 @@ pinned: true
 
 Если вы впервые сталкиваетесь с криптосейфом, всё может показаться сложнее, чем есть на самом деле. На практике главное — правильно подготовить три адреса и выбрать подходящий уровень защиты.
 
-![3 ключа 3 сейфа Как пользоваться?](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri.jpg)
+![3 ключа 3 сейфа Как пользоваться?](https://blog.anchorvaultcoin.com/img/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri.jpg)
 *3 ключа 3 сейфа Как пользоваться?*
 
 ### Сначала — три разных адреса

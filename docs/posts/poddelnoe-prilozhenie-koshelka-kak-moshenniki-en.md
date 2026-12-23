@@ -9,7 +9,7 @@ group: poddelnoe-prilozhenie-koshelka-kak-moshenniki
 
 ## How an Ordinary App Led to Cryptocurrency Loss
 
-![Fake crypto wallets: how scammers steal cryptocurrency through apps](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/poddelnoe-prilozhenie-koshelka-kak-moshenniki.png)
+![Fake crypto wallets: how scammers steal cryptocurrency through apps](https://blog.anchorvaultcoin.com/img/poddelnoe-prilozhenie-koshelka-kak-moshenniki.png)
 *Fake crypto wallets: how scammers steal cryptocurrency through apps*
 
 In November 2021, cryptocurrency users encountered one of the most telling schemes: scammers placed a fake Ledger Live app in the Microsoft Store. People searching for the official tool to manage their hardware wallet found a similar-looking name, installed the program, and handed scammers the data needed to access their funds.

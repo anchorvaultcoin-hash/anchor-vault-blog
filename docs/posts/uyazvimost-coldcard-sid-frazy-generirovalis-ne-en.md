@@ -9,7 +9,7 @@ group: uyazvimost-coldcard-sid-frazy-generirovalis-ne
 
 On July 30, 2026, 594 BTC — around $38 million at the time — vanished from roughly five hundred Bitcoin wallets in 25 minutes. The owners hadn't clicked phishing links, hadn't entered their seed phrase on any rogue website, and hadn't connected their devices to the internet. Some hadn't opened their wallets in months. The device holding the keys was a Coldcard, one of the most respected hardware wallets on the market, designed specifically to never touch the network.
 
-![A single physical roll of the dice is randomness that no line of code can break.](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/uyazvimost-coldcard-sid-frazy-generirovalis-ne.png)
+![A single physical roll of the dice is randomness that no line of code can break.](https://blog.anchorvaultcoin.com/img/uyazvimost-coldcard-sid-frazy-generirovalis-ne.png)
 *A single physical roll of the dice is randomness that no line of code can break.*
 
 By that evening, it was clear this wasn't an isolated incident. By early August, the total had grown to $89 million across more than 4,500 addresses. The cause wasn't theft. The cause was that the seed phrases for these wallets had never been truly random in the first place.

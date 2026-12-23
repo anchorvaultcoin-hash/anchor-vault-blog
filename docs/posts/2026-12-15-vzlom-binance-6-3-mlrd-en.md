@@ -7,7 +7,7 @@ slug: vzlom-binance-6-3-mlrd-en
 group: vzlom-binance-6-3-mlrd
 ---
 
-![The $6.3B Binance Hack: Cryptography Held, Authorization Did Not](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/vzlom-binance-6-3-mlrd.jpg)
+![The $6.3B Binance Hack: Cryptography Held, Authorization Did Not](https://blog.anchorvaultcoin.com/img/vzlom-binance-6-3-mlrd.jpg)
 
 On 29 October about $6.3 billion was drained from Binance hot wallets across ten networks. On 3 November the exchange published a post-mortem — and it describes no break of cryptography. Binance found no sign that a private key had leaked.
 

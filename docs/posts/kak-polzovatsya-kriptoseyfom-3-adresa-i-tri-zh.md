@@ -43,7 +43,7 @@ group: kak-polzovatsya-kriptoseyfom-3-adresa-i-tri
 
 第一次接触加密金库，你可能会觉得这事儿比实际复杂。说白了，核心就两件事：准备好三个不同的地址，再挑一个合适的安全级别。
 
-![3把钥匙 3个保险箱 怎么用？](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri.png)
+![3把钥匙 3个保险箱 怎么用？](https://blog.anchorvaultcoin.com/img/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri.png)
 *3把钥匙 3个保险箱 怎么用？*
 
 ## 第一步：三个地址，各司其职

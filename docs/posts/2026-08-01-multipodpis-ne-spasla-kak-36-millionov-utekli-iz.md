@@ -9,7 +9,7 @@ group: multipodpis-ne-spasla-kak-36-millionov-utekli-iz
 
 Если тебе когда-нибудь говорили «переходи на мультиподпись, это безопаснее» — вот история о том, что это правда лишь наполовину.
 
-![Три ключа из шести хранились на этом ноутбуке. Один взлом — и порог мультиподписи пройден.](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/multipodpis-ne-spasla-kak-36-millionov-utekli-iz.png)
+![Три ключа из шести хранились на этом ноутбуке. Один взлом — и порог мультиподписи пройден.](https://blog.anchorvaultcoin.com/img/multipodpis-ne-spasla-kak-36-millionov-utekli-iz.png)
 *Три ключа из шести хранились на этом ноутбуке. Один взлом — и порог мультиподписи пройден.*
 
 Что случилось

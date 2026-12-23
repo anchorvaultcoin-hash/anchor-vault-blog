@@ -7,7 +7,7 @@ slug: pochemu-kriptoseyf-nuzhen-kazhdomu-en
 group: pochemu-kriptoseyf-nuzhen-kazhdomu
 ---
 
-![Why Everyone Who Holds Crypto Needs a Crypto Vault](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/pochemu-kriptoseyf-nuzhen-kazhdomu.jpg)
+![Why Everyone Who Holds Crypto Needs a Crypto Vault](https://blog.anchorvaultcoin.com/img/pochemu-kriptoseyf-nuzhen-kazhdomu.jpg)
 
 In 2026 the average key theft costs its victim more than any smart-contract hack. Attackers figured out long ago that hacking people pays better than hacking code. A phishing link, a fake wallet app, an infected laptop, a swapped address — and the seed phrase belongs to the thief. With an ordinary wallet that is the end: one phrase = all the money.
 

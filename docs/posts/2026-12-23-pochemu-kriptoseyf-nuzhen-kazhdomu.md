@@ -7,7 +7,7 @@ slug: pochemu-kriptoseyf-nuzhen-kazhdomu
 group: pochemu-kriptoseyf-nuzhen-kazhdomu
 ---
 
-![Почему криптосейф нужен каждому, у кого есть криптовалюта](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/pochemu-kriptoseyf-nuzhen-kazhdomu.jpg)
+![Почему криптосейф нужен каждому, у кого есть криптовалюта](https://blog.anchorvaultcoin.com/img/pochemu-kriptoseyf-nuzhen-kazhdomu.jpg)
 
 В 2026 году средняя кража ключей обходится жертве дороже взлома любого смарт-контракта. Хакеры давно поняли: людей взламывать выгоднее, чем код. Фишинговая ссылка, поддельное приложение кошелька, заражённый ноутбук, подменённый адрес — и сид-фраза у вора. С обычным кошельком это конец: одна фраза = все деньги.
 

@@ -7,7 +7,7 @@ slug: pochemu-kriptoseyf-nuzhen-kazhdomu-zh
 group: pochemu-kriptoseyf-nuzhen-kazhdomu
 ---
 
-![为什么每个持有加密货币的人都需要加密金库](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/pochemu-kriptoseyf-nuzhen-kazhdomu.jpg)
+![为什么每个持有加密货币的人都需要加密金库](https://blog.anchorvaultcoin.com/img/pochemu-kriptoseyf-nuzhen-kazhdomu.jpg)
 
 2026 年，一次密钥被盗给受害者造成的平均损失超过任何一次智能合约被黑。攻击者早就明白：攻击人比攻击代码更划算。一个钓鱼链接、一个假冒钱包应用、一台被感染的笔记本、一个被替换的地址——助记词就落入了小偷手中。对普通钱包来说，这就是终点：一组助记词 = 全部资金。
 

@@ -19,7 +19,7 @@ group: kak-polzovatsya-anchorvaultcoin-poshagovaya
 6. [独立审计](#audit)
 7. [常见问题](#faq)
 
-![如何使用 AnchorVaultCoin](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/kak-polzovatsya-anchorvaultcoin-poshagovaya.jpg)
+![如何使用 AnchorVaultCoin](https://blog.anchorvaultcoin.com/img/kak-polzovatsya-anchorvaultcoin-poshagovaya.jpg)
 *如何使用 AnchorVaultCoin*
 
 ## 一句话了解 AnchorVaultCoin {#what-is}
@@ -96,10 +96,10 @@ AnchorVaultCoin 不同。你的资金存放在智能合约中的个人“保险�
 
 ## 延伸阅读
 
-- [如何用好加密金库：3个地址，3层防护](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-zh.html)
-- [如果私钥或助记词被盗，会发生什么？](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-zh.html)
-- [助记词被盗后：接下来会发生什么](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu-zh.html)
-- [地址投毒：复制粘贴如何损失5000万美元](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/otravlenie-adresa-zh.html)
+- [如何用好加密金库：3个地址，3层防护](https://blog.anchorvaultcoin.com/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-zh.html)
+- [如果私钥或助记词被盗，会发生什么？](https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-zh.html)
+- [助记词被盗后：接下来会发生什么](https://blog.anchorvaultcoin.com/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu-zh.html)
+- [地址投毒：复制粘贴如何损失5000万美元](https://blog.anchorvaultcoin.com/otravlenie-adresa-zh.html)
 - [安全：双密钥如何工作](https://anchorvaultcoin.com/zh/security/)
 - [AnchorVaultCoin 常见问题](https://anchorvaultcoin.com/zh/faq/)
 

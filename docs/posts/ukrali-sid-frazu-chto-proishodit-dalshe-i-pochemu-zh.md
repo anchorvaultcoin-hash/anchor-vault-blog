@@ -9,7 +9,7 @@ group: ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu
 
 如果你正惊慌失措地读到这里——直接跳到“现在立刻做什么”一节。其余内容稍后再读。
 
-![纸上列出的单词清单，是解锁所有资源的秘密。](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu.png)
+![纸上列出的单词清单，是解锁所有资源的秘密。](https://blog.anchorvaultcoin.com/img/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu.png)
 *纸上列出的单词清单，是解锁所有资源的秘密。*
 
 接下来几分钟会发生什么

@@ -42,11 +42,11 @@ Tests ran on our own nodes and local test networks — no real money was used.
 
 *Ethereum contract* (`forge test`, Foundry): 370 tests in 7 suites, 0 failed. They include attack checks: replaying someone else's signature, a bad signature, paying the welcome bonus twice. Separately, 5 invariants are checked with random calls (128,000 calls each), and none was violated. The main one is solvency: the contract balance is always at least what it owes to users.
 
-![forge test result: 370 tests passed, 0 failed](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/tests-ethereum-forge-2026-11-23.png)
+![forge test result: 370 tests passed, 0 failed](https://blog.anchorvaultcoin.com/img/tests-ethereum-forge-2026-11-23.png)
 
 *Bitcoin and Litecoin vaults* (the desktop app engine, local regtest network): 2,034 module checks, the full vault cycle — 23 of 23 for both Bitcoin and Litecoin, signature checks for all address types — 10 of 10. One scenario is "a stranger's withdrawal — the watcher cancels it itself": the watcher sees a withdrawal without permission, publishes a pre-signed cancellation on its own, and the coins return to the vault.
 
-![Bitcoin and Litecoin test result: 2,034 checks, full vault cycle 23/23](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/tests-btc-ltc-regtest-2026-11-23.png)
+![Bitcoin and Litecoin test result: 2,034 checks, full vault cycle 23/23](https://blog.anchorvaultcoin.com/img/tests-btc-ltc-regtest-2026-11-23.png)
 
 App version 1.3.2: 1,156 checks + 435 checks in the app's own runtime + 35 Android tests, 0 failed.
 

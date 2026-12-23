@@ -7,7 +7,7 @@ slug: bybit-wazirx-multisig-vslepuyu
 group: bybit-wazirx-multisig-vslepuyu
 ---
 
-![Мультисиг не спас $1,5 млрд: как подписанты Bybit и WazirX подписывали вслепую](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/bybit-wazirx-multisig-vslepuyu.jpg)
+![Мультисиг не спас $1,5 млрд: как подписанты Bybit и WazirX подписывали вслепую](https://blog.anchorvaultcoin.com/img/bybit-wazirx-multisig-vslepuyu.jpg)
 
 21 февраля 2025 года у Bybit за одну транзакцию увели около $1,46 млрд в ETH — крупнейшая кража на тот момент. За полгода до этого, 18 июля 2024-го, похожим способом у WazirX увели $235 млн. Схема в обоих случаях одна, и она страшнее любого эксплойта контракта.
 

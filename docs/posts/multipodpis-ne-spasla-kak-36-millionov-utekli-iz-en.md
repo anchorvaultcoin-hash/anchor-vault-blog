@@ -9,7 +9,7 @@ group: multipodpis-ne-spasla-kak-36-millionov-utekli-iz
 
 If someone ever told you “switch to multisig, it’s safer” — here’s a story about why that’s only half true.
 
-![Three of six keys lived on this laptop. One compromise, and the multisig threshold was met.](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/multipodpis-ne-spasla-kak-36-millionov-utekli-iz.png)
+![Three of six keys lived on this laptop. One compromise, and the multisig threshold was met.](https://blog.anchorvaultcoin.com/img/multipodpis-ne-spasla-kak-36-millionov-utekli-iz.png)
 *Three of six keys lived on this laptop. One compromise, and the multisig threshold was met.*
 
 What happened

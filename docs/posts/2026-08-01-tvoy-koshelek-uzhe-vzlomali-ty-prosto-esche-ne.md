@@ -9,7 +9,7 @@ group: tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne
 
 Одной фразы от кошелька мало, чтобы деньги были в безопасности.
 
-![Хакеры поняли: взламывать людей выгоднее, чем взламывать код](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne.jpg)
+![Хакеры поняли: взламывать людей выгоднее, чем взламывать код](https://blog.anchorvaultcoin.com/img/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne.jpg)
 *Хакеры поняли: взламывать людей выгоднее, чем взламывать код*
 
 У тебя есть кошелёк. Ты хранишь сид-фразу в надёжном месте. Ты проверяешь адреса перед переводом. Ты молодец.
@@ -130,7 +130,7 @@ AnchorVaultCoin предлагает отдельный уровень защи�
 
 Официальный сайт → https://anchorvaultcoin.com
 
-Блог с разборами реальных краж → https://anchorvaultcoin-hash.github.io/anchor-vault-blog/
+Блог с разборами реальных краж → https://blog.anchorvaultcoin.com/
 
 X (Twitter) → https://x.com/Anchorvaultcoin
 

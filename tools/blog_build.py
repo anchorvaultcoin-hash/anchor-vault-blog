@@ -22,7 +22,7 @@ POSTS_DIR = os.path.join(ROOT, "docs", "posts")
 OUT_DIR = os.path.join(ROOT, "docs")
 # Блог живёт отдельным репозиторием, основной сайт — соседним
 SITE_URL = "https://anchorvaultcoin.com"
-BASE_URL = "https://anchorvaultcoin-hash.github.io/anchor-vault-blog"
+BASE_URL = "https://blog.anchorvaultcoin.com"
 BLOG_URL = BASE_URL
 
 

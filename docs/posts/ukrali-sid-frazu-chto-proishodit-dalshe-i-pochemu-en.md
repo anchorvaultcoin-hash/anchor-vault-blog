@@ -9,7 +9,7 @@ group: ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu
 
 If you are reading this in a panic—skip straight to the section "What to do right now." You can read the rest later.
 
-![A list of words on paper is a secret that unlocks access to all the funds at once.](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu.png)
+![A list of words on paper is a secret that unlocks access to all the funds at once.](https://blog.anchorvaultcoin.com/img/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu.png)
 *A list of words on paper is a secret that unlocks access to all the funds at once.*
 
 What will happen in the next few minutes

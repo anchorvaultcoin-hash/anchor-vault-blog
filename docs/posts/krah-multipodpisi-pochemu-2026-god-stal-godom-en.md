@@ -9,7 +9,7 @@ group: krah-multipodpisi-pochemu-2026-god-stal-godom
 
 ## Introduction: The Year the Code Stopped Being the Main Target
 
-![The collapse of multisig: why 2026 became the year of the "human factor" in crypto security](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/krah-multipodpisi-pochemu-2026-god-stal-godom.png)
+![The collapse of multisig: why 2026 became the year of the "human factor" in crypto security](https://blog.anchorvaultcoin.com/img/krah-multipodpisi-pochemu-2026-god-stal-godom.png)
 
 2026 will go down in crypto history as the year the most expensive bug in the system turned out to be... a human.
 

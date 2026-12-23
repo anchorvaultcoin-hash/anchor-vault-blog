@@ -42,7 +42,7 @@ except ImportError:
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 POSTS_DIR = os.path.join(ROOT, "docs", "posts")
 IMG_DIR = os.path.join(ROOT, "docs", "img")
-BLOG_URL = "https://anchorvaultcoin-hash.github.io/anchor-vault-blog"
+BLOG_URL = "https://blog.anchorvaultcoin.com"
 
 load_dotenv(os.path.join(ROOT, ".env"), override=True)
 API_KEY = os.environ.get("DEEPSEEK_API_KEY")

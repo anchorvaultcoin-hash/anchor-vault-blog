@@ -9,7 +9,7 @@ group: kak-polzovatsya-kriptoseyfom-3-adresa-i-tri
 
 If this is your first time dealing with a crypto safe, it can seem more complicated than it really is. In practice, the main thing is to set up three addresses properly and pick the right level of protection.
 
-![3 keys, 3 safes — how to use them?](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri.png)
+![3 keys, 3 safes — how to use them?](https://blog.anchorvaultcoin.com/img/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri.png)
 *3 keys, 3 safes — how to use them?*
 
 ### First — three different addresses

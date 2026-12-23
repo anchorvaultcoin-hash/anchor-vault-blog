@@ -9,7 +9,7 @@ group: chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili
 
 ## 核心理念
 
-![2把安全密钥](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili.png)
+![2把安全密钥](https://blog.anchorvaultcoin.com/img/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili.png)
 *2把安全密钥*
 
 普通加密钱包最危险的情况其实很简单：一旦攻击者拿到了私钥或助记词，他就能完全控制这个钱包里的资产。

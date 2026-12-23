@@ -7,7 +7,7 @@ slug: vzlom-binance-6-3-mlrd-zh
 group: vzlom-binance-6-3-mlrd
 ---
 
-![Binance 63 亿美元被盗：密码学守住了，授权层没有](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/vzlom-binance-6-3-mlrd.jpg)
+![Binance 63 亿美元被盗：密码学守住了，授权层没有](https://blog.anchorvaultcoin.com/img/vzlom-binance-6-3-mlrd.jpg)
 
 10 月 29 日，约 63 亿美元从 Binance 十条网络上的热钱包被转走。11 月 3 日交易所发布了事后报告——其中没有任何破解密码学的内容。Binance 没有发现私钥泄露的迹象。
 

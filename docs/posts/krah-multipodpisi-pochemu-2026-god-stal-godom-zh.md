@@ -85,7 +85,7 @@ group: krah-multipodpisi-pochemu-2026-god-stal-godom
 
 多签不是失败的，它依然是目前最可靠的资金托管方案之一。但2026年的教训是深刻的——**技术再强，也抵不过一次疏忽、一时大意、一个被攻破的“人”。**
 
-加密安全的下一个战场，不在代码里，在人心里。](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/krah-multipodpisi-pochemu-2026-god-stal-godom.png)
+加密安全的下一个战场，不在代码里，在人心里。](https://blog.anchorvaultcoin.com/img/krah-multipodpisi-pochemu-2026-god-stal-godom.png)
 
 2026年将作为这样一年载入加密行业史册——系统中最昂贵的漏洞……是人。
 

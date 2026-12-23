@@ -9,7 +9,7 @@ group: otravlenie-adresa
 
 我先讲一个颠覆常规安全建议的故事。
 
-![试译很成功——而这恰恰成了窃贼的信号。](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/otravlenie-adresa.jpg)
+![试译很成功——而这恰恰成了窃贼的信号。](https://blog.anchorvaultcoin.com/img/otravlenie-adresa.jpg)
 *试译很成功——而这恰恰成了窃贼的信号。*
 
 2025年12月，有人准备转账5000万美元的USDT。他操作得很规范：先发了50美元的测试转账，确认到账后才转出全部金额。所有安全指南都这么建议。

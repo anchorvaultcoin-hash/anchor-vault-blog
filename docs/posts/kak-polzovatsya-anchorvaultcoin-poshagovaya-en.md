@@ -19,7 +19,7 @@ If you have ever worried about losing access to your crypto — a lost phone, a 
 6. [Independent audit](#audit)
 7. [FAQ](#faq)
 
-![How to use AnchorVaultCoin](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/kak-polzovatsya-anchorvaultcoin-poshagovaya.jpg)
+![How to use AnchorVaultCoin](https://blog.anchorvaultcoin.com/img/kak-polzovatsya-anchorvaultcoin-poshagovaya.jpg)
 *How to use AnchorVaultCoin*
 
 ## AnchorVaultCoin in plain words {#what-is}
@@ -96,10 +96,10 @@ Yes, in the desktop app as a separate module: [Bitcoin Vault](https://anchorvaul
 
 ## Read next
 
-- [How to Use a Crypto Safe: 3 Addresses and Three Levels of Protection](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-en.html)
-- [What happens if your private key or seed phrase gets stolen](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-en.html)
-- [The seed phrase was stolen: what happens next](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu-en.html)
-- [Address poisoning: how a copy-paste cost $50 million](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/otravlenie-adresa-en.html)
+- [How to Use a Crypto Safe: 3 Addresses and Three Levels of Protection](https://blog.anchorvaultcoin.com/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-en.html)
+- [What happens if your private key or seed phrase gets stolen](https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-en.html)
+- [The seed phrase was stolen: what happens next](https://blog.anchorvaultcoin.com/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu-en.html)
+- [Address poisoning: how a copy-paste cost $50 million](https://blog.anchorvaultcoin.com/otravlenie-adresa-en.html)
 - [Security: how the two keys work](https://anchorvaultcoin.com/en/security/)
 - [AnchorVaultCoin FAQ](https://anchorvaultcoin.com/en/faq/)
 

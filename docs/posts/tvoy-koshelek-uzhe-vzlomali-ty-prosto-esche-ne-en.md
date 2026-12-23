@@ -9,7 +9,7 @@ group: tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne
 
 Think you're safe?
 
-![Hackers figured out it's more profitable to hack people than to hack code.](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne.png)
+![Hackers figured out it's more profitable to hack people than to hack code.](https://blog.anchorvaultcoin.com/img/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne.png)
 *Hackers figured out it's more profitable to hack people than to hack code.*
 
 You've got a wallet. You keep your seed phrase in a secure place. You double-check addresses before sending. Good for you.
@@ -93,9 +93,9 @@ Your money deserves better than "hope I don't get hacked."
 
 AnchorVaultCoin gives you control, not hope.
 
-Landing page → https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/landing.html
+Landing page → https://anchorvaultcoin.com/landing.html
 
-Blog with real theft breakdowns → https://anchorvaultcoin-hash.github.io/anchor-vault-blog/
+Blog with real theft breakdowns → https://blog.anchorvaultcoin.com/
 
 X (Twitter) → https://x.com/Anchorvaultcoin
 

@@ -9,7 +9,7 @@ group: chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili
 
 ## The Core Idea
 
-![Two security keys](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili.png)
+![Two security keys](https://blog.anchorvaultcoin.com/img/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili.png)
 *Two security keys*
 
 The most dangerous situation in an ordinary crypto wallet is simple: if an attacker gets access to the private key or seed phrase, they can take control of that wallet's assets.

@@ -141,7 +141,7 @@ AnchorVaultCoin — некастодиальный мульти-ассетный
 - Все четыре замечания исправлены командой разработки и проверены Hexens.
 - Финальный отчёт датирован 10 августа 2026 года.
 
-[Открыть полный отчёт аудита Hexens (PDF)](https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/hexens-audit-anchorvaultcoin-2026-08-10.pdf).
+[Открыть полный отчёт аудита Hexens (PDF)](https://anchorvaultcoin.com/hexens-audit-anchorvaultcoin-2026-08-10.pdf).
 
 Аудит — это проверка конкретной версии кода и не является гарантией отсутствия любых будущих рисков.
 
@@ -177,14 +177,14 @@ AnchorVaultCoin — некастодиальный мульти-ассетный
 
 ## Читайте также
 
-- [Как пользоваться AnchorVaultCoin: создать сейф, пополнить, вывести и что делать при потере ключей](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/kak-polzovatsya-anchorvaultcoin-poshagovaya.html)
-- [Крах мультиподписи: почему 2026 год стал годом «человеческого фактора» в криптобезопасности](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/krah-multipodpisi-pochemu-2026-god-stal-godom.html)
+- [Как пользоваться AnchorVaultCoin: создать сейф, пополнить, вывести и что делать при потере ключей](https://blog.anchorvaultcoin.com/kak-polzovatsya-anchorvaultcoin-poshagovaya.html)
+- [Крах мультиподписи: почему 2026 год стал годом «человеческого фактора» в криптобезопасности](https://blog.anchorvaultcoin.com/krah-multipodpisi-pochemu-2026-god-stal-godom.html)
 
 ## Официальные ресурсы AnchorVaultCoin
 
 - [Официальный сайт AnchorVaultCoin](https://anchorvaultcoin.com/)
 - [Токен AnchorVaultCoin (ANCR) в Ethereum Mainnet — Etherscan](https://etherscan.io/address/0x52FBd42e9c9CBD3E1CED969EE4245C0e6ED9219B#code)
 - [Смарт-контракт сейфа AnchorVaultCoin — Etherscan](https://etherscan.io/address/0xAc362D7bFCe7a4475873C37A0A96F2CE5C00E929#code)
-- [Отчёт аудита Hexens (PDF)](https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/hexens-audit-anchorvaultcoin-2026-08-10.pdf)
+- [Отчёт аудита Hexens (PDF)](https://anchorvaultcoin.com/hexens-audit-anchorvaultcoin-2026-08-10.pdf)
 
 **AnchorVaultCoin** — некастодиальный мульти-ассетный сервис сейфов для ERC-20 токенов в Ethereum. ANCR — утилити-токен экосистемы. Он не является инвестиционным продуктом; его будущая стоимость не гарантируется.

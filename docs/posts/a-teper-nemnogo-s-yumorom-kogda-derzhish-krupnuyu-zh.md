@@ -9,7 +9,7 @@ group: a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu
 
 持有大额加密资产时，备用地址最好单独存放。
 
-![隐藏的助记词](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu.png)
+![隐藏的助记词](https://blog.anchorvaultcoin.com/img/a-teper-nemnogo-s-yumorom-kogda-derzhish-krupnuyu.png)
 *隐藏的助记词*
 
 单独到什么程度？如果主钱包被攻破，你得：

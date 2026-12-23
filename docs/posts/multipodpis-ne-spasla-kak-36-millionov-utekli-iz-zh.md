@@ -9,7 +9,7 @@ group: multipodpis-ne-spasla-kak-36-millionov-utekli-iz
 
 如果有人跟你说过“改用多签吧，更安全”——那今天这个故事告诉你，这话只对了一半。
 
-![六个密钥中的三个，就存在这台笔记本电脑上。一次入侵，多签阈值就被突破了。](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/multipodpis-ne-spasla-kak-36-millionov-utekli-iz.png)
+![六个密钥中的三个，就存在这台笔记本电脑上。一次入侵，多签阈值就被突破了。](https://blog.anchorvaultcoin.com/img/multipodpis-ne-spasla-kak-36-millionov-utekli-iz.png)
 *六个密钥中的三个，就存在这台笔记本电脑上。一次入侵，多签阈值就被突破了。*
 
 发生了什么

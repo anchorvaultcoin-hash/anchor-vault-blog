@@ -4,4 +4,4 @@ Allow: /
 User-agent: Yandex
 Allow: /
 
-Sitemap: https://anchorvaultcoin-hash.github.io/anchor-vault-blog/sitemap.xml
+Sitemap: https://blog.anchorvaultcoin.com/sitemap.xml

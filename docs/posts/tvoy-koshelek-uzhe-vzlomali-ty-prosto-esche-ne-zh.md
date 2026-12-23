@@ -9,7 +9,7 @@ group: tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne
 
 你以为自己很安全？
 
-![黑客们想明白了：攻破人，比攻破代码更划算。](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne.png)
+![黑客们想明白了：攻破人，比攻破代码更划算。](https://blog.anchorvaultcoin.com/img/tvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne.png)
 *黑客们想明白了：攻破人，比攻破代码更划算。*
 
 你有钱包。你把助记词藏在安全的地方。转账前你会核对地址。你做得没错。
@@ -93,9 +93,9 @@ AnchorVaultCoin 只为保护资产而存在。
 
 AnchorVaultCoin 给你的是掌控权，不是侥幸心理。
 
-官网 → https://anchorvaultcoin-hash.github.io/anchor-vault-frontend/landing.html
+官网 → https://anchorvaultcoin.com/landing.html
 
-真实盗币案例解析博客 → https://anchorvaultcoin-hash.github.io/anchor-vault-blog/
+真实盗币案例解析博客 → https://blog.anchorvaultcoin.com/
 
 X（推特） → https://x.com/Anchorvaultcoin
 

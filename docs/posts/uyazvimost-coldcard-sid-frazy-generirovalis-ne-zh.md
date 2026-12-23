@@ -9,7 +9,7 @@ group: uyazvimost-coldcard-sid-frazy-generirovalis-ne
 
 2026年7月30日，25分钟内，约五百个比特币钱包中消失了594 BTC——按当时价格约合3800万美元。这些钱包的主人没有点击过钓鱼链接，没有在陌生网站上输入过助记词，也没有把设备连过网。其中一些人几个月都没打开过钱包。存放密钥的设备是Coldcard——市场上最受尊重的硬件钱包之一，设计初衷就是永不触碰网络。
 
-![一次物理掷骰——这种随机性，不是一行代码能攻破的。](https://anchorvaultcoin-hash.github.io/anchor-vault-blog/img/uyazvimost-coldcard-sid-frazy-generirovalis-ne.png)
+![一次物理掷骰——这种随机性，不是一行代码能攻破的。](https://blog.anchorvaultcoin.com/img/uyazvimost-coldcard-sid-frazy-generirovalis-ne.png)
 *一次物理掷骰——这种随机性，不是一行代码能攻破的。*
 
 当天傍晚，事情已经明朗：这不是孤例。到8月初，受影响金额升至8900万美元，涉及超过4500个地址。原因不是盗窃。原因是这些钱包的助记词从来就不是真正随机的。
