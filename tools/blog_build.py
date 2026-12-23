@@ -417,6 +417,14 @@ def page(title, description, canonical, body, lang="ru", jsonld="", lang_switch=
   <div class="soc-row">
     <a class="soc-btn" href="https://x.com/Anchorvaultcoin">{IC_X}<span>{ui["readx"]}</span></a>
     <a class="soc-btn" href="https://t.me/AnchorVaultCoin">{IC_TG}<span>{ui["tgch"]}</span></a>
+    <a class="soc-btn" href="https://vk.ru/anchorvaultcoin" rel="me noopener" target="_blank"><span>VK</span></a>
+    <a class="soc-btn" href="https://max.ru/channel_anchorvaultcoin" rel="me noopener" target="_blank"><span>MAX</span></a>
+    <a class="soc-btn" href="https://www.instagram.com/anchorvaultcoin/" rel="me noopener" target="_blank"><span>Instagram</span></a>
+    <a class="soc-btn" href="https://www.youtube.com/@Anchorvaultcoin" rel="me noopener" target="_blank"><span>YouTube</span></a>
+    <a class="soc-btn" href="https://rutube.ru/video/e6c44dd9d3e4a44c8b091163e14a618e/" rel="me noopener" target="_blank"><span>RuTube</span></a>
+    <a class="soc-btn" href="https://vc.ru/id6217136" rel="me noopener" target="_blank"><span>vc.ru</span></a>
+    <a class="soc-btn" href="https://discord.gg/ydKjw4pAwH" rel="me noopener" target="_blank"><span>Discord</span></a>
+    <a class="soc-btn" href="https://anchorvaultcoin.com/" rel="me noopener" target="_blank"><span>anchorvaultcoin.com</span></a>
   </div>
 </div></footer>
 {COUNTER_JS}
