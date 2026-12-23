@@ -7,6 +7,8 @@ slug: anchorvaultcoin-obnovlenie-sayt-v2-prilozhenie-150-en
 group: anchorvaultcoin-obnovlenie-sayt-v2-prilozhenie-150
 ---
 
+![AnchorVaultCoin — new website, app 1.5.0, and three-language support](https://blog.anchorvaultcoin.com/img/anchorvaultcoin-obnovlenie-sayt-v2-prilozhenie-150-en.jpg)
+
 Today we're shipping several updates we've been building for months.
 
 ## New website

@@ -369,7 +369,7 @@ GUIDE_SLUG = {
 }
 
 
-def page(title, description, canonical, body, lang="ru", jsonld="", lang_switch="", hreflang_tags=""):
+def page(title, description, canonical, body, lang="ru", jsonld="", lang_switch="", hreflang_tags="", image=""):
     ui = UI.get(lang, UI["ru"])
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -385,7 +385,7 @@ def page(title, description, canonical, body, lang="ru", jsonld="", lang_switch=
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(description)}">
 <meta property="og:url" content="{canonical}">
-<meta property="og:image" content="{SITE_URL}/og.png">
+<meta property="og:image" content="{image or SITE_URL + '/og.png'}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@Anchorvaultcoin">
 <link rel="icon" href="{SITE_URL}/favicon.png">
@@ -557,6 +557,8 @@ def main():
         body = fix_image_ext(body)
         md.reset()
         content = md.convert(body)
+        m_img = re.search(r'<img[^>]*src="(' + re.escape(BLOG_URL) + r'/img/[^"]+)"', content)
+        cover = m_img.group(1) if m_img else ""  # обложка статьи — для превью ссылки в соцсетях и поиске
         url = f"{BLOG_URL}/{slug}.html"
 
         jsonld = f'''<script type="application/ld+json">
@@ -565,7 +567,7 @@ def main():
 "description":{html.escape(desc)!r},
 "datePublished":"{date}","inLanguage":"{lang}",
 "mainEntityOfPage":{{"@type":"WebPage","@id":"{url}"}},
-"image":"{SITE_URL}/og.png",
+"image":"{cover or SITE_URL + "/og.png"}",
 "author":{{"@type":"Organization","name":"{SITE_NAME}","url":"{SITE_URL}/"}},
 "publisher":{{"@type":"Organization","name":"{SITE_NAME}",
 "logo":{{"@type":"ImageObject","url":"{SITE_URL}/og.png"}}}}}}
@@ -600,7 +602,7 @@ def main():
 <a href="{SITE_URL}/{'' if lang=='ru' else '?lang='+lang}">{UI.get(lang, UI["ru"])["more"]}</a>.</p>'''
 
         with open(os.path.join(OUT_DIR, f"{slug}.html"), "w", encoding="utf-8") as f:
-            f.write(page(f"{title} — {SITE_NAME}", desc, url, article, lang, jsonld, lang_switch, hreflang_tags))
+            f.write(page(f"{title} — {SITE_NAME}", desc, url, article, lang, jsonld, lang_switch, hreflang_tags, cover))
 
         posts.append({"slug": slug, "title": title, "desc": desc, "date": date,
                       "url": url, "lang": lang, "img": item["img"],

@@ -7,6 +7,8 @@ slug: bez-seyfa-kripta-na-odnoy-fraze-en
 group: bez-seyfa-kripta-na-odnoy-fraze
 ---
 
+![Without a vault, all your crypto hangs on one phrase](https://blog.anchorvaultcoin.com/img/bez-seyfa-kripta-na-odnoy-fraze-en.jpg)
+
 A regular wallet is simple: one seed phrase opens everything. Steal it — steal everything, and nothing can be reversed: the blockchain does not know the transfer was theft.
 
 **It happens every day**

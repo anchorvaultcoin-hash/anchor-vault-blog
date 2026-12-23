@@ -12,6 +12,7 @@
 import datetime as dt
 import io
 import json
+import math
 import os
 import re
 import shutil
@@ -36,7 +37,7 @@ FACTS = open(os.path.join(HERE, "facts.md"), encoding="utf-8").read()
 TOPICS = json.load(open(os.path.join(HERE, "topics.json"), encoding="utf-8"))
 
 BANNED = [r"штраф", r"\bUTXO\b", r"AnchorVault(?!Coin)", r"владел", r"гарантир\w* (доход|прибыл|сохранн)",
-          r"penalt", r"guaranteed (profit|return|safety)", r"罚款"]
+          r"penalt", r"##\s*5\s*[–-]\s*7", r"guaranteed (profit|return|safety)", r"罚款"]
 
 # ---------- модель ----------
 def providers():
@@ -121,6 +122,14 @@ def sanitize(text):
     return text
 
 
+def tidy(body):
+    """Голые адреса → ссылки, хвосты utm_ → вон."""
+    body = re.sub(r"[?&]utm_[^)\s]*", "", body)
+    body = re.sub(r"(?<![\(\[<\w/])(https?://[^\s)<>\]]*[\w/])", lambda m: f"[{m.group(1).split('//')[1].strip('/')}]({m.group(1)})", body)
+    return re.sub(r"\((https?://[^\s)]+)\)", lambda m: m.group(0) if m.string[m.start() - 1] == "]" else
+                  f"([{m.group(1).split('//')[1].strip('/')}]({m.group(1)}))", body)
+
+
 def lint(text):
     return [p for p in BANNED if re.search(p, text, re.I)]
 
@@ -136,7 +145,7 @@ def write_ru(t):
 Структура: цепляющее вступление с жизненной ситуацией (вымышленный персонаж, явно как пример) →
 что происходит и почему (механика, реальные случаи только из списка фактов) → чем рискуют {t['audience']} →
 что может AnchorVaultCoin в этой ситуации (конкретные механизмы из фактов) и честные ограничения →
-чек-лист из 5–7 практических шагов → короткий вывод. Подзаголовки H2 (##), абзацы короткие, списки где уместно.
+чек-лист (5–7 пунктов, в заголовке число не писать) → короткий вывод. Подзаголовки H2 (##), абзацы короткие, списки где уместно.
 В тексте ровно один раз дай ссылку на профильную страницу: {SITE}/{t['page']}/ и один раз на {SITE}/ .
 
 Ключевые фразы (вставить естественно, каждую 1–2 раза, без переспама; главную — в TITLE): {', '.join(t['keys_ru'])}.
@@ -179,36 +188,58 @@ def font(size, bold=True):
     return ImageFont.load_default()
 
 
-def make_image(prompt, path):
-    W, H = 1200, 675
-    img = None
-    full = (prompt + ", cinematic digital illustration, dark navy and gold palette, cybersecurity, "
-            "vault, no text, no letters, no logos")
-    url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(full) +
-           f"?width={W}&height={H}&nologo=true&seed={int(time.time()) % 100000}")
-    for _ in range(3):
-        try:
-            r = requests.get(url, timeout=180)
-            if r.ok and r.headers.get("content-type", "").startswith("image"):
-                img = Image.open(io.BytesIO(r.content)).convert("RGB").resize((W, H)); break
-        except Exception as e:
-            print("картинка:", e)
-        time.sleep(10)
-    if img is None:  # запасной вариант: фирменный градиент
-        img = Image.new("RGB", (W, H), "#0b1324")
-        d = ImageDraw.Draw(img)
-        for y in range(H):
-            d.line([(0, y), (W, y)], fill=(11 + y // 20, 19 + y // 25, 36 + y // 12))
-    # затемнение снизу + подпись бренда
-    grad = Image.new("L", (1, H))
-    for y in range(H):
-        grad.putpixel((0, y), int(max(0, (y - H * 0.55) / (H * 0.45)) * 200))
-    black = Image.new("RGB", (W, H), "black")
-    img = Image.composite(black, img, grad.resize((W, H)))
+def wrap(d, text, f, width):
+    lines, cur = [], ""
+    for w in text.split():
+        if cur and d.textlength(cur + " " + w, font=f) > width:
+            lines.append(cur); cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    return lines + [cur]
+
+
+def make_image(title, path, kind="topic"):
+    """Фирменная обложка: рисуем сами — без сторонних генераторов (они ставят водяной знак и выдают кашу из букв)."""
+    W, H, S = 1200, 675, 2  # рисуем вдвое крупнее и уменьшаем: гладкие края
+    seed = sum(map(ord, title))
+    accent = "#e0584f" if kind == "hack" else ["#4fa3e0", "#3fb68b", "#9b7fe0"][seed % 3]
+    img = Image.new("RGB", (W * S, H * S), "#0a1222")
     d = ImageDraw.Draw(img)
-    d.text((48, H - 112), "AnchorVaultCoin", font=font(52), fill="#f5c451")
-    d.text((50, H - 50), "Ethereum BTC/LTC", font=font(24, False), fill="#d9dee8")
-    img.save(path, "JPEG", quality=86, optimize=True)
+    for y in range(H * S):
+        k = y / (H * S)
+        d.line([(0, y), (W * S, y)], fill=(int(10 + 8 * k), int(18 + 14 * k), int(34 + 28 * k)))
+    cx, cy = 940 * S, 320 * S
+    glow = Image.new("L", img.size, 0)
+    ImageDraw.Draw(glow).ellipse([cx - 330 * S, cy - 330 * S, cx + 330 * S, cy + 330 * S], fill=70)
+    img.paste(Image.new("RGB", img.size, accent), mask=glow.filter(ImageFilter.GaussianBlur(90 * S)))
+    d = ImageDraw.Draw(img)
+    gold, dark, mid = "#f5c451", "#101b31", "#1b2a49"
+    ring = lambda r, fill, line, w: d.ellipse([cx - r * S, cy - r * S, cx + r * S, cy + r * S], fill=fill, outline=line, width=w * S)
+    ring(222, mid, gold, 7); ring(186, dark, "#33466e", 4)
+    for i in range(12):  # болты дверцы
+        an = math.radians(i * 30 + seed % 30)
+        x, y = cx + 204 * S * math.cos(an), cy + 204 * S * math.sin(an)
+        d.ellipse([x - 7 * S, y - 7 * S, x + 7 * S, y + 7 * S], fill=gold)
+    for i in range(3):  # штурвал
+        an = math.radians(i * 60 + seed % 60)
+        dx, dy = 140 * S * math.cos(an), 140 * S * math.sin(an)
+        d.line([(cx - dx, cy - dy), (cx + dx, cy + dy)], fill=gold, width=13 * S)
+        for q in (1, -1):
+            d.ellipse([cx + q * dx - 16 * S, cy + q * dy - 16 * S, cx + q * dx + 16 * S, cy + q * dy + 16 * S], fill=gold)
+    ring(98, None, gold, 11); ring(46, dark, gold, 8)
+    d.ellipse([cx - 13 * S, cy - 20 * S, cx + 13 * S, cy + 6 * S], fill=accent)  # замочная скважина
+    d.polygon([(cx - 7 * S, cy), (cx + 7 * S, cy), (cx + 12 * S, cy + 26 * S), (cx - 12 * S, cy + 26 * S)], fill=accent)
+    for size in (58, 52, 46, 40, 34):
+        f = font(size * S); lines = wrap(d, title, f, 590 * S)
+        if len(lines) * size * 1.25 <= 400 and all(d.textlength(x, font=f) <= 600 * S for x in lines):
+            break
+    d.rectangle([56 * S, 78 * S, 136 * S, 85 * S], fill=accent)
+    y = 112 * S
+    for x in lines:
+        d.text((56 * S, y), x, font=f, fill="#f3f5fa"); y += int(size * 1.25 * S)
+    d.text((56 * S, 556 * S), "AnchorVaultCoin", font=font(40 * S), fill=gold)
+    d.text((58 * S, 608 * S), "Ethereum BTC/LTC", font=font(20 * S, False), fill="#b9c3d6")
+    img.resize((W, H), Image.LANCZOS).save(path, "JPEG", quality=90, optimize=True)
 
 
 # ---------- сборка ----------
@@ -330,7 +361,7 @@ def write_hack(h):
 корень проблемы (одна точка отказа, подмена интерфейса, украденные ключи и т.п.) → жизненная ситуация: как такое
 бьёт по обычному пользователю / DAO / бирже (вымышленный пример, явно как пример) → что изменил бы подход
 AnchorVaultCoin и чего он НЕ решает (если механизм атаки не связан с хранением ключей — честно скажи) →
-5–7 практических шагов → вывод. Подзаголовки H2 (##). В конце строка «Источник: [{d['source']}]({d['link']})».
+практические шаги (5–7 пунктов, в заголовке число не писать) → вывод. Подзаголовки H2 (##). В конце строка «Источник: [{d['source']}]({d['link']})».
 Один раз дай ссылку на {SITE}/security/ и один раз на {SITE}/ .
 Ключевые фразы (естественно, 1–2 раза): защита криптовалюты от кражи, защита активов при компрометации кошелька, некастодиальный криптовалютный сейф.
 
@@ -390,14 +421,19 @@ def main():
     group = slugify(ru_meta["title"]) or t["id"]
     if os.path.exists(os.path.join(DOCS, group + ".html")):
         group += "-" + date.replace("-", "")
+    kind = "hack" if hack else "topic"
     img_rel = f"img/{group}.jpg"
-    make_image(ru_meta.get("image_prompt") or t.get("topic", "crypto hack investigation"), os.path.join(DOCS, img_rel))
+    make_image(ru_meta["title"], os.path.join(DOCS, img_rel), kind)
     img_url = f"{BLOG}/{img_rel}"
+    img_en = img_url
+    if "en" in out:  # английская обложка — для EN и ZH (китайского шрифта на сервере нет)
+        make_image(out["en"][0]["title"], os.path.join(DOCS, f"img/{group}-en.jpg"), kind)
+        img_en = f"{BLOG}/img/{group}-en.jpg"
     slugs, titles = {}, {}
     for lang, (m, b) in out.items():
         slug = group if lang == "ru" else f"{group}-{lang}"
         fn = f"{date}-{group}{'' if lang == 'ru' else '-' + lang}.md"
-        open(os.path.join(POSTS, fn), "w", encoding="utf-8").write(md(m, b, lang, slug, group, date, img_url))
+        open(os.path.join(POSTS, fn), "w", encoding="utf-8").write(md(m, tidy(b), lang, slug, group, date, img_url if lang == "ru" else img_en))
         slugs[lang], titles[lang] = slug, m["title"]
     build(titles, slugs, t["page"])
 

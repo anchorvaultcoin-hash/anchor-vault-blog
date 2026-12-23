@@ -4,7 +4,7 @@
   <link>https://blog.anchorvaultcoin.com/</link>
   <description>Разборы реальных краж, простые объяснения и практические советы о том, как не потерять свои монеты.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 23 Dec 2026 09:29:53 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 09:31:35 +0000</lastBuildDate>
   <item>
     <title>How to Use a Crypto Safe: 3 Addresses and Three Levels of Protection</title>
     <link>https://blog.anchorvaultcoin.com/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-en.html</link>
@@ -108,12 +108,6 @@
     <description>Разбор краж у Bybit (2025) и WazirX (2024): подменённый интерфейс мультисига, слепая подпись на аппаратных кошельках и какие механизмы ограничивают такой ущерб.</description>
   </item>
   <item>
-    <title>The $6.3B Binance Hack: Cryptography Held, Authorization Did Not</title>
-    <link>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd-en.html</link>
-    <guid>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd-en.html</guid>
-    <description>How the attacker behind the 29 October 2026 Binance hack used fake job interviews and infected machines to reach the signing system — and why a single point of authorization should never decide everything.</description>
-  </item>
-  <item>
     <title>Binance 63 亿美元被盗：密码学守住了，授权层没有</title>
     <link>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd-zh.html</link>
     <guid>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd-zh.html</guid>
@@ -124,6 +118,12 @@
     <link>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd.html</link>
     <guid>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd.html</guid>
     <description>Разбор взлома Binance 29 октября 2026: как атакующий через фейковые собеседования и заражённые компьютеры дошёл до системы подписи — и почему один ключ не должен решать всё.</description>
+  </item>
+  <item>
+    <title>The $6.3B Binance Hack: Cryptography Held, Authorization Did Not</title>
+    <link>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd-en.html</link>
+    <guid>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd-en.html</guid>
+    <description>How the attacker behind the 29 October 2026 Binance hack used fake job interviews and infected machines to reach the signing system — and why a single point of authorization should never decide everything.</description>
   </item>
   <item>
     <title>AnchorVaultCoin — new website, app 1.5.0, and three-language support</title>
@@ -234,16 +234,16 @@
     <description>Настолько отдельно, чтобы при компрометации основного кошелька тебе пришлось:</description>
   </item>
   <item>
-    <title>What happens if your private key or seed phrase gets stolen? Breaking down AnchorVaultCoin&#x27;s protections.</title>
-    <link>https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-en.html</link>
-    <guid>https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-en.html</guid>
-    <description>The most dangerous situation in an ordinary crypto wallet is simple: if an attacker gets hold of your private key or seed phrase, they can take full control of your funds.</description>
-  </item>
-  <item>
     <title>如果私钥或助记词被盗，会发生什么？深入解析 AnchorVaultCoin 的防护机制</title>
     <link>https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-zh.html</link>
     <guid>https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-zh.html</guid>
     <description>普通加密钱包里最危险的情况很简单：一旦攻击者拿到你的私钥或助记词，他就能完全掌控你的资产。</description>
+  </item>
+  <item>
+    <title>What happens if your private key or seed phrase gets stolen? Breaking down AnchorVaultCoin&#x27;s protections.</title>
+    <link>https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-en.html</link>
+    <guid>https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-en.html</guid>
+    <description>The most dangerous situation in an ordinary crypto wallet is simple: if an attacker gets hold of your private key or seed phrase, they can take full control of your funds.</description>
   </item>
   <item>
     <title>Что произойдёт, если украли приватный ключ или seed-фразу? Разбираем защиту AnchorVaultCoin</title>
@@ -306,24 +306,6 @@
     <description>Humanity Protocol, Coldcard и Drift Protocol: реальные инциденты 2026 года и способы снизить риски при хранении криптовалюты.</description>
   </item>
   <item>
-    <title>Address poisoning: how copy-pasting from a wallet history cost a person $50 million.</title>
-    <link>https://blog.anchorvaultcoin.com/otravlenie-adresa-en.html</link>
-    <guid>https://blog.anchorvaultcoin.com/otravlenie-adresa-en.html</guid>
-    <description>He did a test transfer of $50 — all according to security protocols. Within 26 minutes, he lost 50 million. A breakdown of a real case and how to verify an address.</description>
-  </item>
-  <item>
-    <title>地址投毒：钱包历史记录中的复制粘贴如何让一个人损失5000万美元</title>
-    <link>https://blog.anchorvaultcoin.com/otravlenie-adresa-zh.html</link>
-    <guid>https://blog.anchorvaultcoin.com/otravlenie-adresa-zh.html</guid>
-    <description>他做了一个50美元的测试转账——一切符合安全规范。26分钟后，损失了5000万。真实案例剖析，以及如何验证地址。</description>
-  </item>
-  <item>
-    <title>Fake wallet app: how scammers stole cryptocurrency from users</title>
-    <link>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki-en.html</link>
-    <guid>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki-en.html</guid>
-    <description>Analysis of a real case involving a fake wallet: how one app in the store led to the loss of hundreds of thousands of dollars.</description>
-  </item>
-  <item>
     <title>假冒钱包应用：骗子如何窃取用户的加密货币</title>
     <link>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki-zh.html</link>
     <guid>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki-zh.html</guid>
@@ -352,6 +334,24 @@
     <link>https://blog.anchorvaultcoin.com/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu-zh.html</link>
     <guid>https://blog.anchorvaultcoin.com/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu-zh.html</guid>
     <description>如果你正惊慌失措地读到这篇文章——直接跳到“现在该做什么”那一节。其余内容可以稍后再读。</description>
+  </item>
+  <item>
+    <title>Address poisoning: how copy-pasting from a wallet history cost a person $50 million.</title>
+    <link>https://blog.anchorvaultcoin.com/otravlenie-adresa-en.html</link>
+    <guid>https://blog.anchorvaultcoin.com/otravlenie-adresa-en.html</guid>
+    <description>He did a test transfer of $50 — all according to security protocols. Within 26 minutes, he lost 50 million. A breakdown of a real case and how to verify an address.</description>
+  </item>
+  <item>
+    <title>地址投毒：钱包历史记录中的复制粘贴如何让一个人损失5000万美元</title>
+    <link>https://blog.anchorvaultcoin.com/otravlenie-adresa-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/otravlenie-adresa-zh.html</guid>
+    <description>他做了一个50美元的测试转账——一切符合安全规范。26分钟后，损失了5000万。真实案例剖析，以及如何验证地址。</description>
+  </item>
+  <item>
+    <title>Fake wallet app: how scammers stole cryptocurrency from users</title>
+    <link>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki-en.html</link>
+    <guid>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki-en.html</guid>
+    <description>Analysis of a real case involving a fake wallet: how one app in the store led to the loss of hundreds of thousands of dollars.</description>
   </item>
   <item>
     <title>Поддельное приложение кошелька: как мошенники украли криптовалюту у пользователей</title>

@@ -7,6 +7,8 @@ slug: odin-izolirovannyy-klyuch-en
 group: odin-izolirovannyy-klyuch
 ---
 
+![One Isolated Key: Why a Hacked Wallet Shouldn't Mean Losing Everything](https://blog.anchorvaultcoin.com/img/odin-izolirovannyy-klyuch-en.jpg)
+
 Almost every story of lost crypto follows the same pattern: a person has one seed phrase, and it unlocks everything. A fake website, a malicious browser extension, a "support agent" in DMs — and minutes later the wallet is empty. Nothing can be reversed: the blockchain doesn't know the transfer was theft.
 
 The problem isn't that people are careless. The problem is that all protection rests on a single point. Steal it — steal everything.

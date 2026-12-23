@@ -7,6 +7,8 @@ slug: bez-seyfa-kripta-na-odnoy-fraze-zh
 group: bez-seyfa-kripta-na-odnoy-fraze
 ---
 
+![没有保险库，你所有的加密资产都系于一组助记词](https://blog.anchorvaultcoin.com/img/bez-seyfa-kripta-na-odnoy-fraze-en.jpg)
+
 普通钱包很简单：一组助记词打开一切。它被盗——一切被盗，而且无法挽回：区块链并不知道这笔转账是盗窃。
 
 **这每天都在发生**

@@ -7,6 +7,8 @@ slug: anchorvaultcoin-obnovlenie-sayt-v2-prilozhenie-150-zh
 group: anchorvaultcoin-obnovlenie-sayt-v2-prilozhenie-150
 ---
 
+![AnchorVaultCoin — 新网站、应用程序 1.5.0 及三语言支持](https://blog.anchorvaultcoin.com/img/anchorvaultcoin-obnovlenie-sayt-v2-prilozhenie-150-en.jpg)
+
 今天我们正式发布了历时数月开发的多项更新。
 
 ## 全新网站

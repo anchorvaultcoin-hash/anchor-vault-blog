@@ -7,6 +7,8 @@ slug: odin-izolirovannyy-klyuch-zh
 group: odin-izolirovannyy-klyuch
 ---
 
+![一把隔离的密钥：钱包被盗不应意味着失去一切](https://blog.anchorvaultcoin.com/img/odin-izolirovannyy-klyuch-en.jpg)
+
 几乎每个丢失加密货币的故事都如出一辙：一个人只有一组助记词，它能打开一切。一个假网站、一个恶意浏览器扩展、私信里的“客服”——几分钟后钱包就空了。一切无法挽回：区块链并不知道这笔转账是盗窃。
 
 问题不在于人们不小心，而在于所有保护都依赖于一个点。偷走它，就偷走了一切。

@@ -7,6 +7,8 @@ slug: ancr-ne-ankr-kak-otlichit-nastoyashchiy-token
 group: ancr-vs-ankr
 ---
 
+![ANCR — это не ANKR: как отличить настоящий токен AnchorVaultCoin от подделки](https://blog.anchorvaultcoin.com/img/ancr-ne-ankr-kak-otlichit-nastoyashchiy-token.jpg)
+
 # ANCR — это не ANKR: как отличить настоящий токен AnchorVaultCoin от подделки
 
 Если искать токен ANCR по одному только тикеру, можно столкнуться с путаницей: в поисковой выдаче встречается ANKR — токен стороннего проекта Ankr Network.

@@ -7,6 +7,8 @@ slug: bez-seyfa-kripta-na-odnoy-fraze
 group: bez-seyfa-kripta-na-odnoy-fraze
 ---
 
+![Без сейфа вся крипта держится на одной фразе](https://blog.anchorvaultcoin.com/img/bez-seyfa-kripta-na-odnoy-fraze.jpg)
+
 Обычный кошелёк устроен просто: одна сид-фраза открывает всё. Украли её — украли всё, и вернуть ничего нельзя: блокчейн не знает, что перевод был кражей.
 
 **Это происходит каждый день**
