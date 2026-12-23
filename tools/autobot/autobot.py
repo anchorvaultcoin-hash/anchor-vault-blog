@@ -63,6 +63,7 @@ def chat(system, user, max_tokens=8000):
     msgs = [{"role": "system", "content": system}, {"role": "user", "content": user}]
     for attempt in range(2):
         for url, key, model in prov:
+            r = None
             try:
                 r = requests.post(url, timeout=300, allow_redirects=False,
                                   json={"model": model, "temperature": 0.7, "max_tokens": max_tokens, "messages": msgs},
@@ -72,7 +73,7 @@ def chat(system, user, max_tokens=8000):
                 if len(txt) > 200:
                     return txt
             except Exception as e:
-                print("  нет ответа:", str(e)[:120], getattr(r, "text", "")[:200] if "r" in dir() else "")
+                print("  нет ответа:", str(e)[:120], getattr(r, "text", "")[:200])
         time.sleep(60)
     sys.exit("Ни одна модель не ответила")
 
