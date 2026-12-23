@@ -110,10 +110,9 @@ def main():
     url = post["url"]
     if not wait_live(url) or not wait_live(last["image_url"]):
         sys.exit(f"страница ещё не открылась: {url} — соцсети не трогаю")
-    # Telegram публикует бот канала в репозитории сайта (anchor-vault-frontend/bot/post_next.py) —
+    # Telegram и MAX публикует бот каналов в репозитории сайта (anchor-vault-frontend/bot/post_next.py) —
     # здесь не дублируем.
     for net, fn in (("vk", lambda: vk(post, last["image"])),
-                    ("max", lambda: max_post(post, last["image_url"])),
                     ("instagram", lambda: ig(post, last["image_url"]))):
         key = f"{url}|{net}"
         if key in log:
