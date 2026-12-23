@@ -50,20 +50,24 @@ def chat(system, user, max_tokens=4000):
         sys.exit("Нет ключа модели: GITHUB_TOKEN (GitHub Models) или DEEPSEEK_API_KEY")
     body = {"model": model, "temperature": 0.7, "max_tokens": max_tokens,
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
-    for attempt in range(4):
-        r = requests.post(url, json=body, timeout=300,
+    endpoints = [(url, model)]
+    if "models.github.ai" in url:  # запасной адрес GitHub Models
+        endpoints.append(("https://models.inference.ai.azure.com/chat/completions", model.split("/")[-1]))
+    r = None
+    for attempt in range(6):
+        ep, mdl = endpoints[attempt % len(endpoints)]
+        r = requests.post(ep, json={**body, "model": mdl}, timeout=300, allow_redirects=False,
                           headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
-                                   "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"})
-        print("модель:", model, r.status_code, r.headers.get("content-type"))
-        if r.status_code == 429 or r.status_code >= 500 or not r.text.strip():
-            print(r.text[:300]); time.sleep(30 * (attempt + 1)); continue
-        if r.status_code >= 400:
-            sys.exit(f"Ошибка модели {r.status_code}: {r.text[:500]}")
+                                   "Accept": "application/json"})
+        print("модель:", ep, mdl, r.status_code, r.headers.get("content-type"), r.headers.get("location", ""))
         try:
             return r.json()["choices"][0]["message"]["content"].strip()
         except Exception:
-            print("ответ не JSON:", r.text[:800]); time.sleep(20)
-    sys.exit(f"Модель не ответила: {r.status_code} {r.text[:300]}")
+            print("ответ:", r.text[:500])
+        if r.status_code in (401, 403) and len(endpoints) == 1:
+            break
+        time.sleep(5 if attempt % len(endpoints) == 0 else 30)
+    sys.exit(f"Модель не ответила: {r.status_code if r is not None else '-'}")
 
 
 HEADER_FMT = """Ответ строго в формате:
