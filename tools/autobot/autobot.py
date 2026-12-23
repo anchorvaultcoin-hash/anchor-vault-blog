@@ -52,12 +52,15 @@ def chat(system, user, max_tokens=4000):
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
     for attempt in range(4):
         r = requests.post(url, json=body, timeout=300,
-                          headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
-        if r.status_code == 429 or r.status_code >= 500:
-            time.sleep(30 * (attempt + 1)); continue
-        r.raise_for_status()
+                          headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
+                                   "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"})
+        print("модель:", model, r.status_code, r.headers.get("content-type"))
+        if r.status_code == 429 or r.status_code >= 500 or not r.text.strip():
+            print(r.text[:300]); time.sleep(30 * (attempt + 1)); continue
+        if r.status_code >= 400:
+            sys.exit(f"Ошибка модели {r.status_code}: {r.text[:500]}")
         return r.json()["choices"][0]["message"]["content"].strip()
-    r.raise_for_status()
+    sys.exit(f"Модель не ответила: {r.status_code} {r.text[:300]}")
 
 
 HEADER_FMT = """Ответ строго в формате:
