@@ -87,7 +87,12 @@ IMAGE_PROMPT: <одна строка на английском: сцена дл�
 <текст статьи в Markdown, без заголовка H1>"""
 
 def parse(out):
-    head, _, body = out.partition("\n---")
+    out = sanitize(out.replace("\r", ""))
+    if "\n---" in out:
+        head, _, body = out.partition("\n---")
+    else:  # модель забыла разделитель: тело — всё после строки IMAGE_PROMPT
+        m = re.search(r"^\W*IMAGE_PROMPT\W*:.*$", out, re.M)
+        head, body = (out[:m.end()], out[m.end():]) if m else (out, "")
     meta = {}
     for line in head.splitlines():
         m = re.match(r"\s*\**(TITLE|DESCRIPTION|SOCIAL|IMAGE_PROMPT)\**\s*:\s*(.+)", line)
@@ -95,8 +100,25 @@ def parse(out):
             meta[m.group(1).lower()] = m.group(2).strip().strip('"«»')
     body = re.sub(r"^\s*#\s+.+\n", "", body.strip())  # убрать H1, если модель всё же написала
     if not all(k in meta for k in ("title", "description", "social")) or len(body) < 1500:
-        raise ValueError("модель вернула неполный ответ")
+        raise ValueError(f"модель вернула неполный ответ: поля {sorted(meta)}, тело {len(body)} симв.: {out[:300]!r}")
     return meta, body
+
+
+FIX = [(r"\bвладельц(ами|ам|ах|ев|ы)\b", lambda m: {"ами": "пользователями", "ам": "пользователям", "ах": "пользователях",
+                                                    "ев": "пользователей", "ы": "пользователи"}[m.group(1)]),
+       (r"\bвладельц(а|у|ем|е)\b", lambda m: "пользовател" + {"а": "я", "у": "ю", "ем": "ем", "е": "е"}[m.group(1)]),
+       (r"\bвладелец\b", lambda m: "пользователь"), (r"\bВладелец\b", lambda m: "Пользователь"),
+       (r"\bВладельц(ы)\b", lambda m: "Пользователи"),
+       (r"\bштраф(ом|а|у|ы|ов)?\b", lambda m: "комиссия" if not m.group(1) else
+            {"ом": "комиссией", "а": "комиссии", "у": "комиссии", "ы": "комиссии", "ов": "комиссий"}[m.group(1)]),
+       (r"AnchorVault(?!Coin)", lambda m: "AnchorVaultCoin"), (r" ?\(?\bUTXO\b\)?[-‑]?", lambda m: ""),
+       (r"\bpenalt(y|ies)\b", lambda m: "fee" if m.group(1) == "y" else "fees")]
+
+
+def sanitize(text):
+    for pat, rep in FIX:
+        text = re.sub(pat, rep, text)
+    return text
 
 
 def lint(text):
@@ -343,8 +365,11 @@ def main():
     else:
         print("Тема:", t["id"])
 
-    for attempt in range(2):
-        ru_meta, ru_body = write_hack(hack) if hack else write_ru(t)
+    for attempt in range(3):
+        try:
+            ru_meta, ru_body = write_hack(hack) if hack else write_ru(t)
+        except ValueError as e:
+            print("Перегенерация:", e); bad = ["format"]; continue
         bad = lint(ru_meta["title"] + ru_body + ru_meta["social"])
         if not bad:
             break
