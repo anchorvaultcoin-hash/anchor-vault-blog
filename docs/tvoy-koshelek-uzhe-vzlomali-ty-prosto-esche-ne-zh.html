@@ -207,23 +207,23 @@ Humanity Protocol。以太坊上是3/6多签，BNB链上是3/5多签。所有私
 <p>AnchorVaultCoin 提供的是什么
 不是多签。不是“又一个钱包”。是金库。</p>
 <p>AnchorVaultCoin 是一个非托管存储方案，核心逻辑是两把独立私钥：</p>
-<p>主私钥——用于日常操作。</p>
-<p>应急私钥——用于资产撤出。</p>
-<p>如果攻击者偷走了你的主私钥（助记词、钱包、笔记本），没有第二把私钥的签名，他动不了你的钱。</p>
+<p>Main 密钥——独立于钱包：每次取款都需要你的钱包和这把密钥共同确认。</p>
+<p>Recovery 密钥——用于紧急情况：一旦有东西被泄露，可以用它快速更换密钥。</p>
+<p>如果攻击者偷走了你钱包的助记词或笔记本，没有 Main 密钥的签名，他动不了你的钱。</p>
 <p>而第二把私钥，你单独存放——写在纸上、放进银行保险箱、交给信任的人。</p>
 <p>这不是多签。这是职责分离，让针对单一设备的攻击彻底失效。</p>
 <p>30秒搞懂怎么用
 设置一个备用地址——你的冷钱包，应急情况下资金会撤到这里。</p>
-<p>生成两把私钥——主私钥和应急私钥。分开放。</p>
-<p>然后安心睡觉——就算钱包被攻破，金库依然固若金汤。</p>
-<p>对了，应急撤资是即时触发的——无需签名，80%的资产直接转到你的备用地址。争分夺秒的时刻，一秒都不能等。</p>
+<p>生成两把密钥——Main 和 Recovery。分开放。</p>
+<p>然后睡得更安心——仅凭被盗的钱包助记词，无法从金库取走资金。</p>
+<p>对了，应急撤资是即时触发的——无需签名，80%的资产直接转到你预先设置的应急地址（手续费 20%）。争分夺秒的时刻，一秒都不能等。</p>
 <p>V神怎么说？
 以太坊联合创始人V神，自己90%的资产都放在多签钱包里。他反复警告：如果私钥放在同一个地方，多签就是废纸。</p>
 <p>他坚持的原则：</p>
 <p>交易限额</p>
 <p>独立验证</p>
 <p>开源代码，无隐藏功能</p>
-<p>AnchorVaultCoin 正是按这些原则构建的。351项测试全部通过。Hexens审计进行中。代码完全开源。</p>
+<p>AnchorVaultCoin 正是按这些原则构建的。Hexens 审计已于 2026-08-10 完成（以太坊合约；BTC/LTC 模块不在审计范围内）。源代码已在 Etherscan 验证。</p>
 <p>为什么 AnchorVaultCoin 不是“又一个钱包”
 因为我们坦率告诉你，我们不做什么：</p>
 <p>❌ 不承诺收益</p>
@@ -242,7 +242,7 @@ Humanity Protocol。以太坊上是3/6多签，BNB链上是3/5多签。所有私
 <p>关注。阅读。验证。然后把你的资产放进一个即使钱包被盗也攻不破的金库。</p>
 <p>AnchorVaultCoin。
 两把私钥。一个金库。没有任何妥协。</p>
-<p>Hexens审计进行中。主网——待最终审计报告发布后上线。</p>
+<p>Hexens 审计已于 2026-08-10 完成。金库在以太坊主网运行，并设有存款上限。</p>
 
 <div class="share">
   <a class="share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fanchorvaultcoin-hash.github.io%2Fanchor-vault-blog%2Ftvoy-koshelek-uzhe-vzlomali-ty-prosto-esche-ne-zh.html&text=%E5%A6%82%E6%9E%9C%E9%92%B1%E5%8C%85%E5%8A%A9%E8%AE%B0%E8%AF%8D%E8%A2%AB%E7%9B%97%EF%BC%9A%E5%A6%82%E4%BD%95%E4%BF%9D%E4%BD%8F%E8%B5%84%E9%87%91%20%E2%80%94%20Humanity%20Protocol%E3%80%81Coldcard%E3%80%81Drift%20Protocol%E3%80%82%E5%8D%8A%E5%B9%B4%E6%8D%9F%E5%A4%B195%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%82%E4%BB%A3%E7%A0%81%E4%B8%80%E6%AC%A1%E9%83%BD%E6%B2%A1%E8%A2%AB%E6%94%BB%E7%A0%B4%E2%80%94%E2%80%94%E9%97%AE%E9%A2%98%E5%85%A8%E5%9C%A8%E4%BA%BA%E3%80%82" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.11z"/></svg> X</a>

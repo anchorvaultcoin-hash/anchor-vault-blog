@@ -139,7 +139,7 @@ A properly built vault:
 - Provides independent verification — each transaction is checked separately
 - Doesn't rely on a single interface — multiple confirmation paths
 - Has emergency mechanisms — panic withdrawal, pause protection, escrow periods
-- Is audited and open-source — as with AnchorVault
+- Is audited, with source code verified on Etherscan — as with AnchorVaultCoin
 
 ## Statistics That Should Worry You
 

@@ -18,7 +18,7 @@ A single safe requires **three different addresses**.
 
 **1. Working key**
 
-This is your main wallet for everyday use. You'll use it to perform regular operations with the safe.
+This is a separate key, not your wallet. Together with your wallet it confirms regular operations with the safe, such as withdrawals.
 
 **2. Backup key**
 

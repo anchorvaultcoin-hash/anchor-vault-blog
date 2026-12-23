@@ -41,11 +41,11 @@ Not multisig. Not "another wallet." A vault.
 
 AnchorVaultCoin is a non-custodial storage built on two independent keys:
 
-Primary key — for everyday transactions.
+Main key — separate from your wallet: every withdrawal is confirmed by your wallet and this key.
 
-Emergency key — for withdrawals.
+Recovery key — for emergencies: it lets you quickly rotate keys if something is compromised.
 
-If an attacker steals your primary key (seed phrase, wallet, laptop), they can't move funds without a signature from the second key.
+If an attacker steals your wallet's seed phrase or your laptop, they can't move funds without a signature from the Main key.
 
 And you keep that second key somewhere separate — on paper, in a bank deposit box, with someone you trust.
 
@@ -71,7 +71,7 @@ Independent verification
 
 Open code with no hidden functions
 
-AnchorVaultCoin is built on exactly those principles. 351 tests passed. Hexens audit in progress. Code is open.
+AnchorVaultCoin is built on exactly those principles. Hexens audit completed on 10 Aug 2026 (Ethereum contract; the BTC/LTC module is not covered). Source code is verified on Etherscan.
 
 Why AnchorVaultCoin isn't "just another wallet"
 Because we're upfront about what we don't do:
@@ -106,4 +106,4 @@ Subscribe. Read. Verify. And move your assets into a vault that stays impenetrab
 AnchorVaultCoin.
 Two keys. One vault. No compromises.
 
-Hexens audit in progress. Mainnet — after the final report.
+Hexens audit completed on 10 Aug 2026. The vault runs on Ethereum mainnet with a deposit cap.

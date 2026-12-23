@@ -15,7 +15,7 @@ The problem isn't that people are careless. The problem is that all protection r
 
 In an AnchorVaultCoin vault, funds can only be withdrawn when two things come together: your wallet and a separate signing key (Main). That key is not your wallet key and is created separately. A stolen wallet seed phrase on its own withdraws nothing.
 
-For emergencies there is a third key — Recovery. The whole point is to keep it isolated: on paper, offline, not on the device you use every day.
+For emergencies there is a second key — Recovery. The whole point is to keep it isolated: on paper, offline, not on the device you use every day.
 
 **What happens if you're hacked**
 
