@@ -111,7 +111,7 @@ FIX = [(r"\bвладельц(ами|ам|ах|ев|ы)\b", lambda m: {"ами": 
        (r"\bВладельц(ы)\b", lambda m: "Пользователи"),
        (r"\bштраф(ом|а|у|ы|ов)?\b", lambda m: "комиссия" if not m.group(1) else
             {"ом": "комиссией", "а": "комиссии", "у": "комиссии", "ы": "комиссии", "ов": "комиссий"}[m.group(1)]),
-       (r"AnchorVault(?!Coin)", lambda m: "AnchorVaultCoin"), (r" ?\(?\bUTXO\b\)?[-‑]?", lambda m: ""),
+       (r"AnchorVault(?!Coin)", lambda m: "AnchorVaultCoin"), (r"\(?\bUTXO\b\)?[-‑]?", lambda m: ""), (r"(?<=\S)  +(?=\S)", lambda m: " "),
        (r"\bpenalt(y|ies)\b", lambda m: "fee" if m.group(1) == "y" else "fees")]
 
 
