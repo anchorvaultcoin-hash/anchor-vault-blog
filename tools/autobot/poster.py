@@ -24,6 +24,11 @@ LOG = os.path.join(HERE, "posted.json")
 E = os.environ.get
 
 
+def utm(url, source, campaign="blog"):
+    """Метка площадки для статистики: только сеть и тип поста, никаких данных о человеке."""
+    return f"{url}{'&' if '?' in url else '?'}utm_source={source}&utm_medium=social&utm_campaign={campaign}"
+
+
 def wait_live(url, minutes=10):
     for _ in range(minutes * 6):
         try:
@@ -54,16 +59,17 @@ def vk(post, img):
     api = lambda m, **p: requests.post(f"https://api.vk.ru/method/{m}",
                                        data={**p, "access_token": E("VK_TOKEN"), "v": "5.199"}, timeout=60).json()
     gid = E("VK_GROUP_ID").lstrip("-")
-    att = post["url"]
+    link = utm(post["url"], "vk")
+    att = link
     up = api("photos.getWallUploadServer", group_id=gid)
     if "response" in up:
         u = requests.post(up["response"]["upload_url"], files={"photo": open(img, "rb")}, timeout=60).json()
         s = api("photos.saveWallPhoto", group_id=gid, photo=u["photo"], server=u["server"], hash=u["hash"])
         if "response" in s:
             ph = s["response"][0]
-            att = f"photo{ph['owner_id']}_{ph['id']},{post['url']}"
+            att = f"photo{ph['owner_id']}_{ph['id']},{link}"
     r = api("wall.post", owner_id=f"-{gid}", from_group=1,
-            message=f"{post['title']}\n\n{post['social']}\n\n👉 {post['url']}", attachments=att)
+            message=f"{post['title']}\n\n{post['social']}\n\n👉 {link}", attachments=att)
     if "response" not in r:
         raise RuntimeError(r)
     return r["response"]["post_id"]
