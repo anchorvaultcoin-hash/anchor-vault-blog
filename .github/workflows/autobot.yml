@@ -1,0 +1,65 @@
+name: autobot
+# Бот блога: статья RU/EN/ZH + картинка → блог → Telegram, VK, MAX, Instagram.
+# Один запуск за раз (concurrency), одна статья в день, каждая ссылка в каждую сеть — один раз (posted.json).
+on:
+  schedule:
+    - cron: "0 7 * * 1,4"   # понедельник и четверг, 10:00 МСК
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "id темы из tools/autobot/topics.json (пусто — следующая)"
+        required: false
+      dry_run:
+        description: "только показать текст, ничего не публиковать"
+        type: boolean
+        default: false
+concurrency:
+  group: autobot
+  cancel-in-progress: false
+permissions:
+  contents: write
+  models: read
+  pages: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests pillow
+      - name: Generate article
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          AUTOBOT_TOPIC: ${{ inputs.topic }}
+        run: python3 tools/autobot/autobot.py ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Commit and push
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "anchorvaultcoin-autobot"
+          git config user.email "autobot@users.noreply.github.com"
+          git add -A docs tools/autobot
+          if git diff --cached --quiet; then echo "нечего коммитить"; exit 0; fi
+          git commit -qm "autobot: new article"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          curl -s -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+            https://api.github.com/repos/${{ github.repository }}/pages/builds || true
+      - name: Post to Telegram / VK / MAX / Instagram
+        if: ${{ !inputs.dry_run }}
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          VK_TOKEN: ${{ secrets.VK_TOKEN }}
+          VK_GROUP_ID: ${{ secrets.VK_GROUP_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          MAX_BOT_TOKEN: ${{ secrets.MAX_BOT_TOKEN }}
+          MAX_CHAT_ID: ${{ secrets.MAX_CHAT_ID }}
+        run: python3 tools/autobot/poster.py
+      - name: Save post log
+        if: ${{ always() && !inputs.dry_run }}
+        run: |
+          git add tools/autobot/posted.json
+          git diff --cached --quiet || (git commit -qm "autobot: post log" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done)
