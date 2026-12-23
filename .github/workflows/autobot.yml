@@ -60,6 +60,13 @@ jobs:
           MAX_BOT_TOKEN: ${{ secrets.MAX_BOT_TOKEN }}
           MAX_CHAT_ID: ${{ secrets.MAX_CHAT_ID }}
         run: python3 tools/autobot/poster.py
+      - name: Tell Yandex and Bing about the new pages (IndexNow)
+        if: ${{ !inputs.dry_run }}
+        run: |
+          body=$(python3 -c "import json;u=[p['url'] for p in json.load(open('tools/autobot/last.json'))['posts'].values()];print(json.dumps({'host':'blog.anchorvaultcoin.com','key':'0b3e6f65a66a51528c3d1952e2babb1b','urlList':u+['https://blog.anchorvaultcoin.com/','https://blog.anchorvaultcoin.com/ru/','https://blog.anchorvaultcoin.com/zh/']}))")
+          for h in yandex.com api.indexnow.org; do
+            curl -s -m 30 -o /dev/null -w "IndexNow $h %{http_code}\n" -X POST "https://$h/indexnow" -H 'Content-Type: application/json' --data "$body" || true
+          done
       - name: Save post log
         if: ${{ always() && !inputs.dry_run }}
         run: |
