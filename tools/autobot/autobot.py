@@ -308,6 +308,8 @@ def build(new_files, slugs, page):
             for lang, slug in slugs.items():
                 f.write(f"- [{new_files[lang]}]({BLOG}/{slug}.html)\n")
     shutil.rmtree(tmp, ignore_errors=True)
+    # "read also" links for the new article; a failure here must not stop the publication
+    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "related.py")], check=False)
 
 
 DRAFTS_URL = "https://raw.githubusercontent.com/anchorvaultcoin-hash/anchor-vault-frontend/main/bot/drafts.json"

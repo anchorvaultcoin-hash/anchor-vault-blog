@@ -599,7 +599,7 @@ def main():
 
 <hr>
 <p class="meta">{UI.get(lang, UI["ru"])["about_t"]}
-<a href="{SITE_URL}/{'' if lang=='ru' else '?lang='+lang}">{UI.get(lang, UI["ru"])["more"]}</a>.</p>'''
+<a href="{SITE_URL}/{'' if lang=='ru' else lang+'/'}">{UI.get(lang, UI["ru"])["more"]}</a>.</p>'''
 
         with open(os.path.join(OUT_DIR, f"{slug}.html"), "w", encoding="utf-8") as f:
             f.write(page(f"{title} — {SITE_NAME}", desc, url, article, lang, jsonld, lang_switch, hreflang_tags, cover))
@@ -630,7 +630,7 @@ def main():
         info = INDEX_I18N[lang]
         lang_posts = [pp for pp in posts if pp["lang"] == lang]
         def card(pp):
-            thumb = (f'<img class="card-thumb" src="{pp["img"]}" alt="" loading="lazy">'
+            thumb = (f'<img class="card-thumb" src="{pp["img"]}" alt="{html.escape(pp["title"])}" loading="lazy">'
                      if pp.get("img") else "")
             pin = '<span class="pin">📌</span> ' if pp.get("pinned") else ""
             return (f'<a class="card" href="{pp["url"]}"><div class="card-body">'
