@@ -37,4 +37,4 @@ WazirX 也是同样的剧本：6 人多签（交易所 5 人、托管方 Liminal
 
 ---
 
-**AnchorVaultCoin：** [官网](https://anchorvaultcoin.com/) · [Hexens 审计报告 (PDF)](https://anchorvaultcoin.com/hexens-audit-anchorvaultcoin-2026-08-10.pdf) · [Etherscan 合约](https://etherscan.io/address/0xAc362D7bFCe7a4475873C37A0A96F2CE5C00E929#code) · [视频介绍](https://youtu.be/pwXZdISSNao) · [Telegram](https://t.me/AnchorVaultCoin) · [X](https://x.com/Anchorvaultcoin) · [Discord](https://discord.gg/ydKjw4pAwH)
+**AnchorVaultCoin：** [官网](https://anchorvaultcoin.com/) · [Hexens 审计报告 (PDF)](https://anchorvaultcoin.com/hexens-audit-anchorvaultcoin-2026-08-10.pdf) · [Etherscan 合约](https://etherscan.io/address/0xAc362D7bFCe7a4475873C37A0A96F2CE5C00E929#code) · [视频介绍](https://youtu.be/Dqsqx3xIGIA) · [Telegram](https://t.me/AnchorVaultCoin) · [X](https://x.com/Anchorvaultcoin) · [Discord](https://discord.gg/ydKjw4pAwH)

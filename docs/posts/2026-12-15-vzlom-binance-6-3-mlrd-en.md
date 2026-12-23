@@ -35,4 +35,4 @@ Try it without risk: the app has a training mode on the Sepolia testnet — crea
 
 ---
 
-**AnchorVaultCoin:** [website](https://anchorvaultcoin.com/) · [Hexens audit (PDF)](https://anchorvaultcoin.com/hexens-audit-anchorvaultcoin-2026-08-10.pdf) · [contract on Etherscan](https://etherscan.io/address/0xAc362D7bFCe7a4475873C37A0A96F2CE5C00E929#code) · [video overview](https://youtu.be/pwXZdISSNao) · [Telegram](https://t.me/AnchorVaultCoin) · [X](https://x.com/Anchorvaultcoin) · [Discord](https://discord.gg/ydKjw4pAwH)
+**AnchorVaultCoin:** [website](https://anchorvaultcoin.com/) · [Hexens audit (PDF)](https://anchorvaultcoin.com/hexens-audit-anchorvaultcoin-2026-08-10.pdf) · [contract on Etherscan](https://etherscan.io/address/0xAc362D7bFCe7a4475873C37A0A96F2CE5C00E929#code) · [video overview](https://youtu.be/Dqsqx3xIGIA) · [Telegram](https://t.me/AnchorVaultCoin) · [X](https://x.com/Anchorvaultcoin) · [Discord](https://discord.gg/ydKjw4pAwH)

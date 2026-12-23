@@ -37,4 +37,4 @@ group: bybit-wazirx-multisig-vslepuyu
 
 ---
 
-**AnchorVaultCoin:** [сайт](https://anchorvaultcoin.com/) · [аудит Hexens (PDF)](https://anchorvaultcoin.com/hexens-audit-anchorvaultcoin-2026-08-10.pdf) · [контракт на Etherscan](https://etherscan.io/address/0xAc362D7bFCe7a4475873C37A0A96F2CE5C00E929#code) · [видеообзор](https://youtu.be/pwXZdISSNao) · [Telegram](https://t.me/AnchorVaultCoin) · [VK](https://vk.ru/anchorvaultcoin) · [MAX](https://max.ru/channel_anchorvaultcoin) · [X](https://x.com/Anchorvaultcoin)
+**AnchorVaultCoin:** [сайт](https://anchorvaultcoin.com/) · [аудит Hexens (PDF)](https://anchorvaultcoin.com/hexens-audit-anchorvaultcoin-2026-08-10.pdf) · [контракт на Etherscan](https://etherscan.io/address/0xAc362D7bFCe7a4475873C37A0A96F2CE5C00E929#code) · [видеообзор](https://youtu.be/xBUwaPHiyR8) · [Telegram](https://t.me/AnchorVaultCoin) · [VK](https://vk.ru/anchorvaultcoin) · [MAX](https://max.ru/channel_anchorvaultcoin) · [X](https://x.com/Anchorvaultcoin)
