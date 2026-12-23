@@ -1,5 +1,7 @@
 {
- "used": [],
+ "used": [
+  "vault-vs-wallet"
+ ],
  "last_date": "2026-12-23",
  "last_kind": "hack",
  "hack_links": [

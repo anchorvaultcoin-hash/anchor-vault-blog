@@ -83,3 +83,6 @@
 - [Можно ли вернуть крипту после взлома: что реально работает](https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma.html)
 - [Can you recover stolen crypto after a hack? What really works](https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma-en.html)
 - [加密货币被盗后还能追回吗？真正有效的做法](https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma-zh.html)
+- [Криптосейф или аппаратный кошелёк: что выбрать](https://blog.anchorvaultcoin.com/kriptoseyf-ili-apparatnyy-koshelek.html)
+- [Crypto Vault vs Hardware Wallet: Which One Do You Need?](https://blog.anchorvaultcoin.com/kriptoseyf-ili-apparatnyy-koshelek-en.html)
+- [加密保险库还是硬件钱包：该怎么选？](https://blog.anchorvaultcoin.com/kriptoseyf-ili-apparatnyy-koshelek-zh.html)
