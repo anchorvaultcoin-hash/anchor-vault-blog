@@ -48,7 +48,7 @@ jobs:
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
           curl -s -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
             https://api.github.com/repos/${{ github.repository }}/pages/builds || true
-      - name: Post to Telegram / VK / MAX / Instagram
+      - name: Post to VK / MAX / Instagram
         if: ${{ !inputs.dry_run }}
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}

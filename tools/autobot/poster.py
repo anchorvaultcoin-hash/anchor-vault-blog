@@ -1,5 +1,6 @@
 """
-Публикует последнюю статью бота (tools/autobot/last.json) в Telegram, VK и Instagram.
+Публикует последнюю статью бота (tools/autobot/last.json) в VK, MAX и Instagram
+(Telegram — бот канала в anchor-vault-frontend, читает last.json отсюда).
 
 Защита от дублей: журнал tools/autobot/posted.json — пара (ссылка, сеть) публикуется
 ровно один раз; повторный запуск ничего не дублирует. Сеть без ключей пропускается.
@@ -109,8 +110,9 @@ def main():
     url = post["url"]
     if not wait_live(url) or not wait_live(last["image_url"]):
         sys.exit(f"страница ещё не открылась: {url} — соцсети не трогаю")
-    for net, fn in (("telegram", lambda: tg(post, last["image"])),
-                    ("vk", lambda: vk(post, last["image"])),
+    # Telegram публикует бот канала в репозитории сайта (anchor-vault-frontend/bot/post_next.py) —
+    # здесь не дублируем.
+    for net, fn in (("vk", lambda: vk(post, last["image"])),
                     ("max", lambda: max_post(post, last["image_url"])),
                     ("instagram", lambda: ig(post, last["image_url"]))):
         key = f"{url}|{net}"
