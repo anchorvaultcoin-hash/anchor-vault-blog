@@ -458,4 +458,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-zh.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

@@ -4,7 +4,7 @@
   <link>https://blog.anchorvaultcoin.com/</link>
   <description>Разборы реальных краж, простые объяснения и практические советы о том, как не потерять свои монеты.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 23 Dec 2026 22:09:02 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 14:25:50 +0000</lastBuildDate>
   <item>
     <title>How to Use a Crypto Safe: 3 Addresses and Three Levels of Protection</title>
     <link>https://blog.anchorvaultcoin.com/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-en.html</link>
@@ -42,10 +42,22 @@
     <description>Пошаговая инструкция по AnchorVaultCoin: как создать сейф, внести и вывести средства, что делать при потере ключей — сверхсрочный вывод, резервный адрес и защита от кражи.</description>
   </item>
   <item>
-    <title>加密保险库还是硬件钱包：该怎么选？</title>
-    <link>https://blog.anchorvaultcoin.com/kriptoseyf-ili-apparatnyy-koshelek-zh.html</link>
-    <guid>https://blog.anchorvaultcoin.com/kriptoseyf-ili-apparatnyy-koshelek-zh.html</guid>
-    <description>加密货币保险库与硬件钱包有什么区别：常见情况对照表、真实缺点、费用，以及什么时候两者一起用。</description>
+    <title>钱包失窃后的资产保护：基于非托管加密货币存储的 DAO 金库方案</title>
+    <link>https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-zh.html</guid>
+    <description>剖析 Bybit 与 Ronin 等重大黑客攻击事件，探讨多签钱包漏洞，以及 AnchorVaultCoin 如何利用双密钥授权为金库提供第二道安全防线。</description>
+  </item>
+  <item>
+    <title>Non-Custodial Crypto Vault for DAO Treasury Security</title>
+    <link>https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html</link>
+    <guid>https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html</guid>
+    <description>An analysis of Bybit and Ronin exploits, multisig flaws, and how AnchorVaultCoin acts as a second defense line during wallet compromises.</description>
+  </item>
+  <item>
+    <title>Защита активов при компрометации кошелька: сейф для DAO</title>
+    <link>https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya.html</link>
+    <guid>https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya.html</guid>
+    <description>Анализируем взломы Bybit и Ronin, уязвимости мультисигов и роль AnchorVaultCoin как второго рубежа защиты активов при компрометации кошелька.</description>
   </item>
   <item>
     <title>Crypto Vault vs Hardware Wallet: Which One Do You Need?</title>
@@ -54,22 +66,16 @@
     <description>How a crypto vault differs from a hardware wallet: a table of real-life situations, honest downsides, fees, and when it makes sense to use both.</description>
   </item>
   <item>
+    <title>加密保险库还是硬件钱包：该怎么选？</title>
+    <link>https://blog.anchorvaultcoin.com/kriptoseyf-ili-apparatnyy-koshelek-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/kriptoseyf-ili-apparatnyy-koshelek-zh.html</guid>
+    <description>加密货币保险库与硬件钱包有什么区别：常见情况对照表、真实缺点、费用，以及什么时候两者一起用。</description>
+  </item>
+  <item>
     <title>Криптосейф или аппаратный кошелёк: что выбрать</title>
     <link>https://blog.anchorvaultcoin.com/kriptoseyf-ili-apparatnyy-koshelek.html</link>
     <guid>https://blog.anchorvaultcoin.com/kriptoseyf-ili-apparatnyy-koshelek.html</guid>
     <description>Чем криптосейф отличается от аппаратного и обычного кошелька: таблица ситуаций, честные минусы, комиссии и когда нужны оба способа.</description>
-  </item>
-  <item>
-    <title>Почему криптосейф нужен каждому, у кого есть криптовалюта</title>
-    <link>https://blog.anchorvaultcoin.com/pochemu-kriptoseyf-nuzhen-kazhdomu.html</link>
-    <guid>https://blog.anchorvaultcoin.com/pochemu-kriptoseyf-nuzhen-kazhdomu.html</guid>
-    <description>Одна сид-фраза — все деньги. Как AnchorVaultCoin разделяет доступ: отдельный ключ Main для вывода, резервный ключ Recovery, аварийный адрес с 7-дневной задержкой смены.</description>
-  </item>
-  <item>
-    <title>为什么每个持有加密货币的人都需要加密金库</title>
-    <link>https://blog.anchorvaultcoin.com/pochemu-kriptoseyf-nuzhen-kazhdomu-zh.html</link>
-    <guid>https://blog.anchorvaultcoin.com/pochemu-kriptoseyf-nuzhen-kazhdomu-zh.html</guid>
-    <description>一组助记词就等于全部资金。AnchorVaultCoin 如何分离权限：取款需要独立的 Main 密钥、备用 Recovery 密钥，以及更改需等待 7 天的应急地址。</description>
   </item>
   <item>
     <title>Why Everyone Who Holds Crypto Needs a Crypto Vault</title>
@@ -78,64 +84,16 @@
     <description>One seed phrase means all your money. How AnchorVaultCoin splits access: a separate Main key for withdrawals, a Recovery key, and an emergency address whose change waits 7 days.</description>
   </item>
   <item>
-    <title>Надёжный криптосейф: как выбрать и узнать официальный сайт</title>
-    <link>https://blog.anchorvaultcoin.com/nadezhnyy-kriptoseyf-kak-vybrat-ofitsialnyy-sayt.html</link>
-    <guid>https://blog.anchorvaultcoin.com/nadezhnyy-kriptoseyf-kak-vybrat-ofitsialnyy-sayt.html</guid>
-    <description>Как выбрать надёжный сейф для криптовалюты: 8 вопросов перед вкладом, признаки поддельного сайта и честные ответы об AnchorVaultCoin.</description>
+    <title>为什么每个持有加密货币的人都需要加密金库</title>
+    <link>https://blog.anchorvaultcoin.com/pochemu-kriptoseyf-nuzhen-kazhdomu-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/pochemu-kriptoseyf-nuzhen-kazhdomu-zh.html</guid>
+    <description>一组助记词就等于全部资金。AnchorVaultCoin 如何分离权限：取款需要独立的 Main 密钥、备用 Recovery 密钥，以及更改需等待 7 天的应急地址。</description>
   </item>
   <item>
-    <title>加密货币被盗后还能追回吗？真正有效的做法</title>
-    <link>https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma-zh.html</link>
-    <guid>https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma-zh.html</guid>
-    <description>加密货币被盗了怎么办？本文说明什么情况下可能追回、第一个小时该做什么、该联系谁，以及如何识破虚假的“追币服务”。</description>
-  </item>
-  <item>
-    <title>Can you recover stolen crypto after a hack? What really works</title>
-    <link>https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma-en.html</link>
-    <guid>https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma-en.html</guid>
-    <description>Crypto stolen? An honest look at when it can be recovered, what to do in the first hour, who to contact and how to avoid fake recovery services.</description>
-  </item>
-  <item>
-    <title>Можно ли вернуть крипту после взлома: что реально работает</title>
-    <link>https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma.html</link>
-    <guid>https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma.html</guid>
-    <description>Украли криптовалюту? Разбираем честно, когда деньги можно вернуть, что сделать в первый час, куда писать и как не попасть к фальшивым «возвращателям».</description>
-  </item>
-  <item>
-    <title>如何选择可靠的加密货币保险库并识别官方网站</title>
-    <link>https://blog.anchorvaultcoin.com/nadezhnyy-kriptoseyf-kak-vybrat-ofitsialnyy-sayt-zh.html</link>
-    <guid>https://blog.anchorvaultcoin.com/nadezhnyy-kriptoseyf-kak-vybrat-ofitsialnyy-sayt-zh.html</guid>
-    <description>如何选择可靠的加密货币保险库：存入前要问的 8 个问题、假网站的特征，以及关于 AnchorVaultCoin 的坦诚回答。</description>
-  </item>
-  <item>
-    <title>How to choose a reliable crypto vault and spot its official site</title>
-    <link>https://blog.anchorvaultcoin.com/nadezhnyy-kriptoseyf-kak-vybrat-ofitsialnyy-sayt-en.html</link>
-    <guid>https://blog.anchorvaultcoin.com/nadezhnyy-kriptoseyf-kak-vybrat-ofitsialnyy-sayt-en.html</guid>
-    <description>Choosing a reliable crypto vault: 8 questions to ask before you deposit, signs of a fake website, and honest answers about AnchorVaultCoin.</description>
-  </item>
-  <item>
-    <title>如何防止加密货币被盗、被黑和钓鱼：安全清单</title>
-    <link>https://blog.anchorvaultcoin.com/kak-obezopasit-kriptu-ot-krazhi-vzloma-fishinga-zh.html</link>
-    <guid>https://blog.anchorvaultcoin.com/kak-obezopasit-kriptu-ot-krazhi-vzloma-fishinga-zh.html</guid>
-    <description>简单实用的清单，教您防止加密货币被盗、被黑客攻击和网络钓鱼：10 个步骤，今晚就能完成，大部分免费。</description>
-  </item>
-  <item>
-    <title>How to protect crypto from theft, hacks and phishing: a checklist</title>
-    <link>https://blog.anchorvaultcoin.com/kak-obezopasit-kriptu-ot-krazhi-vzloma-fishinga-en.html</link>
-    <guid>https://blog.anchorvaultcoin.com/kak-obezopasit-kriptu-ot-krazhi-vzloma-fishinga-en.html</guid>
-    <description>A simple checklist to protect your crypto from theft, hackers and phishing: 10 steps you can finish tonight, most of them free.</description>
-  </item>
-  <item>
-    <title>Как обезопасить крипту от кражи, взлома и фишинга: чек-лист</title>
-    <link>https://blog.anchorvaultcoin.com/kak-obezopasit-kriptu-ot-krazhi-vzloma-fishinga.html</link>
-    <guid>https://blog.anchorvaultcoin.com/kak-obezopasit-kriptu-ot-krazhi-vzloma-fishinga.html</guid>
-    <description>Простой чек-лист, как защитить криптовалюту от кражи, взлома и фишинга: 10 шагов, которые можно сделать сегодня вечером.</description>
-  </item>
-  <item>
-    <title>防止加密货币被盗：Casa 数据泄露事件解析</title>
-    <link>https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa-zh.html</link>
-    <guid>https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa-zh.html</guid>
-    <description>Casa 比特币钱包服务商遭遇数据泄露，黑客利用用户信息实施精准网络钓鱼。了解如何防范攻击并确保数字资产安全。</description>
+    <title>Почему криптосейф нужен каждому, у кого есть криптовалюта</title>
+    <link>https://blog.anchorvaultcoin.com/pochemu-kriptoseyf-nuzhen-kazhdomu.html</link>
+    <guid>https://blog.anchorvaultcoin.com/pochemu-kriptoseyf-nuzhen-kazhdomu.html</guid>
+    <description>Одна сид-фраза — все деньги. Как AnchorVaultCoin разделяет доступ: отдельный ключ Main для вывода, резервный ключ Recovery, аварийный адрес с 7-дневной задержкой смены.</description>
   </item>
   <item>
     <title>Protect crypto from theft: Casa data breach analysis</title>
@@ -144,16 +102,70 @@
     <description>Learn how to protect crypto from theft after the Casa data breach. Understand targeted phishing risks and secure your digital assets today.</description>
   </item>
   <item>
+    <title>防止加密货币被盗：Casa 数据泄露事件解析</title>
+    <link>https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa-zh.html</guid>
+    <description>Casa 比特币钱包服务商遭遇数据泄露，黑客利用用户信息实施精准网络钓鱼。了解如何防范攻击并确保数字资产安全。</description>
+  </item>
+  <item>
     <title>Защита криптовалюты от кражи: утечка в Casa</title>
     <link>https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa.html</link>
     <guid>https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa.html</guid>
     <description>Разбор инцидента с провайдером Casa: утечка данных клиентов и угроза фишинга. Как защитить активы и почему важна безопасность.</description>
   </item>
   <item>
-    <title>ANCR — это не ANKR: как отличить настоящий токен AnchorVaultCoin от подделки</title>
-    <link>https://blog.anchorvaultcoin.com/ancr-ne-ankr-kak-otlichit-nastoyashchiy-token.html</link>
-    <guid>https://blog.anchorvaultcoin.com/ancr-ne-ankr-kak-otlichit-nastoyashchiy-token.html</guid>
-    <description>Тикер ANCR путают с ANKR (Ankr Network) — это два совершенно разных проекта. Где существует настоящий ANCR, как проверить адрес контракта и не купить фейковый токен.</description>
+    <title>How to protect crypto from theft, hacks and phishing: a checklist</title>
+    <link>https://blog.anchorvaultcoin.com/kak-obezopasit-kriptu-ot-krazhi-vzloma-fishinga-en.html</link>
+    <guid>https://blog.anchorvaultcoin.com/kak-obezopasit-kriptu-ot-krazhi-vzloma-fishinga-en.html</guid>
+    <description>A simple checklist to protect your crypto from theft, hackers and phishing: 10 steps you can finish tonight, most of them free.</description>
+  </item>
+  <item>
+    <title>如何防止加密货币被盗、被黑和钓鱼：安全清单</title>
+    <link>https://blog.anchorvaultcoin.com/kak-obezopasit-kriptu-ot-krazhi-vzloma-fishinga-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/kak-obezopasit-kriptu-ot-krazhi-vzloma-fishinga-zh.html</guid>
+    <description>简单实用的清单，教您防止加密货币被盗、被黑客攻击和网络钓鱼：10 个步骤，今晚就能完成，大部分免费。</description>
+  </item>
+  <item>
+    <title>Как обезопасить крипту от кражи, взлома и фишинга: чек-лист</title>
+    <link>https://blog.anchorvaultcoin.com/kak-obezopasit-kriptu-ot-krazhi-vzloma-fishinga.html</link>
+    <guid>https://blog.anchorvaultcoin.com/kak-obezopasit-kriptu-ot-krazhi-vzloma-fishinga.html</guid>
+    <description>Простой чек-лист, как защитить криптовалюту от кражи, взлома и фишинга: 10 шагов, которые можно сделать сегодня вечером.</description>
+  </item>
+  <item>
+    <title>Can you recover stolen crypto after a hack? What really works</title>
+    <link>https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma-en.html</link>
+    <guid>https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma-en.html</guid>
+    <description>Crypto stolen? An honest look at when it can be recovered, what to do in the first hour, who to contact and how to avoid fake recovery services.</description>
+  </item>
+  <item>
+    <title>加密货币被盗后还能追回吗？真正有效的做法</title>
+    <link>https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma-zh.html</guid>
+    <description>加密货币被盗了怎么办？本文说明什么情况下可能追回、第一个小时该做什么、该联系谁，以及如何识破虚假的“追币服务”。</description>
+  </item>
+  <item>
+    <title>Можно ли вернуть крипту после взлома: что реально работает</title>
+    <link>https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma.html</link>
+    <guid>https://blog.anchorvaultcoin.com/mozhno-li-vernut-kriptu-posle-vzloma.html</guid>
+    <description>Украли криптовалюту? Разбираем честно, когда деньги можно вернуть, что сделать в первый час, куда писать и как не попасть к фальшивым «возвращателям».</description>
+  </item>
+  <item>
+    <title>How to choose a reliable crypto vault and spot its official site</title>
+    <link>https://blog.anchorvaultcoin.com/nadezhnyy-kriptoseyf-kak-vybrat-ofitsialnyy-sayt-en.html</link>
+    <guid>https://blog.anchorvaultcoin.com/nadezhnyy-kriptoseyf-kak-vybrat-ofitsialnyy-sayt-en.html</guid>
+    <description>Choosing a reliable crypto vault: 8 questions to ask before you deposit, signs of a fake website, and honest answers about AnchorVaultCoin.</description>
+  </item>
+  <item>
+    <title>如何选择可靠的加密货币保险库并识别官方网站</title>
+    <link>https://blog.anchorvaultcoin.com/nadezhnyy-kriptoseyf-kak-vybrat-ofitsialnyy-sayt-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/nadezhnyy-kriptoseyf-kak-vybrat-ofitsialnyy-sayt-zh.html</guid>
+    <description>如何选择可靠的加密货币保险库：存入前要问的 8 个问题、假网站的特征，以及关于 AnchorVaultCoin 的坦诚回答。</description>
+  </item>
+  <item>
+    <title>Надёжный криптосейф: как выбрать и узнать официальный сайт</title>
+    <link>https://blog.anchorvaultcoin.com/nadezhnyy-kriptoseyf-kak-vybrat-ofitsialnyy-sayt.html</link>
+    <guid>https://blog.anchorvaultcoin.com/nadezhnyy-kriptoseyf-kak-vybrat-ofitsialnyy-sayt.html</guid>
+    <description>Как выбрать надёжный сейф для криптовалюты: 8 вопросов перед вкладом, признаки поддельного сайта и честные ответы об AnchorVaultCoin.</description>
   </item>
   <item>
     <title>ANCR or ANKR: How to Tell Two Different Tokens Apart</title>
@@ -162,16 +174,10 @@
     <description>ANCR is the AnchorVaultCoin utility token on Ethereum. ANKR belongs to the Ankr project. Learn the difference and verify the contract address.</description>
   </item>
   <item>
-    <title>Мультисиг не спас $1,5 млрд: как подписанты Bybit и WazirX подписывали вслепую</title>
-    <link>https://blog.anchorvaultcoin.com/bybit-wazirx-multisig-vslepuyu.html</link>
-    <guid>https://blog.anchorvaultcoin.com/bybit-wazirx-multisig-vslepuyu.html</guid>
-    <description>Разбор краж у Bybit (2025) и WazirX (2024): подменённый интерфейс мультисига, слепая подпись на аппаратных кошельках и какие механизмы ограничивают такой ущерб.</description>
-  </item>
-  <item>
-    <title>多签没能保住 15 亿美元：Bybit 和 WazirX 的签名者如何&quot;盲签</title>
-    <link>https://blog.anchorvaultcoin.com/bybit-wazirx-multisig-vslepuyu-zh.html</link>
-    <guid>https://blog.anchorvaultcoin.com/bybit-wazirx-multisig-vslepuyu-zh.html</guid>
-    <description>解析 Bybit（2025）和 WazirX（2024）被盗事件：被篡改的多签界面、硬件钱包上的盲签，以及哪些机制可以限制这类损失。</description>
+    <title>ANCR — это не ANKR: как отличить настоящий токен AnchorVaultCoin от подделки</title>
+    <link>https://blog.anchorvaultcoin.com/ancr-ne-ankr-kak-otlichit-nastoyashchiy-token.html</link>
+    <guid>https://blog.anchorvaultcoin.com/ancr-ne-ankr-kak-otlichit-nastoyashchiy-token.html</guid>
+    <description>Тикер ANCR путают с ANKR (Ankr Network) — это два совершенно разных проекта. Где существует настоящий ANCR, как проверить адрес контракта и не купить фейковый токен.</description>
   </item>
   <item>
     <title>Multisig Did Not Save $1.5B: How Bybit and WazirX Signers Signed Blind</title>
@@ -180,16 +186,16 @@
     <description>Analysis of the Bybit (2025) and WazirX (2024) thefts: a tampered multisig interface, blind signing on hardware wallets, and which controls limit this kind of damage.</description>
   </item>
   <item>
-    <title>Взлом Binance на $6,3 млрд: криптография устояла, авторизация — нет</title>
-    <link>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd.html</link>
-    <guid>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd.html</guid>
-    <description>Разбор взлома Binance 29 октября 2026: как атакующий через фейковые собеседования и заражённые компьютеры дошёл до системы подписи — и почему один ключ не должен решать всё.</description>
+    <title>多签没能保住 15 亿美元：Bybit 和 WazirX 的签名者如何&quot;盲签</title>
+    <link>https://blog.anchorvaultcoin.com/bybit-wazirx-multisig-vslepuyu-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/bybit-wazirx-multisig-vslepuyu-zh.html</guid>
+    <description>解析 Bybit（2025）和 WazirX（2024）被盗事件：被篡改的多签界面、硬件钱包上的盲签，以及哪些机制可以限制这类损失。</description>
   </item>
   <item>
-    <title>Binance 63 亿美元被盗：密码学守住了，授权层没有</title>
-    <link>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd-zh.html</link>
-    <guid>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd-zh.html</guid>
-    <description>解析 2026 年 10 月 29 日 Binance 被盗事件：攻击者如何通过虚假面试和受感染的电脑进入签名系统，以及为什么不应让单一授权点决定一切。</description>
+    <title>Мультисиг не спас $1,5 млрд: как подписанты Bybit и WazirX подписывали вслепую</title>
+    <link>https://blog.anchorvaultcoin.com/bybit-wazirx-multisig-vslepuyu.html</link>
+    <guid>https://blog.anchorvaultcoin.com/bybit-wazirx-multisig-vslepuyu.html</guid>
+    <description>Разбор краж у Bybit (2025) и WazirX (2024): подменённый интерфейс мультисига, слепая подпись на аппаратных кошельках и какие механизмы ограничивают такой ущерб.</description>
   </item>
   <item>
     <title>The $6.3B Binance Hack: Cryptography Held, Authorization Did Not</title>
@@ -198,16 +204,16 @@
     <description>How the attacker behind the 29 October 2026 Binance hack used fake job interviews and infected machines to reach the signing system — and why a single point of authorization should never decide everything.</description>
   </item>
   <item>
-    <title>AnchorVaultCoin — новый сайт, приложение 1.5.0 и поддержка трёх языков</title>
-    <link>https://blog.anchorvaultcoin.com/anchorvaultcoin-obnovlenie-sayt-v2-prilozhenie-150.html</link>
-    <guid>https://blog.anchorvaultcoin.com/anchorvaultcoin-obnovlenie-sayt-v2-prilozhenie-150.html</guid>
-    <description>Запустили обновлённый сайт с уровнями защиты SAFE/VAULT/FORTRESS, десктопное приложение версии 1.5.0, Android 1.3.0 и полноценную поддержку русского, английского и китайского.</description>
+    <title>Binance 63 亿美元被盗：密码学守住了，授权层没有</title>
+    <link>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd-zh.html</guid>
+    <description>解析 2026 年 10 月 29 日 Binance 被盗事件：攻击者如何通过虚假面试和受感染的电脑进入签名系统，以及为什么不应让单一授权点决定一切。</description>
   </item>
   <item>
-    <title>AnchorVaultCoin — 新网站、应用程序 1.5.0 及三语言支持</title>
-    <link>https://blog.anchorvaultcoin.com/anchorvaultcoin-obnovlenie-sayt-v2-prilozhenie-150-zh.html</link>
-    <guid>https://blog.anchorvaultcoin.com/anchorvaultcoin-obnovlenie-sayt-v2-prilozhenie-150-zh.html</guid>
-    <description>我们推出了重新设计的网站（SAFE/VAULT/FORTRESS保护级别）、桌面应用1.5.0、Android 1.3.0，以及完整的俄英中三语言支持。</description>
+    <title>Взлом Binance на $6,3 млрд: криптография устояла, авторизация — нет</title>
+    <link>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd.html</link>
+    <guid>https://blog.anchorvaultcoin.com/vzlom-binance-6-3-mlrd.html</guid>
+    <description>Разбор взлома Binance 29 октября 2026: как атакующий через фейковые собеседования и заражённые компьютеры дошёл до системы подписи — и почему один ключ не должен решать всё.</description>
   </item>
   <item>
     <title>AnchorVaultCoin — new website, app 1.5.0, and three-language support</title>
@@ -216,10 +222,22 @@
     <description>We launched a redesigned website with SAFE/VAULT/FORTRESS protection levels, desktop app 1.5.0, Android 1.3.0, and full Russian/English/Chinese support.</description>
   </item>
   <item>
-    <title>Без сейфа вся крипта держится на одной фразе</title>
-    <link>https://blog.anchorvaultcoin.com/bez-seyfa-kripta-na-odnoy-fraze.html</link>
-    <guid>https://blog.anchorvaultcoin.com/bez-seyfa-kripta-na-odnoy-fraze.html</guid>
-    <description>Фишинговые сайты, поддельные расширения, «поддержка» в личке, вирусы в файлах — каждый день. Почему одной сид-фразы мало и как сейф AnchorVaultCoin оставляет вора ни с чем.</description>
+    <title>AnchorVaultCoin — 新网站、应用程序 1.5.0 及三语言支持</title>
+    <link>https://blog.anchorvaultcoin.com/anchorvaultcoin-obnovlenie-sayt-v2-prilozhenie-150-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/anchorvaultcoin-obnovlenie-sayt-v2-prilozhenie-150-zh.html</guid>
+    <description>我们推出了重新设计的网站（SAFE/VAULT/FORTRESS保护级别）、桌面应用1.5.0、Android 1.3.0，以及完整的俄英中三语言支持。</description>
+  </item>
+  <item>
+    <title>AnchorVaultCoin — новый сайт, приложение 1.5.0 и поддержка трёх языков</title>
+    <link>https://blog.anchorvaultcoin.com/anchorvaultcoin-obnovlenie-sayt-v2-prilozhenie-150.html</link>
+    <guid>https://blog.anchorvaultcoin.com/anchorvaultcoin-obnovlenie-sayt-v2-prilozhenie-150.html</guid>
+    <description>Запустили обновлённый сайт с уровнями защиты SAFE/VAULT/FORTRESS, десктопное приложение версии 1.5.0, Android 1.3.0 и полноценную поддержку русского, английского и китайского.</description>
+  </item>
+  <item>
+    <title>Without a vault, all your crypto hangs on one phrase</title>
+    <link>https://blog.anchorvaultcoin.com/bez-seyfa-kripta-na-odnoy-fraze-en.html</link>
+    <guid>https://blog.anchorvaultcoin.com/bez-seyfa-kripta-na-odnoy-fraze-en.html</guid>
+    <description>Phishing sites, fake extensions, &quot;support&quot; in DMs, malware in files — every day. Why one seed phrase is not enough and how an AnchorVaultCoin vault leaves the thief with nothing.</description>
   </item>
   <item>
     <title>没有保险库，你所有的加密资产都系于一组助记词</title>
@@ -228,10 +246,10 @@
     <description>钓鱼网站、伪造扩展、私信“客服”、文件中的病毒——每天都在发生。为什么只有一组助记词不够，以及 AnchorVaultCoin 保险库如何让窃贼一无所获。</description>
   </item>
   <item>
-    <title>Without a vault, all your crypto hangs on one phrase</title>
-    <link>https://blog.anchorvaultcoin.com/bez-seyfa-kripta-na-odnoy-fraze-en.html</link>
-    <guid>https://blog.anchorvaultcoin.com/bez-seyfa-kripta-na-odnoy-fraze-en.html</guid>
-    <description>Phishing sites, fake extensions, &quot;support&quot; in DMs, malware in files — every day. Why one seed phrase is not enough and how an AnchorVaultCoin vault leaves the thief with nothing.</description>
+    <title>Без сейфа вся крипта держится на одной фразе</title>
+    <link>https://blog.anchorvaultcoin.com/bez-seyfa-kripta-na-odnoy-fraze.html</link>
+    <guid>https://blog.anchorvaultcoin.com/bez-seyfa-kripta-na-odnoy-fraze.html</guid>
+    <description>Фишинговые сайты, поддельные расширения, «поддержка» в личке, вирусы в файлах — каждый день. Почему одной сид-фразы мало и как сейф AnchorVaultCoin оставляет вора ни с чем.</description>
   </item>
   <item>
     <title>What&#x27;s new: WalletConnect in the dashboard and free testing</title>
@@ -252,10 +270,10 @@
     <description>В веб-пульт AnchorVaultCoin добавлен WalletConnect — кошелёк с телефона по QR-коду. Открыто бесплатное тестирование в тестовых сетях: Sepolia с краном токенов, Bitcoin signet и Litecoin testnet4.</description>
   </item>
   <item>
-    <title>Один изолированный ключ: почему взлом кошелька не должен означать потерю всего</title>
-    <link>https://blog.anchorvaultcoin.com/odin-izolirovannyy-klyuch.html</link>
-    <guid>https://blog.anchorvaultcoin.com/odin-izolirovannyy-klyuch.html</guid>
-    <description>Фишинг и кража сид-фразы опустошают обычный кошелёк за минуты. Как отдельный ключ восстановления в сейфе AnchorVaultCoin оставляет вору пустые руки — и что нового в версии 1.3.2.</description>
+    <title>One Isolated Key: Why a Hacked Wallet Shouldn&#x27;t Mean Losing Everything</title>
+    <link>https://blog.anchorvaultcoin.com/odin-izolirovannyy-klyuch-en.html</link>
+    <guid>https://blog.anchorvaultcoin.com/odin-izolirovannyy-klyuch-en.html</guid>
+    <description>Phishing and stolen seed phrases empty a regular wallet in minutes. How a separate recovery key in an AnchorVaultCoin vault leaves the thief empty-handed — and what&#x27;s new in version 1.3.2.</description>
   </item>
   <item>
     <title>一把隔离的密钥：钱包被盗不应意味着失去一切</title>
@@ -264,10 +282,10 @@
     <description>钓鱼和助记词被盗会在几分钟内清空普通钱包。AnchorVaultCoin 保险箱中独立的恢复密钥如何让窃贼一无所获——以及 1.3.2 版的新功能。</description>
   </item>
   <item>
-    <title>One Isolated Key: Why a Hacked Wallet Shouldn&#x27;t Mean Losing Everything</title>
-    <link>https://blog.anchorvaultcoin.com/odin-izolirovannyy-klyuch-en.html</link>
-    <guid>https://blog.anchorvaultcoin.com/odin-izolirovannyy-klyuch-en.html</guid>
-    <description>Phishing and stolen seed phrases empty a regular wallet in minutes. How a separate recovery key in an AnchorVaultCoin vault leaves the thief empty-handed — and what&#x27;s new in version 1.3.2.</description>
+    <title>Один изолированный ключ: почему взлом кошелька не должен означать потерю всего</title>
+    <link>https://blog.anchorvaultcoin.com/odin-izolirovannyy-klyuch.html</link>
+    <guid>https://blog.anchorvaultcoin.com/odin-izolirovannyy-klyuch.html</guid>
+    <description>Фишинг и кража сид-фразы опустошают обычный кошелёк за минуты. Как отдельный ключ восстановления в сейфе AnchorVaultCoin оставляет вору пустые руки — и что нового в версии 1.3.2.</description>
   </item>
   <item>
     <title>Coldcard Vulnerability: Seed Phrases Were Not Generated Randomly</title>
@@ -306,22 +324,28 @@
     <description>Настолько отдельно, чтобы при компрометации основного кошелька тебе пришлось:</description>
   </item>
   <item>
-    <title>如果私钥或助记词被盗，会发生什么？深入解析 AnchorVaultCoin 的防护机制</title>
-    <link>https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-zh.html</link>
-    <guid>https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-zh.html</guid>
-    <description>普通加密钱包里最危险的情况很简单：一旦攻击者拿到你的私钥或助记词，他就能完全掌控你的资产。</description>
-  </item>
-  <item>
     <title>What happens if your private key or seed phrase gets stolen? Breaking down AnchorVaultCoin&#x27;s protections.</title>
     <link>https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-en.html</link>
     <guid>https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-en.html</guid>
     <description>The most dangerous situation in an ordinary crypto wallet is simple: if an attacker gets hold of your private key or seed phrase, they can take full control of your funds.</description>
   </item>
   <item>
+    <title>如果私钥或助记词被盗，会发生什么？深入解析 AnchorVaultCoin 的防护机制</title>
+    <link>https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili-zh.html</guid>
+    <description>普通加密钱包里最危险的情况很简单：一旦攻击者拿到你的私钥或助记词，他就能完全掌控你的资产。</description>
+  </item>
+  <item>
     <title>Что произойдёт, если украли приватный ключ или seed-фразу? Разбираем защиту AnchorVaultCoin</title>
     <link>https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili.html</link>
     <guid>https://blog.anchorvaultcoin.com/chto-proizoydet-esli-ukrali-privatnyy-klyuch-ili.html</guid>
     <description>Самая опасная ситуация в обычном криптокошельке проста: если злоумышленник получил доступ к приватному ключу или seed-фразе, он может получить контроль над</description>
+  </item>
+  <item>
+    <title>多签也没用：一台笔记本，3600万美元就这么没了</title>
+    <link>https://blog.anchorvaultcoin.com/3600.html</link>
+    <guid>https://blog.anchorvaultcoin.com/3600.html</guid>
+    <description>他们用了六个密钥，而不是一个。本意是为了安全。我们来拆解一下，为什么这反而没防住。</description>
   </item>
   <item>
     <title>If your wallet phrase is stolen: how to keep your money safe</title>
@@ -354,12 +378,6 @@
     <description>They had six keys instead of one. It was supposed to protect them. Here’s why it didn’t.</description>
   </item>
   <item>
-    <title>多签也没用：一台笔记本，3600万美元就这么没了</title>
-    <link>https://blog.anchorvaultcoin.com/3600.html</link>
-    <guid>https://blog.anchorvaultcoin.com/3600.html</guid>
-    <description>他们用了六个密钥，而不是一个。本意是为了安全。我们来拆解一下，为什么这反而没防住。</description>
-  </item>
-  <item>
     <title>Крах мультиподписи: почему 2026 год стал годом «человеческого фактора» в криптобезопасности</title>
     <link>https://blog.anchorvaultcoin.com/krah-multipodpisi-pochemu-2026-god-stal-godom.html</link>
     <guid>https://blog.anchorvaultcoin.com/krah-multipodpisi-pochemu-2026-god-stal-godom.html</guid>
@@ -378,22 +396,28 @@
     <description>Humanity Protocol, Coldcard и Drift Protocol: реальные инциденты 2026 года и способы снизить риски при хранении криптовалюты.</description>
   </item>
   <item>
-    <title>假冒钱包应用：骗子如何窃取用户的加密货币</title>
-    <link>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki-zh.html</link>
-    <guid>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki-zh.html</guid>
-    <description>真实案例剖析：一个假冒钱包应用如何导致数十万美元损失</description>
+    <title>Address poisoning: how copy-pasting from a wallet history cost a person $50 million.</title>
+    <link>https://blog.anchorvaultcoin.com/otravlenie-adresa-en.html</link>
+    <guid>https://blog.anchorvaultcoin.com/otravlenie-adresa-en.html</guid>
+    <description>He did a test transfer of $50 — all according to security protocols. Within 26 minutes, he lost 50 million. A breakdown of a real case and how to verify an address.</description>
   </item>
   <item>
-    <title>Поддельное приложение кошелька: как мошенники украли криптовалюту у пользователей</title>
-    <link>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki.html</link>
-    <guid>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki.html</guid>
-    <description>Разбор реального случая с фальшивым кошельком: как одно приложение в магазине привело к потере сотен тысяч долларов.</description>
+    <title>地址投毒：钱包历史记录中的复制粘贴如何让一个人损失5000万美元</title>
+    <link>https://blog.anchorvaultcoin.com/otravlenie-adresa-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/otravlenie-adresa-zh.html</guid>
+    <description>他做了一个50美元的测试转账——一切符合安全规范。26分钟后，损失了5000万。真实案例剖析，以及如何验证地址。</description>
   </item>
   <item>
     <title>Fake wallet app: how scammers stole cryptocurrency from users</title>
     <link>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki-en.html</link>
     <guid>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki-en.html</guid>
     <description>Analysis of a real case involving a fake wallet: how one app in the store led to the loss of hundreds of thousands of dollars.</description>
+  </item>
+  <item>
+    <title>假冒钱包应用：骗子如何窃取用户的加密货币</title>
+    <link>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki-zh.html</guid>
+    <description>真实案例剖析：一个假冒钱包应用如何导致数十万美元损失</description>
   </item>
   <item>
     <title>Crypto gone without seed phrase theft: what is approval phishing</title>
@@ -420,16 +444,10 @@
     <description>如果你正惊慌失措地读到这篇文章——直接跳到“现在该做什么”那一节。其余内容可以稍后再读。</description>
   </item>
   <item>
-    <title>Address poisoning: how copy-pasting from a wallet history cost a person $50 million.</title>
-    <link>https://blog.anchorvaultcoin.com/otravlenie-adresa-en.html</link>
-    <guid>https://blog.anchorvaultcoin.com/otravlenie-adresa-en.html</guid>
-    <description>He did a test transfer of $50 — all according to security protocols. Within 26 minutes, he lost 50 million. A breakdown of a real case and how to verify an address.</description>
-  </item>
-  <item>
-    <title>地址投毒：钱包历史记录中的复制粘贴如何让一个人损失5000万美元</title>
-    <link>https://blog.anchorvaultcoin.com/otravlenie-adresa-zh.html</link>
-    <guid>https://blog.anchorvaultcoin.com/otravlenie-adresa-zh.html</guid>
-    <description>他做了一个50美元的测试转账——一切符合安全规范。26分钟后，损失了5000万。真实案例剖析，以及如何验证地址。</description>
+    <title>Поддельное приложение кошелька: как мошенники украли криптовалюту у пользователей</title>
+    <link>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki.html</link>
+    <guid>https://blog.anchorvaultcoin.com/poddelnoe-prilozhenie-koshelka-kak-moshenniki.html</guid>
+    <description>Разбор реального случая с фальшивым кошельком: как одно приложение в магазине привело к потере сотен тысяч долларов.</description>
   </item>
   <item>
     <title>Пропала крипта без кражи сид-фразы: что такое approval-фишинг</title>

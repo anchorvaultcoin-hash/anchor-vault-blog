@@ -1,9 +1,10 @@
 {
  "used": [
-  "vault-vs-wallet"
+  "vault-vs-wallet",
+  "dao-treasury"
  ],
- "last_date": "2026-12-23",
- "last_kind": "hack",
+ "last_date": "2026-12-25",
+ "last_kind": "topic",
  "hack_links": [
   "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
  ],

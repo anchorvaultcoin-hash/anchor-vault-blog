@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Non-Custodial Crypto Vault for DAO Treasury Security — AnchorVaultCoin</title>
+<meta name="description" content="An analysis of Bybit and Ronin exploits, multisig flaws, and how AnchorVaultCoin acts as a second defense line during wallet compromises.">
+<link rel="canonical" href="https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html">
+<link rel="alternate" hreflang="en" href="https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html">
+<link rel="alternate" hreflang="ru" href="https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya.html">
+<link rel="alternate" hreflang="zh" href="https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html">
+<meta name="yandex-verification" content="c44efc0436415d5b">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Non-Custodial Crypto Vault for DAO Treasury Security — AnchorVaultCoin">
+<meta property="og:description" content="An analysis of Bybit and Ronin exploits, multisig flaws, and how AnchorVaultCoin acts as a second defense line during wallet compromises.">
+<meta property="og:url" content="https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html">
+<meta property="og:image" content="https://blog.anchorvaultcoin.com/img/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Anchorvaultcoin">
+<link rel="icon" href="https://anchorvaultcoin.com/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="AnchorVaultCoin" href="https://blog.anchorvaultcoin.com/rss.xml">
+<style>
+:root{
+  --bg:#07101f; --bg2:#0e1c34; --bg3:#0a1529;
+  --gold:#e0b04a; --gold2:#b8862a;
+  --accent:#e0b04a; --accent2:#f3cf7a;
+  --text:#dfe6f3; --text2:#9fb0c8; --text3:#7f90aa;
+  --border:rgba(224,176,74,.28);
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:radial-gradient(1200px 600px at 70% -10%,rgba(224,176,74,.10),transparent 60%),var(--bg); color:var(--text);
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  line-height:1.7; -webkit-font-smoothing:antialiased;
+}
+a{color:var(--gold); text-decoration:none}
+a:hover{color:var(--accent2); text-decoration:underline}
+.wrap{max-width:720px; margin:0 auto; padding:0 20px}
+header.top{
+  border-bottom:1px solid var(--border); background:rgba(7,16,31,.92);
+  position:sticky; top:0; z-index:10; backdrop-filter:blur(8px);
+}
+header.top .wrap{display:flex; align-items:center; justify-content:space-between; min-height:64px; max-width:1100px; flex-wrap:wrap; gap:8px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text)}.brand:hover{text-decoration:none}.brand b{display:block;font-family:Georgia,serif;font-size:19px;color:var(--gold);line-height:1.1}.brand small{display:block;font-size:11px;color:var(--text2);letter-spacing:.04em}.brand img{border-radius:50%;box-shadow:0 0 14px rgba(224,176,74,.45)}
+.nav{display:flex;align-items:center;flex-wrap:wrap;gap:4px}.nav .open{margin-left:14px;padding:7px 14px;border-radius:9px;background:linear-gradient(180deg,#f0c35c,#c8922c);color:#1a1205;font-weight:700}.nav .open:hover{color:#1a1205;filter:brightness(1.08)}
+.brand span{color:var(--gold)}
+.nav a{color:var(--text2); font-size:14px; margin-left:20px}
+.nav a:hover{color:var(--gold); text-decoration:none}
+.nav .soc{display:inline-flex; align-items:center; gap:6px}
+.nav .soc svg{opacity:.85}
+@media(max-width:560px){.nav .soc span{display:none} .nav .soc{margin-left:16px}}
+main{padding:36px 0 72px}
+main>.wrap{background:linear-gradient(180deg,rgba(14,28,52,.92),rgba(8,17,33,.92));border:1px solid var(--border);border-radius:16px;padding:30px 34px;box-shadow:0 10px 30px rgba(0,0,0,.35);max-width:820px}
+h1{color:var(--gold);font-family:Georgia,serif}
+table{width:100%;border-collapse:collapse;margin:0 0 22px;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--border);padding:8px 12px;text-align:left}th{background:rgba(224,176,74,.10);color:var(--gold)}
+@media(max-width:600px){main>.wrap{padding:20px 16px;border-radius:12px;margin:0 10px}}
+h1{font-size:34px; line-height:1.25; font-weight:700; margin:0 0 14px; letter-spacing:-.6px}
+h2{font-size:23px; margin:38px 0 12px; letter-spacing:-.3px}
+h3{font-size:19px; margin:30px 0 10px; color:var(--gold)}
+p{margin:0 0 18px; color:var(--text)}
+ul,ol{margin:0 0 18px; padding-left:22px}
+li{margin-bottom:8px}
+blockquote{
+  margin:24px 0; padding:14px 20px; border-left:3px solid var(--gold);
+  background:var(--bg2); border-radius:0 8px 8px 0; color:var(--text2);
+}
+blockquote p:last-child{margin-bottom:0}
+code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:13.5px;
+  background:var(--bg2); padding:2px 6px; border-radius:4px; color:var(--accent2);
+}
+pre{background:var(--bg2); padding:16px; border-radius:8px; overflow-x:auto; border:1px solid var(--border)}
+pre code{background:none; padding:0; color:var(--text)}
+hr{border:none; border-top:1px solid var(--border); margin:36px 0}
+.meta{color:var(--text3); font-size:14px; margin-bottom:34px}
+.lead{font-size:18px; color:var(--text2); margin-bottom:30px}
+.card{
+  display:flex; gap:18px; align-items:flex-start;
+  padding:22px; margin-bottom:16px; border:1px solid var(--border);
+  border-radius:12px; background:var(--bg3); transition:border-color .2s, transform .2s;
+}
+.card-body{flex:1; min-width:0}
+.card-thumb{
+  width:104px; height:104px; flex-shrink:0; object-fit:cover;
+  border-radius:10px; border:1px solid var(--border); background:var(--bg2);
+}
+@media(max-width:600px){
+  .card{gap:13px; padding:18px}
+  .card-thumb{width:74px; height:74px}
+}
+.card:hover{border-color:var(--gold2); text-decoration:none; transform:translateY(-2px)}
+.card h2{margin:0 0 8px; font-size:20px; color:var(--text)}
+.card p{color:var(--text2); margin:0 0 10px; font-size:15px}
+.card .meta{margin:0; font-size:13px}
+footer.bottom{border-top:1px solid var(--border); padding:28px 0; color:var(--text3); font-size:14px}
+footer.bottom .wrap{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px}
+.soc-row{display:flex; gap:10px; flex-wrap:wrap}
+#vc{
+  display:none; margin-left:12px; padding:2px 10px;
+  background:#fff; color:#0b0d11; border-radius:20px;
+  font-size:12.5px; font-weight:600; vertical-align:1px;
+}
+.soc-btn{
+  display:inline-flex; align-items:center; gap:8px; padding:9px 16px;
+  border:1px solid var(--border); border-radius:9px; background:var(--bg2);
+  color:var(--text); font-size:14px; font-weight:500; transition:all .2s;
+}
+.soc-btn:hover{border-color:var(--gold); color:var(--gold); text-decoration:none; background:var(--bg3)}
+.soc-btn svg{opacity:.9}
+.back{display:inline-block; margin-bottom:28px; font-size:14px; color:var(--text2)}
+.share{display:flex; gap:8px; flex-wrap:wrap; margin:34px 0}
+.share-btn{
+  display:inline-flex; align-items:center; gap:7px; padding:8px 14px;
+  border:1px solid var(--border); border-radius:9px; background:var(--bg3);
+  color:var(--text2); font-size:13.5px; transition:.2s; cursor:pointer;
+  font-family:inherit;
+}
+.share-btn:hover{border-color:var(--gold); color:var(--gold); text-decoration:none}
+.share-btn svg{opacity:.85}
+.reactions{display:flex; gap:8px; flex-wrap:wrap; margin:18px 0 0 0}
+.reaction-btn{
+  display:inline-flex; align-items:center; gap:6px; padding:7px 13px;
+  border:1px solid var(--border); border-radius:20px; background:var(--bg3);
+  color:var(--text2); font-size:14px; transition:.2s; cursor:pointer;
+  font-family:inherit;
+}
+.reaction-btn:hover{border-color:var(--gold); background:var(--bg2)}
+.reaction-btn.voted{border-color:var(--gold); background:rgba(212,175,55,.12); color:var(--gold)}
+.reaction-count{font-size:12.5px; color:var(--text2); min-width:8px}
+.reaction-btn.voted .reaction-count{color:var(--gold)}
+.card .pin{font-size:15px; opacity:.9}
+.card .reactions-mini{
+  display:flex; gap:10px; margin-top:8px; font-size:12.5px; color:var(--text2);
+}
+main img{
+  display:block; max-width:100%; height:auto; margin:30px auto 8px;
+  border:1px solid var(--border); border-radius:12px; background:var(--bg2);
+  box-shadow:0 6px 24px rgba(0,0,0,.4);
+}
+main img + em{
+  display:block; margin:0 0 30px; text-align:center;
+  color:var(--text3); font-size:13.5px; font-style:normal; line-height:1.5;
+}
+main figure{margin:30px 0}
+main figure img{margin:0 auto 8px}
+main figcaption{
+  text-align:center; color:var(--text3); font-size:13.5px; line-height:1.5;
+}
+@media(max-width:600px){
+  main img{border-radius:9px; margin:22px auto 8px}
+}
+@media(max-width:600px){
+  h1{font-size:27px} main{padding:32px 0 52px}
+  .nav a{margin-left:14px; font-size:13px}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting",
+"headline":"Non-Custodial Crypto Vault for DAO Treasury Security",
+"description":"An analysis of Bybit and Ronin exploits, multisig flaws, and how AnchorVaultCoin acts as a second defense line during wallet compromises.",
+"datePublished":"2026-12-25","inLanguage":"en",
+"mainEntityOfPage":{"@type":"WebPage","@id":"https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html"},
+"image":"https://blog.anchorvaultcoin.com/img/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.jpg",
+"author":{"@type":"Organization","name":"AnchorVaultCoin","url":"https://anchorvaultcoin.com/"},
+"publisher":{"@type":"Organization","name":"AnchorVaultCoin",
+"logo":{"@type":"ImageObject","url":"https://anchorvaultcoin.com/og.png"}}}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="https://anchorvaultcoin.com/">
+    <img src="https://blog.anchorvaultcoin.com/favicon.png" alt="" width="40" height="40">
+    <span><b>AnchorVaultCoin</b><small>Ethereum BTC/LTC</small></span>
+  </a>
+  <nav class="nav">
+    <a href="https://blog.anchorvaultcoin.com/">Blog</a>
+    <a href="https://anchorvaultcoin.com/">About</a>
+    <a href="https://blog.anchorvaultcoin.com/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-en.html">How it works</a>
+    <a class="soc" href="https://x.com/Anchorvaultcoin" aria-label="X"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.11z"/></svg><span>X</span></a>
+    <a class="soc" href="https://t.me/AnchorVaultCoin" aria-label="Telegram"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M11.94 15.4l-.2 2.83c.29 0 .41-.12.56-.27l1.35-1.29 2.8 2.05c.51.29.88.141.02-.47l1.85-8.67c.17-.76-.28-1.06-.78-.88L4.4 13.1c-.75.29-.74.71-.13.9l3.5 1.098.12-5.11c.38-.25.73-.11.44.14z"/></svg><span>Telegram</span></a>
+    <span class="soc" style="gap:8px"><span style="color:var(--gold);font-weight:600">EN</span> · <a href="https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya.html">RU</a> · <a href="https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-zh.html">ZH</a></span>
+    <a class="open" href="https://anchorvaultcoin.com/pulse.html">🚀 Open panel</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+<a class="back" href="https://blog.anchorvaultcoin.com/">← All articles</a>
+<h1>Non-Custodial Crypto Vault for DAO Treasury Security</h1>
+<div class="meta">2026-12-25</div>
+<p><img alt="Non-Custodial Crypto Vault for DAO Treasury Security" src="https://blog.anchorvaultcoin.com/img/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.jpg" /></p>
+<h2>The Treasurer&rsquo;s Nightmare: When Multisig Isn&rsquo;t Enough</h2>
+<p>Imagine a fictitious DAO called ShieldDAO developing a decentralized lending protocol. At 3:00 AM, Alexey, a governance council member and one of the treasury signers, wakes up to non-stop smartphone alerts. Opening a block explorer, he sees a disaster: 500,000 USDC—nearly the project&rsquo;s entire operational reserve—has just been drained from the organization&rsquo;s multisig wallet.</p>
+<p>The ShieldDAO team felt confident in their setup. The treasury was managed by a 3-of-5 multisig wallet. Signers used hardware devices, and laptop operating systems were updated regularly. However, the attack did not exploit a direct smart contract flaw; it succeeded through interface tampering and social engineering. The attackers substituted transaction data, and three signers, noticing nothing suspicious, approved the transfer to a malicious address.</p>
+<p>While ShieldDAO&rsquo;s story is fictional, it is built on real vulnerabilities. Multisig has long been considered the gold standard for decentralized organization security. Yet practice shows that if an attacker can manipulate signers or capture a critical threshold of keys, single-layer defense collapses instantly.</p>
+<p>To understand how to protect funds today, we must analyze the mechanics of real historical exploits and consider an approach where <strong>non-custodial crypto vault</strong> storage is reinforced with additional time and authorization barriers.</p>
+<h2>How Treasuries Get Hacked: Exploit Mechanics from Ronin to Bybit</h2>
+<p>Web3 history offers numerous examples where even the most heavily secured architectures succumbed to human error and infrastructure compromise.</p>
+<h3>Ronin Bridge (March 2022): Majority Validator Compromise</h3>
+<p>One of the largest exploits in crypto history targeted the Ronin Bridge, resulting in the theft of approximately $625 million. The bridge&rsquo;s security relied on 9 validators, requiring 5 signatures to approve a deposit or withdrawal.</p>
+<p>Attackers executed a sophisticated social engineering scheme. Through a fake job offer and a malicious PDF, they gained access to Sky Mavis infrastructure, taking control of 4 validators. They secured the 5th signature through temporary access to the Axie DAO validator, which had not been revoked. With 5 out of 9 keys compromised, the attackers signed transactions that appeared legitimate to the contract and withdrew the assets.</p>
+<h3>WazirX (July 2024): Multisig Payload Tampering</h3>
+<p>In July 2024, Indian exchange WazirX lost approximately $230 million in a targeted attack on its multisig wallet. The attackers compromised the transaction signing process: signers saw routine maintenance operations on their screens, but were actually approving contract layout changes and asset drains.</p>
+<h3>Bybit (February 2025): Blind Signing and UI Spoofing</h3>
+<p>The largest incident of early 2025 hit Bybit, with losses reaching roughly $1.5 billion in ETH. Chaos erupted due to a user interface compromise of the popular Safe service (formerly Gnosis Safe).</p>
+<p>Attackers spoofed transaction data at the web interface level. Multisig signers, trusting their familiar screens, signed the transaction &ldquo;blindly.&rdquo; The cryptographic signatures were genuine and valid on the Ethereum network, but the funds were directed straight to the hacker.</p>
+<h3>Systemic Issue for Treasuries</h3>
+<p>These cases—alongside the DMM Bitcoin exploit in May 2024 (~4,500 BTC, roughly $305 million), the Atomic Wallet breach in June 2023 (~$100 million), and address poisoning incidents (such as May 2024, where a victim sent ~$68 million in WBTC to a spoofed address)—demonstrate a shared systemic issue.</p>
+<p>If you rely on a single line of defense (even a multisig), any key compromise leads to an immediate and irreversible loss of funds. Historical precedents like Mt. Gox in 2014 (~850,000 BTC) or FTX in 2022 serve as reminders of custodial risks, but modern multisig hacks prove that non-custodial structures also require defensive time delays.</p>
+<h2>What DAOs Risk with Standard Storage Schemes</h2>
+<p>When a DAO holds 100% of its operating funds and reserves in a standard multisig wallet without timelocks, it faces severe vulnerabilities:</p>
+<ul>
+<li><strong>Instant Capital Drains:</strong> Once signatures are collected, the transaction lands on the blockchain and executes instantly. The community gets zero response time.</li>
+<li><strong>Human Error in Signing:</strong> Signers are human. They get tired, fall for phishing, or fall victim to social engineering and spoofed UIs.</li>
+<li><strong>Hot Wallet Compromise:</strong> Treasurers often keep funds on signing addresses to cover gas fees or execute quick payouts. Losing a private key for a single signing wallet brings the entire treasury closer to compromise.</li>
+</ul>
+<p>Standard multisig lacks a vital element: a time buffer to detect anomalies alongside an independent mechanism to cancel transactions or emergency-rescue assets.</p>
+<h2>AnchorVaultCoin Architecture: How Dual-Key Protection Works</h2>
+<p>To solve the single point of failure problem, AnchorVaultCoin engineered a non-custodial crypto vault. It does not replace multisig or corporate procedures; rather, it provides an isolated secondary barrier for holding operational or long-term reserves.</p>
+<p>The official project website is located at <a href="https://anchorvaultcoin.com/en/">https://anchorvaultcoin.com/en/</a>, with detailed security specifications available at <a href="https://anchorvaultcoin.com/en/security/">https://anchorvaultcoin.com/en/security/</a>.</p>
+<h3>Two-Level Authorization Keys on Ethereum</h3>
+<p>The AnchorVaultCoin smart contract on the Ethereum network is designed for ERC-20 tokens (USDT, USDC, DAI, WETH, ANCR, and others). The contract is entirely non-custodial: the project never stores user keys or funds.</p>
+<p>Its core architectural feature is <strong>dual-key authorization</strong> based on EIP-712 signatures:
+1. <strong>Main Key:</strong> Used for daily operations and initiating withdrawal requests.
+2. <strong>Recovery Key:</strong> Reserved for emergency scenarios—such as key rotation or emergency asset returns to a pre-configured recovery address.</p>
+<p>Both authorization keys are distinct from the wallet address itself. They are generated and stored separately from the main account&rsquo;s seed phrase.</p>
+<h3>Compromise Scenario: Why Funds Remain Safe in the Vault</h3>
+<p>Consider a practical scenario. A hacker obtains the full seed phrase of a ShieldDAO treasurer&rsquo;s wallet and gains full control over it. The attacker opens the wallet expecting to drain funds, but the account displays a zero balance: the core reserves are secured inside the AnchorVaultCoin smart contract.</p>
+<p>Because the Main Key and Recovery Key are stored separately from the wallet&rsquo;s seed phrase, the compromised wallet alone does not allow the attacker to withdraw funds via standard procedures.</p>
+<p>On Ethereum, one detail must be kept in mind: an attacker holding the wallet address could attempt to request a change of the vault&rsquo;s emergency recovery address. However, this action triggers a strict 7-day timelock. The DAO team has a full week to notice the unauthorized request, cancel the address modification, and execute an emergency operation using the Recovery Key—either rotating compromised keys (keeping funds in the vault) or returning tokens to the pre-configured emergency address.</p>
+<h3>Ethereum Withdrawal Security Profiles</h3>
+<p>The Ethereum smart contract offers three delay profiles:
+* <strong>SAFE:</strong> Withdrawals execute immediately without a time delay.
+* <strong>VAULT:</strong> Withdrawals are locked for a chosen duration up to 72 hours after vault opening.
+* <strong>FORTRESS:</strong> Maximum delay profile—locking withdrawals for up to 168 hours (7 days).</p>
+<p>An important technical distinction: the Ethereum smart contract does not feature an inline cancellation function for an in-flight withdrawal (pending withdrawal cancellation during timelocks is implemented in autonomous modules for Bitcoin and Litecoin). However, if a Main Key or primary wallet is compromised, the team can use the Recovery Key to rotate keys or immediately return assets to the pre-set emergency address.</p>
+<h3>Emergency Action Fee Structure</h3>
+<p>AnchorVaultCoin utilizes a transparent fee structure for emergency actions, designed to encourage strict adherence to security protocols:
+* Recovery Key return to pre-configured emergency address: <strong>10%</strong>.
+* Recovery Key withdrawal to an arbitrary address: <strong>15%</strong>.
+* Early vault closure: <strong>5%</strong>.
+* Ultra-emergency withdrawal without signatures (strictly to the pre-approved emergency address): <strong>20%</strong>.</p>
+<h3>Verified Audit</h3>
+<p>The security of the Ethereum smart contract has been audited by Hexens (report dated August 10, 2026). The audit revealed zero critical or high-severity vulnerabilities, and 2 medium-severity findings were resolved promptly. The audit strictly covers the Ethereum smart contract.</p>
+<h3>Bitcoin and Litecoin Modules</h3>
+<p>For native Bitcoin and Litecoin holdings, dedicated modules are available within the AnchorVaultCoin desktop application. These run independently of the Ethereum contract, keeping assets on their native blockchains under user-controlled keys.</p>
+<ul>
+<li>Withdrawals follow a two-step process: Initiation → Timelock Period (1, 3, or 7 days based on profile) → Final Dispatch.</li>
+<li>Pending withdrawals can be canceled during the timelock.</li>
+<li><strong>Watchdog Feature:</strong> While the desktop application remains running, it automatically intercepts and cancels unauthorized withdrawal attempts using a pre-signed cancellation transaction.</li>
+<li>Under the FORTRESS profile, confirming a withdrawal additionally requires entering a paper backup phrase.</li>
+<li>Per-vault deposit limits apply: 0.001 to 0.01 BTC and 0.1 to 10 LTC per vault. A free &ldquo;Practice&rdquo; mode is available on testnet for testing the workflow.</li>
+</ul>
+<h3>The ANCR Ecosystem Token</h3>
+<p>The ecosystem features the ANCR utility token (an ERC-20 token on Ethereum, contract address: <code>0x52FBd42e9c9CBD3E1CED969EE4245C0e6ED9219B</code>). Note: The ANCR token is not affiliated with the Ankr Network (ANKR) project. Holding ANCR is not required to create a vault or utilize security features. The project makes no promises regarding token price appreciation or yields.</p>
+<h3>Honest Limitations for DAO Treasuries</h3>
+<p>Effective asset protection requires an objective assessment of any tool&rsquo;s limits.</p>
+<p>AnchorVaultCoin does not promise 100% absolute invulnerability (if an attacker manages to steal the wallet seed phrase, Main Key, and Recovery Key simultaneously, protections are compromised). A vault does not replace multisig governance, collective sign-off workflows, or financial auditing.</p>
+<p>During the initial phase, vault deposit limits are enforced. Consequently, large funds and DAOs can currently utilize the vault as a secondary protective layer for testing workflows (on testnet) or for securing smaller operational reserves.</p>
+<h2>Checklist: How to Strengthen DAO Treasury Security</h2>
+<p>To minimize compromise risks, governance councils and treasurers should implement a layered security model:</p>
+<ul>
+<li><strong>Separate Signing Keys from Vault Keys:</strong> Never store multisig seed phrases and AnchorVaultCoin authorization keys (Main and Recovery) on the same device or within shared cloud storage.</li>
+<li><strong>Implement Dual-Key Authorization for Operational Funds:</strong> Assign the Main Key for standard operational routines, while delegating the Recovery Key to a designated security officer or an offline cold storage setup.</li>
+<li><strong>Enforce Mandatory Timelocks:</strong> Select VAULT (up to 72 hours) or FORTRESS (up to 168 hours) profiles for core reserves. This ensures your team has ample response time to catch suspicious activity before timelocks expire.</li>
+<li><strong>Set a Immutable Emergency Address:</strong> Define a secure cold storage hardware wallet as the designated recovery address in the contract. Remember that changing this address requires a 7-day waiting period.</li>
+<li><strong>Run Regular Testnet Drills:</strong> Use the desktop application&rsquo;s free &ldquo;Practice&rdquo; mode for Bitcoin/Litecoin or the Ethereum testnet to ensure all DAO members understand how to rotate keys or trigger an emergency recovery.</li>
+<li><strong>Avoid Reliance on Single Solutions:</strong> Use AnchorVaultCoin as an additional layer of defense alongside multisig wallets and rigorous transaction verification procedures.</li>
+</ul>
+<h2>Conclusion: Defense-in-Depth for Crypto Assets</h2>
+<p>The history of major Web3 breaches—from Ronin to Bybit—proves that single-signature instant withdrawals and interface tampering pose existential risks to any organization.</p>
+<p>By adding a second line of defense via a smart-contract vault with timelocks and dual-key authorization, decentralized organizations gain what matters most: actionable response time to secure assets even when primary wallets are compromised.</p>
+
+<p class="site-links"><strong>Related on the AnchorVaultCoin site:</strong> <a href="https://anchorvaultcoin.com/en/security/">Related page</a> · <a href="https://anchorvaultcoin.com/en/faq/">FAQ</a></p>
+<nav class="related" aria-label="Read also"><p><strong>Read also</strong></p><ul><li><a href="https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-utechka-v-casa-en.html">Protect crypto from theft: Casa data breach analysis</a></li><li><a href="https://blog.anchorvaultcoin.com/kak-polzovatsya-anchorvaultcoin-poshagovaya-en.html">How to Use AnchorVaultCoin: Create a Vault, Deposit, Withdraw and What to Do If You Lose Your Keys</a></li><li><a href="https://blog.anchorvaultcoin.com/krah-multipodpisi-pochemu-2026-god-stal-godom-en.html">The collapse of multisig: why 2026 became the year of the &quot;human factor&quot; in crypto security</a></li></ul></nav>
+<div class="share">
+  <a class="share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fblog.anchorvaultcoin.com%2Fzashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html&text=Non-Custodial%20Crypto%20Vault%20for%20DAO%20Treasury%20Security%20%E2%80%94%20An%20analysis%20of%20Bybit%20and%20Ronin%20exploits%2C%20multisig%20flaws%2C%20and%20how%20AnchorVaultCoin%20acts%20as%20a%20second%20defense%20line%20during%20wallet%20compromises." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.11z"/></svg> X</a>
+  <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fblog.anchorvaultcoin.com%2Fzashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html&text=Non-Custodial%20Crypto%20Vault%20for%20DAO%20Treasury%20Security%20%E2%80%94%20An%20analysis%20of%20Bybit%20and%20Ronin%20exploits%2C%20multisig%20flaws%2C%20and%20how%20AnchorVaultCoin%20acts%20as%20a%20second%20defense%20line%20during%20wallet%20compromises." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M11.94 15.4l-.2 2.83c.29 0 .41-.12.56-.27l1.35-1.29 2.8 2.05c.51.29.88.141.02-.47l1.85-8.67c.17-.76-.28-1.06-.78-.88L4.4 13.1c-.75.29-.74.71-.13.9l3.5 1.098.12-5.11c.38-.25.73-.11.44.14z"/></svg> Telegram</a>
+  <a class="share-btn" href="https://api.whatsapp.com/send?text=Non-Custodial%20Crypto%20Vault%20for%20DAO%20Treasury%20Security%20%E2%80%94%20An%20analysis%20of%20Bybit%20and%20Ronin%20exploits%2C%20multisig%20flaws%2C%20and%20how%20AnchorVaultCoin%20acts%20as%20a%20second%20defense%20line%20during%20wallet%20compromises.%20https%3A%2F%2Fblog.anchorvaultcoin.com%2Fzashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <a class="share-btn" href="https://www.reddit.com/submit?url=https%3A%2F%2Fblog.anchorvaultcoin.com%2Fzashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html&title=Non-Custodial%20Crypto%20Vault%20for%20DAO%20Treasury%20Security%20%E2%80%94%20An%20analysis%20of%20Bybit%20and%20Ronin%20exploits%2C%20multisig%20flaws%2C%20and%20how%20AnchorVaultCoin%20acts%20as%20a%20second%20defense%20line%20during%20wallet%20compromises." target="_blank" rel="noopener noreferrer">Reddit</a>
+  <button class="share-btn" onclick="navigator.clipboard.writeText('https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html');this.textContent='Copied'" type="button">Copy link</button>
+</div>
+
+<div class="reactions" data-rkey="3d4e9eb8ecc7ac26">
+<button class="reaction-btn" data-code="fire" type="button">🔥<span class="reaction-count">0</span></button><button class="reaction-btn" data-code="like" type="button">👍<span class="reaction-count">0</span></button><button class="reaction-btn" data-code="mind" type="button">🤯<span class="reaction-count">0</span></button>
+</div>
+
+<hr>
+<p class="meta">AnchorVaultCoin is a non-custodial vault for Ethereum, Bitcoin and Litecoin: every operation is confirmed with a separate key.
+<a href="https://anchorvaultcoin.com/en/">Learn more</a>.</p>
+</div></main>
+<footer class="bottom"><div class="wrap">
+  <div>© 2026 AnchorVaultCoin<span id="vc"><span id="vcn"></span></span></div>
+  <div class="soc-row">
+    <a class="soc-btn" href="https://x.com/Anchorvaultcoin"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.11z"/></svg><span>Follow on X</span></a>
+    <a class="soc-btn" href="https://t.me/AnchorVaultCoin"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M11.94 15.4l-.2 2.83c.29 0 .41-.12.56-.27l1.35-1.29 2.8 2.05c.51.29.88.141.02-.47l1.85-8.67c.17-.76-.28-1.06-.78-.88L4.4 13.1c-.75.29-.74.71-.13.9l3.5 1.098.12-5.11c.38-.25.73-.11.44.14z"/></svg><span>Telegram channel</span></a>
+    <a class="soc-btn" href="https://vk.ru/anchorvaultcoin" rel="me noopener" target="_blank"><span>VK</span></a>
+    <a class="soc-btn" href="https://max.ru/channel_anchorvaultcoin" rel="me noopener" target="_blank"><span>MAX</span></a>
+    <a class="soc-btn" href="https://www.instagram.com/anchorvaultcoin/" rel="me noopener" target="_blank"><span>Instagram</span></a>
+    <a class="soc-btn" href="https://www.youtube.com/@Anchorvaultcoin" rel="me noopener" target="_blank"><span>YouTube</span></a>
+    <a class="soc-btn" href="https://rutube.ru/video/e6c44dd9d3e4a44c8b091163e14a618e/" rel="me noopener" target="_blank"><span>RuTube</span></a>
+    <a class="soc-btn" href="https://vc.ru/id6217136" rel="me noopener" target="_blank"><span>vc.ru</span></a>
+    <a class="soc-btn" href="https://discord.gg/ydKjw4pAwH" rel="me noopener" target="_blank"><span>Discord</span></a>
+    <a class="soc-btn" href="https://anchorvaultcoin.com/" rel="me noopener" target="_blank"><span>anchorvaultcoin.com</span></a>
+  </div>
+</div></footer>
+<script>
+fetch('https://abacus.jasoncameron.dev/hit/anchor-vault-blog/visits')
+  .then(function(r){ return r.json(); })
+  .then(function(d){
+    document.getElementById('vcn').textContent = d.value.toLocaleString();
+    document.getElementById('vc').style.display = 'inline-block';
+  })
+  .catch(function(){});
+</script>
+<script>
+(function(){
+  var NS = 'anchor-vault-blog';
+  var EMOJI = [["🔥", "fire"], ["👍", "like"], ["🤯", "mind"]]; // [[emoji, code], ...]
+
+  function keyFor(rkey, code){ return 'r-' + rkey + '-' + code; }
+  function votedKey(rkey, code){ return 'reacted:' + rkey + ':' + code; }
+
+  function renderCount(el, value){
+    el.textContent = (value || 0).toLocaleString();
+  }
+
+  function loadCounts(root){
+    var rkey = root.getAttribute('data-rkey');
+    root.querySelectorAll('.reaction-btn').forEach(function(btn){
+      var code = btn.getAttribute('data-code');
+      fetch('https://abacus.jasoncameron.dev/get/' + NS + '/' + keyFor(rkey, code))
+        .then(function(r){ return r.ok ? r.json() : null; })
+        .then(function(d){
+          // Счётчика может не быть вовсе (никто не голосовал) — это 404 и нормальный 0.
+          // А вот при 429/500 значение неизвестно, и затирать его нулём нельзя.
+          if (d && typeof d.value === 'number') {
+            renderCount(btn.querySelector('.reaction-count'), d.value);
+          }
+        })
+        .catch(function(){});
+      if (localStorage.getItem(votedKey(rkey, code))) btn.classList.add('voted');
+    });
+  }
+
+  function vote(root, btn){
+    var rkey = root.getAttribute('data-rkey');
+    var code = btn.getAttribute('data-code');
+    if (localStorage.getItem(votedKey(rkey, code))) return; // уже жал эту реакцию
+    localStorage.setItem(votedKey(rkey, code), '1');
+    btn.classList.add('voted');
+
+    function rollback(){
+      btn.classList.remove('voted');
+      localStorage.removeItem(votedKey(rkey, code));
+    }
+
+    fetch('https://abacus.jasoncameron.dev/hit/' + NS + '/' + keyFor(rkey, code))
+      .then(function(r){
+        // 429 (лимит 30 запросов/10 сек) отдаёт валидный JSON с ошибкой,
+        // поэтому одного .catch мало — проверяем статус явно.
+        if (!r.ok) throw new Error('http ' + r.status);
+        return r.json();
+      })
+      .then(function(d){
+        if (typeof d.value !== 'number') throw new Error('no value');
+        renderCount(btn.querySelector('.reaction-count'), d.value);
+      })
+      .catch(rollback);
+  }
+
+  document.querySelectorAll('.reactions').forEach(function(root){
+    loadCounts(root);
+    root.querySelectorAll('.reaction-btn').forEach(function(btn){
+      btn.addEventListener('click', function(){ vote(root, btn); });
+    });
+  });
+
+  // Виджет на карточках главной. Только чтение, без кликов.
+  //
+  // ВАЖНО: у Abacus лимит 30 запросов с IP за 10 секунд. На главной может быть
+  // 18+ постов x 3 реакции = 54+ запроса. Если слать их разом, часть отвалится
+  // и счётчики покажут нули. Поэтому: сначала берём из кэша (мгновенно),
+  // затем догружаем очередью по одному запросу раз в 350 мс.
+  var CACHE_TTL = 5 * 60 * 1000; // 5 минут
+  var queue = [];
+  var queueRunning = false;
+
+  function cacheGet(key){
+    try {
+      var raw = localStorage.getItem('rc:' + key);
+      if (!raw) return null;
+      var obj = JSON.parse(raw);
+      if (Date.now() - obj.t > CACHE_TTL) return null;
+      return obj.v;
+    } catch(e){ return null; }
+  }
+
+  function cacheSet(key, value){
+    try { localStorage.setItem('rc:' + key, JSON.stringify({v: value, t: Date.now()})); } catch(e){}
+  }
+
+  function runQueue(){
+    if (queueRunning || queue.length === 0) return;
+    queueRunning = true;
+    var job = queue.shift();
+    fetch('https://abacus.jasoncameron.dev/get/' + NS + '/' + job.key)
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(d){
+        if (d && typeof d.value === 'number'){
+          cacheSet(job.key, d.value);
+          job.span.textContent = job.emoji + ' ' + d.value;
+        }
+      })
+      .catch(function(){})
+      .then(function(){
+        queueRunning = false;
+        setTimeout(runQueue, 350); // ~3 запроса/сек, с запасом под лимит
+      });
+  }
+
+  document.querySelectorAll('.reactions-mini').forEach(function(mini){
+    var rkey = mini.getAttribute('data-rkey');
+    EMOJI.forEach(function(pair){
+      var emoji = pair[0], code = pair[1];
+      var key = keyFor(rkey, code);
+      var span = document.createElement('span');
+      var cached = cacheGet(key);
+      span.textContent = emoji + ' ' + (cached === null ? 0 : cached);
+      mini.appendChild(span);
+      queue.push({key: key, span: span, emoji: emoji});
+    });
+  });
+  runQueue();
+})();
+</script>
+</body>
+</html>

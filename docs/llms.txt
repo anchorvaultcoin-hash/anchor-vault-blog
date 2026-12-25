@@ -86,3 +86,6 @@
 - [Криптосейф или аппаратный кошелёк: что выбрать](https://blog.anchorvaultcoin.com/kriptoseyf-ili-apparatnyy-koshelek.html)
 - [Crypto Vault vs Hardware Wallet: Which One Do You Need?](https://blog.anchorvaultcoin.com/kriptoseyf-ili-apparatnyy-koshelek-en.html)
 - [加密保险库还是硬件钱包：该怎么选？](https://blog.anchorvaultcoin.com/kriptoseyf-ili-apparatnyy-koshelek-zh.html)
+- [Защита активов при компрометации кошелька: сейф для DAO](https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya.html)
+- [Non-Custodial Crypto Vault for DAO Treasury Security](https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html)
+- [钱包失窃后的资产保护：基于非托管加密货币存储的 DAO 金库方案](https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-zh.html)
