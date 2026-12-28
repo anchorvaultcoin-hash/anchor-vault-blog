@@ -1,22 +1,22 @@
 {
- "topic": "dao-treasury",
- "image": "/home/runner/work/anchor-vault-blog/anchor-vault-blog/docs/img/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya.jpg",
- "image_url": "https://blog.anchorvaultcoin.com/img/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya.jpg",
+ "topic": "hack",
+ "image": "/home/runner/work/anchor-vault-blog/anchor-vault-blog/docs/img/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov.jpg",
+ "image_url": "https://blog.anchorvaultcoin.com/img/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov.jpg",
  "posts": {
   "ru": {
-   "title": "Защита активов при компрометации кошелька: сейф для DAO",
-   "social": "🛡️ Почему мультисиг-кошелёк больше не гарантирует полную безопасность казначейства DAO? Разбираем крупнейшие взломы последних лет — от Ronin до Bybit — и объясняем, как устроен второй рубеж защиты. Узнайте, как двухключевая система и задержка вывода помогают спасти активы, даже если кошелёк скомпрометирован. 💡",
-   "url": "https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya.html"
+   "title": "Защита криптовалюты от кражи: рождественская волна взломов",
+   "social": "Рождественские праздники 2026 года превратились в рекордную волну кибератак на криптоиндустрию 🚨 За три дня пострадали более 13 проектов, а суммарный ущерб исчисляется миллионами долларов. Разбираем схемы атак и методы защиты 🛡️",
+   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov.html"
   },
   "en": {
-   "title": "Non-Custodial Crypto Vault for DAO Treasury Security",
-   "social": "🛡️ Why is a multisig wallet no longer enough to guarantee DAO treasury security? We analyze recent exploits—from Ronin to Bybit—and explain how a second line of defense works. Discover how dual-key authorization and withdrawal timelocks protect your assets even if your wallet is compromised. 💡",
-   "url": "https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html"
+   "title": "Protect Crypto from Theft: Holiday Hack Wave",
+   "social": "The 2026 Christmas holidays turned into a record wave of cyberattacks on the crypto industry 🚨 Over three days, more than 13 projects suffered losses. We analyze attack vectors and defense methods 🛡️",
+   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov-en.html"
   },
   "zh": {
-   "title": "钱包失窃后的资产保护：基于非托管加密货币存储的 DAO 金库方案",
-   "social": "🛡️ 为什么多签钱包不再能保证 DAO 金库的绝对安全？从 Ronin 到 Bybit，深度解析近年重大黑客攻击事件及其底层机制。了解 AnchorVaultCoin 的双密钥授权与延时提现机制如何实现安全的非托管加密货币存储，即使钱包私钥泄露也能化险为夷。 💡",
-   "url": "https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-zh.html"
+   "title": "防止加密货币被盗：2026圣诞黑客潮与钱包安全",
+   "social": "2026年圣诞假期演变成针对加密行业的前所未有的网络攻击浪潮 🚨 仅三天内就有超13个项目受害，损失高达数百万美元。本文将深度解析黑客手段及防止加密货币被盗的应对策略 🛡️",
+   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov-zh.html"
   }
  }
 }

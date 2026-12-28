@@ -89,3 +89,6 @@
 - [Защита активов при компрометации кошелька: сейф для DAO](https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya.html)
 - [Non-Custodial Crypto Vault for DAO Treasury Security](https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-en.html)
 - [钱包失窃后的资产保护：基于非托管加密货币存储的 DAO 金库方案](https://blog.anchorvaultcoin.com/zashchita-aktivov-pri-komprometacii-koshelka-seyf-dlya-zh.html)
+- [Защита криптовалюты от кражи: рождественская волна взломов](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov.html)
+- [Protect Crypto from Theft: Holiday Hack Wave](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov-en.html)
+- [防止加密货币被盗：2026圣诞黑客潮与钱包安全](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov-zh.html)
