@@ -37,7 +37,10 @@ FACTS = open(os.path.join(HERE, "facts.md"), encoding="utf-8").read()
 TOPICS = json.load(open(os.path.join(HERE, "topics.json"), encoding="utf-8"))
 
 BANNED = [r"штраф", r"\bUTXO\b", r"AnchorVault(?!Coin)", r"владел", r"гарантир\w* (доход|прибыл|сохранн)",
-          r"penalt", r"##\s*5\s*[–-]\s*7", r"guaranteed (profit|return|safety)", r"罚款"]
+          r"penalt", r"##\s*5\s*[–-]\s*7", r"guaranteed (profit|return|safety)", r"罚款|惩",
+          r"(Creator|создател)\w*\s+(этого\s+)?(сейфа|of the vault)", r"vault(['’]s)?\s+creator", r"(金库|保险库|保险箱)的?(创建者|Creator)",
+          r"отмен\w*[^.\n]{0,70}(ключом|ключа|подписью)\s+Recovery", r"cancel\w*[^.\n]{0,70}(using|with|by)\s+(the\s+)?Recovery",
+          r"слово\s+«?комисси"]
 
 # ---------- модель ----------
 def providers():
@@ -47,30 +50,35 @@ def providers():
     out = []
     if E("GEMINI_API_KEY"):
         for m in [E("AUTOBOT_MODEL") or "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"]:
-            out.append(("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", E("GEMINI_API_KEY"), m))
+            out.append(("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", E("GEMINI_API_KEY"), m, 64000))
     if E("GROQ_API_KEY"):
-        out.append(("https://api.groq.com/openai/v1/chat/completions", E("GROQ_API_KEY"), "llama-3.3-70b-versatile"))
+        out.append(("https://api.groq.com/openai/v1/chat/completions", E("GROQ_API_KEY"), "llama-3.3-70b-versatile", 32000))
     if E("DEEPSEEK_API_KEY"):
-        out.append(("https://api.deepseek.com/chat/completions", E("DEEPSEEK_API_KEY"), "deepseek-chat"))
+        out.append(("https://api.deepseek.com/chat/completions", E("DEEPSEEK_API_KEY"), "deepseek-chat", 8192))
     if E("GITHUB_TOKEN"):
-        out.append(("https://models.github.ai/inference/chat/completions", E("GITHUB_TOKEN"), "openai/gpt-4.1"))
+        out.append(("https://models.github.ai/inference/chat/completions", E("GITHUB_TOKEN"), "openai/gpt-4.1", 8000))
     return out
 
 
-def chat(system, user, max_tokens=8000):
+def chat(system, user, max_tokens=16000):
     prov = providers()
     if not prov:
         sys.exit("Нет ключа модели: добавьте секрет GEMINI_API_KEY (бесплатно, aistudio.google.com)")
     msgs = [{"role": "system", "content": system}, {"role": "user", "content": user}]
     for attempt in range(4):
-        for url, key, model in prov:
+        for url, key, model, cap in prov:
             r = None
             try:
                 r = requests.post(url, timeout=300, allow_redirects=False,
-                                  json={"model": model, "temperature": 0.7, "max_tokens": max_tokens, "messages": msgs},
+                                  json={"model": model, "temperature": 0.7, "max_tokens": min(max_tokens, cap), "messages": msgs},
                                   headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
                 print("модель:", model, r.status_code)
-                txt = r.json()["choices"][0]["message"]["content"].strip()
+                c = r.json()["choices"][0]
+                txt, end = (c["message"]["content"] or "").strip(), c.get("finish_reason")
+                if end not in (None, "stop"):  # модель упёрлась в предел и замолчала на полуслове
+                    print("  ответ не закончен:", end, len(txt))
+                    max_tokens = min(max_tokens * 2, 64000) if end == "length" else max_tokens
+                    continue
                 if len(txt) > 200:
                     return txt
             except Exception as e:
@@ -105,6 +113,37 @@ def parse(out):
     return meta, body
 
 
+CLOSING = {"ru": r"вывод|итог|главное|заключени", "en": r"conclusion|takeaway|bottom line|summary|final", "zh": r"结论|总结|小结|结语"}
+
+
+def unfinished(body, lang="ru", src=None, link=""):
+    """Почему статью нельзя публиковать: оборвана, нет вывода, перевод короче исходника. Пусто — всё на месте."""
+    lines = [x.strip() for x in body.strip().splitlines() if x.strip()]
+    h2 = [x for x in lines if x.startswith("## ")]
+    if not re.search(r"[.!?…»”\")\]*。！？）]$", lines[-1]):
+        return "оборвана: …" + lines[-1][-60:]
+    if len(h2) < 4 or not re.search(CLOSING[lang], h2[-1], re.I):
+        return "нет вывода, последний раздел: " + (h2[-1] if h2 else "—")
+    if link and link not in body:
+        return "нет ссылки на источник"
+    if src:
+        n = len(re.findall(r"^## ", src, re.M))
+        if abs(len(h2) - n) > 1:
+            return f"разделов {len(h2)}, в исходнике {n}"
+        k = len(body) / max(len(src), 1)
+        if not (0.2 < k < 0.9 if lang == "zh" else 0.6 < k < 1.7):
+            return f"длина перевода {k:.2f} от исходника"
+    return ""
+
+
+def fees_ok(text):
+    """Назвал комиссию экстренных операций — назови и обычную: 0,5 %."""
+    big = r"\b(10|15|20)\s?%"
+    fee = r"комисси|\bfees?\b|费"
+    near = re.search(rf"({fee})[^\n]{{0,120}}{big}|{big}[^\n]{{0,120}}({fee})", text, re.I)
+    return not near or bool(re.search(r"\b0[.,]5\s?%", text))
+
+
 FIX = [(r"\bвладельц(ами|ам|ах|ев|ы)\b", lambda m: {"ами": "пользователями", "ам": "пользователям", "ах": "пользователях",
                                                     "ев": "пользователей", "ы": "пользователи"}[m.group(1)]),
        (r"\bвладельц(а|у|ем|е)\b", lambda m: "пользовател" + {"а": "я", "у": "ю", "ем": "ем", "е": "е"}[m.group(1)]),
@@ -122,8 +161,19 @@ def sanitize(text):
     return text
 
 
+def lists(body):
+    """Перед списком нужна пустая строка, иначе страница покажет его сплошным абзацем."""
+    item, out = r"\s{0,3}(?:[*+-]|\d+[.)])\s+\S", []
+    for line in body.split("\n"):
+        if re.match(item, line) and out and out[-1].strip() and not re.match(item + r"|\s{2,}\S|\s*[|>#]", out[-1]):
+            out.append("")
+        out.append(line)
+    return "\n".join(out)
+
+
 def tidy(body):
-    """Голые адреса → ссылки, хвосты utm_ → вон."""
+    """Голые адреса → ссылки, хвосты utm_ → вон, пустая строка перед списком."""
+    body = lists(body)
     body = re.sub(r"[?&]utm_[^)\s]*", "", body)
     body = re.sub(r"(?<![\(\[<\w/])(https?://[^\s)<>\]]*[\w/])", lambda m: f"[{m.group(1).split('//')[1].strip('/')}]({m.group(1)})", body)
     return re.sub(r"\((https?://[^\s)]+)\)", lambda m: m.group(0) if m.string[m.start() - 1] == "]" else
@@ -131,7 +181,7 @@ def tidy(body):
 
 
 def lint(text):
-    return [p for p in BANNED if re.search(p, text, re.I)]
+    return [p for p in BANNED if re.search(p, text, re.I)] + ([] if fees_ok(text) else ["комиссия 10–20 % без обычной 0,5 %"])
 
 
 def write_ru(t):
@@ -145,7 +195,7 @@ def write_ru(t):
 Структура: цепляющее вступление с жизненной ситуацией (вымышленный персонаж, явно как пример) →
 что происходит и почему (механика, реальные случаи только из списка фактов) → чем рискуют {t['audience']} →
 что может AnchorVaultCoin в этой ситуации (конкретные механизмы из фактов) и честные ограничения →
-чек-лист (5–7 пунктов, в заголовке число не писать) → короткий вывод. Подзаголовки H2 (##), абзацы короткие, списки где уместно.
+чек-лист (5–7 пунктов, в заголовке число не писать) → короткий вывод, последний раздел назови «## Вывод». Подзаголовки H2 (##), абзацы короткие, списки где уместно.
 В тексте ровно один раз дай ссылку на профильную страницу: {SITE}/{t['page']}/ и один раз на {SITE}/ .
 
 Ключевые фразы (вставить естественно, каждую 1–2 раза, без переспама; главную — в TITLE): {', '.join(t['keys_ru'])}.
@@ -363,7 +413,7 @@ def write_hack(h):
 корень проблемы (одна точка отказа, подмена интерфейса, украденные ключи и т.п.) → жизненная ситуация: как такое
 бьёт по обычному пользователю / DAO / бирже (вымышленный пример, явно как пример) → что изменил бы подход
 AnchorVaultCoin и чего он НЕ решает (если механизм атаки не связан с хранением ключей — честно скажи) →
-практические шаги (5–7 пунктов, в заголовке число не писать) → вывод. Подзаголовки H2 (##). В конце строка «Источник: [{d['source']}]({d['link']})».
+практические шаги (5–7 пунктов, в заголовке число не писать) → последний раздел «## Вывод». Подзаголовки H2 (##). После вывода строка «Источник: [{d['source']}]({d['link']})».
 Один раз дай ссылку на {SITE}/security/ и один раз на {SITE}/ .
 Ключевые фразы (естественно, 1–2 раза): защита криптовалюты от кражи, защита активов при компрометации кошелька, некастодиальный криптовалютный сейф.
 
@@ -404,9 +454,12 @@ def main():
         except ValueError as e:
             print("Перегенерация:", e); bad = ["format"]; continue
         bad = lint(ru_meta["title"] + ru_body + ru_meta["social"])
+        cut = unfinished(ru_body, "ru", link=hack["draft"]["link"].split("?")[0] if hack else "")
+        if cut:
+            bad = bad + [cut]
         if not bad:
             break
-        print("Запрещённые слова, перегенерация:", bad)
+        print("Перегенерация:", bad)
     else:
         sys.exit(f"Статья не прошла проверку: {bad}")
     if dry:
@@ -414,10 +467,17 @@ def main():
 
     out = {"ru": (ru_meta, ru_body)}
     for lang, keys in (("en", t["keys_en"]), ("zh", t["keys_zh"])):
-        m, b = translate(ru_meta, ru_body, lang, keys, t["page"])
-        if lint(m["title"] + b + m["social"]):
-            print(f"{lang}: запрещённые слова — язык пропущен"); continue
-        out[lang] = (m, b)
+        for attempt in range(3):
+            try:
+                m, b = translate(ru_meta, ru_body, lang, keys, t["page"])
+            except ValueError as e:
+                print(f"{lang}: перевод заново:", e); continue
+            why = lint(m["title"] + b + m["social"]) + [x for x in [unfinished(b, lang, src=ru_body)] if x]
+            if not why:
+                out[lang] = (m, b); break
+            print(f"{lang}: перевод заново:", why)
+        else:
+            print(f"{lang}: язык пропущен")
 
     date = dt.date.today().isoformat()
     group = slugify(ru_meta["title"]) or t["id"]

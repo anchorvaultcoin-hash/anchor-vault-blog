@@ -220,26 +220,32 @@ main figcaption{
 <p>The official project website is located at <a href="https://anchorvaultcoin.com/en/">https://anchorvaultcoin.com/en/</a>, with detailed security specifications available at <a href="https://anchorvaultcoin.com/en/security/">https://anchorvaultcoin.com/en/security/</a>.</p>
 <h3>Two-Level Authorization Keys on Ethereum</h3>
 <p>The AnchorVaultCoin smart contract on the Ethereum network is designed for ERC-20 tokens (USDT, USDC, DAI, WETH, ANCR, and others). The contract is entirely non-custodial: the project never stores user keys or funds.</p>
-<p>Its core architectural feature is <strong>dual-key authorization</strong> based on EIP-712 signatures:
-1. <strong>Main Key:</strong> Used for daily operations and initiating withdrawal requests.
-2. <strong>Recovery Key:</strong> Reserved for emergency scenarios—such as key rotation or emergency asset returns to a pre-configured recovery address.</p>
+<p>Its core architectural feature is <strong>dual-key authorization</strong> based on EIP-712 signatures:</p>
+<ol>
+<li><strong>Main Key:</strong> Used for daily operations and initiating withdrawal requests.</li>
+<li><strong>Recovery Key:</strong> Reserved for emergency scenarios—such as key rotation or emergency asset returns to a pre-configured recovery address.</li>
+</ol>
 <p>Both authorization keys are distinct from the wallet address itself. They are generated and stored separately from the main account&rsquo;s seed phrase.</p>
 <h3>Compromise Scenario: Why Funds Remain Safe in the Vault</h3>
 <p>Consider a practical scenario. A hacker obtains the full seed phrase of a ShieldDAO treasurer&rsquo;s wallet and gains full control over it. The attacker opens the wallet expecting to drain funds, but the account displays a zero balance: the core reserves are secured inside the AnchorVaultCoin smart contract.</p>
 <p>Because the Main Key and Recovery Key are stored separately from the wallet&rsquo;s seed phrase, the compromised wallet alone does not allow the attacker to withdraw funds via standard procedures.</p>
-<p>On Ethereum, one detail must be kept in mind: an attacker holding the wallet address could attempt to request a change of the vault&rsquo;s emergency recovery address. However, this action triggers a strict 7-day timelock. The DAO team has a full week to notice the unauthorized request, cancel the address modification, and execute an emergency operation using the Recovery Key—either rotating compromised keys (keeping funds in the vault) or returning tokens to the pre-configured emergency address.</p>
+<p>On Ethereum, one detail must be kept in mind: an attacker holding the wallet address could attempt to request a change of the vault&rsquo;s emergency recovery address. However, this action triggers a strict 7-day timelock. The DAO team has a week to notice the request and calmly move the funds: create a new wallet on a clean device and make a normal withdrawal to it with the Main Key, for a 0.5% fee. The request can be cancelled from the wallet itself, but the thief can send it again, so cancelling only buys time. If the Main Key is gone too, the Recovery Key can return the tokens to the emergency address.</p>
 <h3>Ethereum Withdrawal Security Profiles</h3>
-<p>The Ethereum smart contract offers three delay profiles:
-* <strong>SAFE:</strong> Withdrawals execute immediately without a time delay.
-* <strong>VAULT:</strong> Withdrawals are locked for a chosen duration up to 72 hours after vault opening.
-* <strong>FORTRESS:</strong> Maximum delay profile—locking withdrawals for up to 168 hours (7 days).</p>
-<p>An important technical distinction: the Ethereum smart contract does not feature an inline cancellation function for an in-flight withdrawal (pending withdrawal cancellation during timelocks is implemented in autonomous modules for Bitcoin and Litecoin). However, if a Main Key or primary wallet is compromised, the team can use the Recovery Key to rotate keys or immediately return assets to the pre-set emergency address.</p>
-<h3>Emergency Action Fee Structure</h3>
-<p>AnchorVaultCoin utilizes a transparent fee structure for emergency actions, designed to encourage strict adherence to security protocols:
-* Recovery Key return to pre-configured emergency address: <strong>10%</strong>.
-* Recovery Key withdrawal to an arbitrary address: <strong>15%</strong>.
-* Early vault closure: <strong>5%</strong>.
-* Ultra-emergency withdrawal without signatures (strictly to the pre-approved emergency address): <strong>20%</strong>.</p>
+<p>The Ethereum smart contract offers three delay profiles:</p>
+<ul>
+<li><strong>SAFE:</strong> Withdrawals execute immediately without a time delay.</li>
+<li><strong>VAULT:</strong> Withdrawals are locked for a chosen duration up to 72 hours after vault opening.</li>
+<li><strong>FORTRESS:</strong> Maximum delay profile—locking withdrawals for up to 168 hours (7 days).</li>
+</ul>
+<p>An important technical distinction: the Ethereum smart contract does not feature an inline cancellation function for an in-flight withdrawal (pending withdrawal cancellation during timelocks is implemented in autonomous modules for Bitcoin and Litecoin). If only the Main Key is stolen, the team replaces the keys with a Recovery Key signature, and the funds stay in the vault. If the wallet itself is stolen, it is better to move the funds to a new wallet at once: by a normal withdrawal (0.5%) or, if that is not available, with the Recovery Key to the emergency address (10%).</p>
+<h3>Fees</h3>
+<p>A normal withdrawal with the Main Key costs <strong>0.5%</strong>. The other fees apply only in emergencies:</p>
+<ul>
+<li>Recovery Key return to pre-configured emergency address: <strong>10%</strong>.</li>
+<li>Recovery Key withdrawal to an arbitrary address: <strong>15%</strong>.</li>
+<li>Early vault closure: <strong>5%</strong>.</li>
+<li>Ultra-emergency withdrawal without signatures (strictly to the pre-approved emergency address): <strong>20%</strong>.</li>
+</ul>
 <h3>Verified Audit</h3>
 <p>The security of the Ethereum smart contract has been audited by Hexens (report dated August 10, 2026). The audit revealed zero critical or high-severity vulnerabilities, and 2 medium-severity findings were resolved promptly. The audit strictly covers the Ethereum smart contract.</p>
 <h3>Bitcoin and Litecoin Modules</h3>
@@ -262,8 +268,8 @@ main figcaption{
 <ul>
 <li><strong>Separate Signing Keys from Vault Keys:</strong> Never store multisig seed phrases and AnchorVaultCoin authorization keys (Main and Recovery) on the same device or within shared cloud storage.</li>
 <li><strong>Implement Dual-Key Authorization for Operational Funds:</strong> Assign the Main Key for standard operational routines, while delegating the Recovery Key to a designated security officer or an offline cold storage setup.</li>
-<li><strong>Enforce Mandatory Timelocks:</strong> Select VAULT (up to 72 hours) or FORTRESS (up to 168 hours) profiles for core reserves. This ensures your team has ample response time to catch suspicious activity before timelocks expire.</li>
-<li><strong>Set a Immutable Emergency Address:</strong> Define a secure cold storage hardware wallet as the designated recovery address in the contract. Remember that changing this address requires a 7-day waiting period.</li>
+<li><strong>Close Withdrawals of Reserves for a Time:</strong> The VAULT (up to 72 hours) and FORTRESS (up to 168 hours) levels keep withdrawals closed after the vault is opened. For long-term storage, turn on the voluntary freeze: until the chosen date a normal withdrawal is closed even for the Main Key, while the emergency path with the Recovery Key keeps working.</li>
+<li><strong>Set a Secure Emergency Address:</strong> Define a secure cold storage hardware wallet as the designated recovery address in the contract. Remember that changing this address requires a 7-day waiting period.</li>
 <li><strong>Run Regular Testnet Drills:</strong> Use the desktop application&rsquo;s free &ldquo;Practice&rdquo; mode for Bitcoin/Litecoin or the Ethereum testnet to ensure all DAO members understand how to rotate keys or trigger an emergency recovery.</li>
 <li><strong>Avoid Reliance on Single Solutions:</strong> Use AnchorVaultCoin as an additional layer of defense alongside multisig wallets and rigorous transaction verification procedures.</li>
 </ul>

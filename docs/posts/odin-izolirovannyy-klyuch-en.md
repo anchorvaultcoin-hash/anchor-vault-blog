@@ -21,7 +21,7 @@ For emergencies there is a second key — Recovery. The whole point is to keep i
 
 **What happens if you're hacked**
 
-Say the worst happens: your computer is infected and your wallet is compromised. The thief sees the vault but can't withdraw — the signing key is still needed. Meanwhile you take your isolated Recovery key and move the vault to your own safe address. The contract charges 10% for this — the price of an operation that works without the regular key. That's far less than losing everything.
+Say the worst happens: your computer is infected and your wallet is compromised. The thief sees the vault but can't withdraw — the signing key is still needed. Meanwhile you take your isolated Recovery key and move the vault to your own safe address. The contract charges 10% for this — the price of an operation that works without the regular key. That's far less than losing everything. And if the regular key is intact and kept on another device, a normal withdrawal to a new wallet is enough: the fee is 0.5%.
 
 There's also protection against the most dangerous trick — "change the address and run". The emergency address can't be changed instantly: a change takes 7 days and can be cancelled. The thief has no fast path.
 

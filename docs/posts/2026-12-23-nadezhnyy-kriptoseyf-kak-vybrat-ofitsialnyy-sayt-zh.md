@@ -36,7 +36,7 @@ group: nadezhnyy-kriptoseyf-kak-vybrat-ofitsialnyy-sayt
 - **阻止提现：**比特币和莱特币提现需等待 1、3 或 7 天，期间可以取消。以太坊没有取消功能，依靠锁定时间和备用地址。
 - **以太坊合约代码**已在 [Etherscan 公开](https://etherscan.io/address/0xAc362D7bFCe7a4475873C37A0A96F2CE5C00E929#code)。
 - **审计：**以太坊合约由 Hexens 审计，[报告日期为 2026 年 8 月 10 日](https://anchorvaultcoin.com/hexens-audit-anchorvaultcoin-2026-08-10.pdf)，不包括比特币和莱特币模块。
-- **手续费：**用 Recovery 密钥退回备用地址为 10%，用 Recovery 密钥提现到任意地址为 15%。
+- **手续费：**普通提现为 0.5%。只有紧急情况才更高：用 Recovery 密钥退回备用地址为 10%，用 Recovery 密钥提现到任意地址为 15%。
 - **练习模式**在测试网络中免费使用。
 
 也有不足：项目还很年轻，比特币和莱特币设有存入上限。请从小额开始。

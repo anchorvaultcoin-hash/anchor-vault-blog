@@ -36,7 +36,7 @@ It is a bad sign if you hear promises of profit or "total protection" instead of
 - **Stopping a withdrawal:** with Bitcoin and Litecoin it waits 1, 3 or 7 days and can be cancelled. Ethereum has no cancel option; there you rely on the lock time and the reserve address.
 - **The Ethereum contract code** is [public on Etherscan](https://etherscan.io/address/0xAc362D7bFCe7a4475873C37A0A96F2CE5C00E929#code).
 - **The audit** of the Ethereum contract was done by Hexens, [report dated 10 August 2026](https://anchorvaultcoin.com/hexens-audit-anchorvaultcoin-2026-08-10.pdf). It does not cover the Bitcoin and Litecoin modules.
-- **Fees:** a return to the reserve address with the Recovery key costs 10%, a withdrawal to any address with the Recovery key 15%.
+- **Fees:** a normal withdrawal costs 0.5%. Higher fees apply only in emergencies: a return to the reserve address with the Recovery key costs 10%, a withdrawal to any address with the Recovery key 15%.
 - **Practice mode** on a test network is free.
 
 There are downsides too: the project is young, and Bitcoin and Litecoin deposits are capped. Start small.

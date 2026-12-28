@@ -25,7 +25,7 @@ WazirX followed the same scenario: a 6-signer multisig (5 from the exchange and 
 
 Multisig protects against the theft of one key. But if all signers look at the same tampered interface, they all sign the same lie. And a hardware wallet in blind-signing mode confirms bytes, not meaning.
 
-**How this class of attack is closed.** A withdrawal in AnchorVaultCoin requires a signature from your wallet and a separate Main key. If the keys live on different devices, an infected laptop gives the attacker only one key — and one key is not enough to send funds to someone else's address. If your main wallet is compromised anyway, the Recovery key lets you move the vault to a safe address; the emergency address cannot be swapped quickly — a change waits 7 days and can be cancelled.
+**How this class of attack is closed.** A withdrawal in AnchorVaultCoin requires a signature from your wallet and a separate Main key. If the keys live on different devices, an infected laptop gives the attacker only one key — and one key is not enough to send funds to someone else's address. If your main wallet is compromised anyway, a normal withdrawal (0.5% fee) moves the funds to a new wallet; the emergency address cannot be swapped quickly — a change waits 7 days.
 
 Try it without risk: the app has a training mode on the Sepolia testnet — create a vault and make a withdrawal with play money. Download only from the official website: anchorvaultcoin.com
 

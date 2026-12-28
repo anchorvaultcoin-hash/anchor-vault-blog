@@ -37,7 +37,7 @@ Most thefts do not start with a broken blockchain. They start with a person: an 
 
 Imagine Anna. She knows every rule, but one tired evening she opens an "email from support" and enters her phrase. If all her savings are in that wallet, they are gone.
 
-If most of it is in a crypto vault, the thief has only the wallet. In AnchorVaultCoin a normal withdrawal also needs the vault key, and that key is not in the wallet. Anna has time to return the funds to her reserve address with the Recovery key. The fee for that is 10%, but the rest is safe.
+If most of it is in a crypto vault, the thief has only the wallet. In AnchorVaultCoin a normal withdrawal also needs the vault key, and that key is not in the wallet. Anna has time: she creates a new wallet and makes a normal withdrawal to it with the vault key, for a 0.5% fee. If that key is lost too, the Recovery key returns the funds to her reserve address, for a 10% fee.
 
 It is not a magic button. If you keep the vault keys next to the wallet phrase, a thief takes both. Store them in different places.
 

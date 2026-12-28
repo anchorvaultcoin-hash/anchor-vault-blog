@@ -61,6 +61,7 @@ The official project website is located at [https://anchorvaultcoin.com/en/](htt
 The AnchorVaultCoin smart contract on the Ethereum network is designed for ERC-20 tokens (USDT, USDC, DAI, WETH, ANCR, and others). The contract is entirely non-custodial: the project never stores user keys or funds.
 
 Its core architectural feature is **dual-key authorization** based on EIP-712 signatures:
+
 1. **Main Key:** Used for daily operations and initiating withdrawal requests.
 2. **Recovery Key:** Reserved for emergency scenarios—such as key rotation or emergency asset returns to a pre-configured recovery address.
 
@@ -71,18 +72,20 @@ Consider a practical scenario. A hacker obtains the full seed phrase of a Shield
 
 Because the Main Key and Recovery Key are stored separately from the wallet's seed phrase, the compromised wallet alone does not allow the attacker to withdraw funds via standard procedures.
 
-On Ethereum, one detail must be kept in mind: an attacker holding the wallet address could attempt to request a change of the vault's emergency recovery address. However, this action triggers a strict 7-day timelock. The DAO team has a full week to notice the unauthorized request, cancel the address modification, and execute an emergency operation using the Recovery Key—either rotating compromised keys (keeping funds in the vault) or returning tokens to the pre-configured emergency address.
+On Ethereum, one detail must be kept in mind: an attacker holding the wallet address could attempt to request a change of the vault's emergency recovery address. However, this action triggers a strict 7-day timelock. The DAO team has a week to notice the request and calmly move the funds: create a new wallet on a clean device and make a normal withdrawal to it with the Main Key, for a 0.5% fee. The request can be cancelled from the wallet itself, but the thief can send it again, so cancelling only buys time. If the Main Key is gone too, the Recovery Key can return the tokens to the emergency address.
 
 ### Ethereum Withdrawal Security Profiles
 The Ethereum smart contract offers three delay profiles:
+
 * **SAFE:** Withdrawals execute immediately without a time delay.
 * **VAULT:** Withdrawals are locked for a chosen duration up to 72 hours after vault opening.
 * **FORTRESS:** Maximum delay profile—locking withdrawals for up to 168 hours (7 days).
 
-An important technical distinction: the Ethereum smart contract does not feature an inline cancellation function for an in-flight withdrawal (pending withdrawal cancellation during timelocks is implemented in autonomous modules for Bitcoin and Litecoin). However, if a Main Key or primary wallet is compromised, the team can use the Recovery Key to rotate keys or immediately return assets to the pre-set emergency address.
+An important technical distinction: the Ethereum smart contract does not feature an inline cancellation function for an in-flight withdrawal (pending withdrawal cancellation during timelocks is implemented in autonomous modules for Bitcoin and Litecoin). If only the Main Key is stolen, the team replaces the keys with a Recovery Key signature, and the funds stay in the vault. If the wallet itself is stolen, it is better to move the funds to a new wallet at once: by a normal withdrawal (0.5%) or, if that is not available, with the Recovery Key to the emergency address (10%).
 
-### Emergency Action Fee Structure
-AnchorVaultCoin utilizes a transparent fee structure for emergency actions, designed to encourage strict adherence to security protocols:
+### Fees
+A normal withdrawal with the Main Key costs **0.5%**. The other fees apply only in emergencies:
+
 * Recovery Key return to pre-configured emergency address: **10%**.
 * Recovery Key withdrawal to an arbitrary address: **15%**.
 * Early vault closure: **5%**.
@@ -116,8 +119,8 @@ To minimize compromise risks, governance councils and treasurers should implemen
 
 * **Separate Signing Keys from Vault Keys:** Never store multisig seed phrases and AnchorVaultCoin authorization keys (Main and Recovery) on the same device or within shared cloud storage.
 * **Implement Dual-Key Authorization for Operational Funds:** Assign the Main Key for standard operational routines, while delegating the Recovery Key to a designated security officer or an offline cold storage setup.
-* **Enforce Mandatory Timelocks:** Select VAULT (up to 72 hours) or FORTRESS (up to 168 hours) profiles for core reserves. This ensures your team has ample response time to catch suspicious activity before timelocks expire.
-* **Set a Immutable Emergency Address:** Define a secure cold storage hardware wallet as the designated recovery address in the contract. Remember that changing this address requires a 7-day waiting period.
+* **Close Withdrawals of Reserves for a Time:** The VAULT (up to 72 hours) and FORTRESS (up to 168 hours) levels keep withdrawals closed after the vault is opened. For long-term storage, turn on the voluntary freeze: until the chosen date a normal withdrawal is closed even for the Main Key, while the emergency path with the Recovery Key keeps working.
+* **Set a Secure Emergency Address:** Define a secure cold storage hardware wallet as the designated recovery address in the contract. Remember that changing this address requires a 7-day waiting period.
 * **Run Regular Testnet Drills:** Use the desktop application's free "Practice" mode for Bitcoin/Litecoin or the Ethereum testnet to ensure all DAO members understand how to rotate keys or trigger an emergency recovery.
 * **Avoid Reliance on Single Solutions:** Use AnchorVaultCoin as an additional layer of defense alongside multisig wallets and rigorous transaction verification procedures.
 

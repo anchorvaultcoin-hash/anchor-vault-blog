@@ -24,7 +24,7 @@ The keys were held with MPC, a scheme in which nobody holds the full key. It did
 
 Cryptography held. The authorization layer did not. This is not only about exchanges: if all your funds are reachable from one device or through one set of keys, compromising that point means losing everything.
 
-**How this class of hole is closed by design.** In a non-custodial vault a withdrawal needs two independent signatures. If the keys live on different devices, an infected laptop alone gives the attacker nothing: one key is not enough to send funds to someone else's address. That is how AnchorVaultCoin works: funds sit in a smart contract, the keys stay with you. And if your main wallet is compromised, the Recovery key lets you move the vault out of reach; the emergency address cannot be swapped quickly — a change waits 7 days and can be cancelled.
+**How this class of hole is closed by design.** In a non-custodial vault a withdrawal needs two independent signatures. If the keys live on different devices, an infected laptop alone gives the attacker nothing: one key is not enough to send funds to someone else's address. That is how AnchorVaultCoin works: funds sit in a smart contract, the keys stay with you. And if your main wallet is compromised, a normal withdrawal (0.5% fee) moves the funds to a new wallet; the emergency address cannot be swapped quickly — a change waits 7 days.
 
 Try it without risk: the app has a training mode on the Sepolia testnet — create a vault and make a withdrawal with play money. Download only from the official website: anchorvaultcoin.com
 
