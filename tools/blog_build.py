@@ -250,18 +250,18 @@ hr{border:none; border-top:1px solid var(--border); margin:36px 0}
 .meta{color:var(--text3); font-size:14px; margin-bottom:34px}
 .lead{font-size:18px; color:var(--text2); margin-bottom:30px}
 .card{
-  display:flex; gap:18px; align-items:flex-start;
+  display:flex; gap:22px; align-items:center;
   padding:22px; margin-bottom:16px; border:1px solid var(--border);
   border-radius:12px; background:var(--bg3); transition:border-color .2s, transform .2s;
 }
 .card-body{flex:1; min-width:0}
 .card-thumb{
-  width:104px; height:104px; flex-shrink:0; object-fit:cover;
-  border-radius:10px; border:1px solid var(--border); background:var(--bg2);
+  width:auto; height:auto; max-width:236px; max-height:158px; flex-shrink:0; margin:0;
+  border-radius:10px; border:1px solid var(--border); background:var(--bg2); box-shadow:none;
 }
 @media(max-width:600px){
-  .card{gap:13px; padding:18px}
-  .card-thumb{width:74px; height:74px}
+  .card{flex-direction:column-reverse; align-items:stretch; gap:14px; padding:16px}
+  .card-thumb{width:100%; max-width:100%; max-height:none}
 }
 .card:hover{border-color:var(--gold2); text-decoration:none; transform:translateY(-2px)}
 .card h2{margin:0 0 8px; font-size:20px; color:var(--text)}
