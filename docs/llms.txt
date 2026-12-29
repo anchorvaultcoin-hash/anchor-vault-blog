@@ -92,3 +92,6 @@
 - [Защита криптовалюты от кражи: рождественская волна взломов](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov.html)
 - [Protect Crypto from Theft: Holiday Hack Wave](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov-en.html)
 - [防止加密货币被盗：2026圣诞黑客潮与钱包安全](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov-zh.html)
+- [Как хранить биткоин самому: четыре проверки](https://blog.anchorvaultcoin.com/kak-hranit-bitkoin-samomu-chetyre-proverki.html)
+- [Bitcoin self-custody: four tests before you trust your setup](https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests.html)
+- [自己保管比特币：信任之前先做四项测试](https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests-zh.html)
