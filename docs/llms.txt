@@ -95,3 +95,6 @@
 - [Как хранить биткоин самому: четыре проверки](https://blog.anchorvaultcoin.com/kak-hranit-bitkoin-samomu-chetyre-proverki.html)
 - [Bitcoin self-custody: four tests before you trust your setup](https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests.html)
 - [自己保管比特币：信任之前先做四项测试](https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests-zh.html)
+- [Взломали кошелёк Ethereum: заберёт ли хакер деньги из сейфа? Видео](https://blog.anchorvaultcoin.com/vzlomali-koshelek-ethereum-video.html)
+- [Ethereum wallet hacked: can the thief empty your vault? (video)](https://blog.anchorvaultcoin.com/ethereum-wallet-hacked-vault-video.html)
+- [以太坊钱包被盗：黑客能拿走保险库里的钱吗？（视频）](https://blog.anchorvaultcoin.com/ethereum-wallet-hacked-vault-video-zh.html)
