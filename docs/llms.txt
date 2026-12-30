@@ -101,3 +101,6 @@
 - [Защита криптовалюты от кражи: уроки взломов бирж](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh.html)
 - [Crypto Emergency Withdrawal & Vault Safety](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh-en.html)
 - [数字资产保险库：从交易所被黑看如何防止加密货币被盗](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh-zh.html)
+- [Потерял сид-фразу и сделал криптосейф: история проекта](https://blog.anchorvaultcoin.com/poteryal-sid-frazu-istoriya-kriptoseyfa.html)
+- [I lost my seed phrase in 2025, so I built a crypto vault](https://blog.anchorvaultcoin.com/lost-seed-phrase-built-crypto-vault.html)
+- [丢失助记词之后，我做了一个加密保险库](https://blog.anchorvaultcoin.com/lost-seed-phrase-built-crypto-vault-zh.html)
