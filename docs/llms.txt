@@ -98,3 +98,6 @@
 - [Взломали кошелёк Ethereum: заберёт ли хакер деньги из сейфа? Видео](https://blog.anchorvaultcoin.com/vzlomali-koshelek-ethereum-video.html)
 - [Ethereum wallet hacked: can the thief empty your vault? (video)](https://blog.anchorvaultcoin.com/ethereum-wallet-hacked-vault-video.html)
 - [以太坊钱包被盗：黑客能拿走保险库里的钱吗？（视频）](https://blog.anchorvaultcoin.com/ethereum-wallet-hacked-vault-video-zh.html)
+- [Защита криптовалюты от кражи: уроки взломов бирж](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh.html)
+- [Crypto Emergency Withdrawal & Vault Safety](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh-en.html)
+- [数字资产保险库：从交易所被黑看如何防止加密货币被盗](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh-zh.html)

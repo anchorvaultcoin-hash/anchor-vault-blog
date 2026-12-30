@@ -1,22 +1,22 @@
 {
- "topic": "hack",
- "image": "/home/runner/work/anchor-vault-blog/anchor-vault-blog/docs/img/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov.jpg",
- "image_url": "https://blog.anchorvaultcoin.com/img/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov.jpg",
+ "topic": "exchange-hot-wallet",
+ "image": "/home/runner/work/anchor-vault-blog/anchor-vault-blog/docs/img/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh.jpg",
+ "image_url": "https://blog.anchorvaultcoin.com/img/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh.jpg",
  "posts": {
   "ru": {
-   "title": "Защита криптовалюты от кражи: рождественская волна взломов",
-   "social": "Рождественские праздники 2026 года превратились в рекордную волну кибератак на криптоиндустрию 🚨 За три дня пострадали не менее 13 проектов, а суммарный ущерб исчисляется миллионами долларов. Разбираем схемы атак и методы защиты 🛡️",
-   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov.html"
+   "title": "Защита криптовалюты от кражи: уроки взломов бирж",
+   "social": "Горячие кошельки бирж — лакомый кусок для хакеров. Разбираем реальные кейсы Bybit, WazirX и DMM Bitcoin, а также смотрим, как задержка вывода и аварийный адрес спасают активы. Читайте наш подробный разбор! 🛡️💼📈",
+   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh.html"
   },
   "en": {
-   "title": "Protect Crypto from Theft: Holiday Hack Wave",
-   "social": "The 2026 Christmas holidays turned into a record wave of cyberattacks on the crypto industry 🚨 At least 13 projects were hit over three days. We analyze attack vectors and defense methods 🛡️",
-   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov-en.html"
+   "title": "Crypto Emergency Withdrawal & Vault Safety",
+   "social": "Hot wallets are prime targets for hackers. Analyzing Bybit, WazirX, and DMM Bitcoin cases, and seeing how delayed withdrawals and vaults save assets. Read our detailed breakdown! 🛡️💼📈",
+   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh-en.html"
   },
   "zh": {
-   "title": "防止加密货币被盗：2026圣诞黑客潮与钱包安全",
-   "social": "2026年圣诞假期演变成针对加密行业的前所未有的网络攻击浪潮 🚨 仅三天内就有至少13个项目受害，损失高达数百万美元。本文将深度解析黑客手段及防止加密货币被盗的应对策略 🛡️",
-   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-rozhdestvenskaya-volna-vzlomov-zh.html"
+   "title": "数字资产保险库：从交易所被黑看如何防止加密货币被盗",
+   "social": "交易所热钱包一直是黑客盯上的肥肉。本文解析 Bybit、WazirX 与 DMM Bitcoin 的真实入侵案例，揭示提现延迟与紧急地址如何保护资产安全。欢迎阅读深度剖析！🛡️💼📈",
+   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh-zh.html"
   }
  }
 }
