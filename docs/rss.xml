@@ -4,7 +4,7 @@
   <link>https://blog.anchorvaultcoin.com/</link>
   <description>Разборы реальных краж, простые объяснения и практические советы о том, как не потерять свои монеты.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 30 Dec 2026 18:16:14 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 04:33:09 +0000</lastBuildDate>
   <item>
     <title>How to Use a Crypto Safe: 3 Addresses and Three Levels of Protection</title>
     <link>https://blog.anchorvaultcoin.com/kak-polzovatsya-kriptoseyfom-3-adresa-i-tri-en.html</link>
@@ -78,6 +78,24 @@
     <description>Почему биржи теряют миллионы в горячих кошельках? Разбор инцидентов Bybit, WazirX и DMM Bitcoin, а также защитные механизмы сейфов.</description>
   </item>
   <item>
+    <title>自己保管比特币：信任之前先做五项测试</title>
+    <link>https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests-zh.html</link>
+    <guid>https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests-zh.html</guid>
+    <description>冻结、失窃、丢失、继承、恢复：五个问题帮您找出比特币保管方案的弱点，看清每种方式到底能解决什么，再做一次十分钟的家庭演练。</description>
+  </item>
+  <item>
+    <title>Bitcoin self-custody: five tests before you trust your setup</title>
+    <link>https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests.html</link>
+    <guid>https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests.html</guid>
+    <description>Freeze, theft, loss, heirs, restore: five questions that show where your bitcoin setup breaks, what each tool really fixes, and a ten-minute drill for the family.</description>
+  </item>
+  <item>
+    <title>Как хранить биткоин самому: пять проверок</title>
+    <link>https://blog.anchorvaultcoin.com/kak-hranit-bitkoin-samomu-chetyre-proverki.html</link>
+    <guid>https://blog.anchorvaultcoin.com/kak-hranit-bitkoin-samomu-chetyre-proverki.html</guid>
+    <description>Заморозка, кража, потеря, наследники, восстановление: пять вопросов покажут слабое место в хранении биткоина. Что исправляет каждый способ и как проверить себя за десять минут.</description>
+  </item>
+  <item>
     <title>以太坊钱包被盗：黑客能拿走保险库里的钱吗？（视频）</title>
     <link>https://blog.anchorvaultcoin.com/ethereum-wallet-hacked-vault-video-zh.html</link>
     <guid>https://blog.anchorvaultcoin.com/ethereum-wallet-hacked-vault-video-zh.html</guid>
@@ -94,24 +112,6 @@
     <link>https://blog.anchorvaultcoin.com/vzlomali-koshelek-ethereum-video.html</link>
     <guid>https://blog.anchorvaultcoin.com/vzlomali-koshelek-ethereum-video.html</guid>
     <description>Хакер вошёл в кошелёк Ethereum. Что будет с деньгами в сейфе? Видео на 4 минуты: аварийный адрес, два ключа, обычный вывод, смена ключей и случай, когда потеряны оба.</description>
-  </item>
-  <item>
-    <title>自己保管比特币：信任之前先做四项测试</title>
-    <link>https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests-zh.html</link>
-    <guid>https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests-zh.html</guid>
-    <description>冻结、失窃、丢失、继承：四个问题帮您找出比特币保管方案的弱点，看清每种方式到底能解决什么，再做一次十分钟的家庭演练。</description>
-  </item>
-  <item>
-    <title>Bitcoin self-custody: four tests before you trust your setup</title>
-    <link>https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests.html</link>
-    <guid>https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests.html</guid>
-    <description>Freeze, theft, loss, heirs: four questions that show where your bitcoin setup breaks, what each tool really fixes, and a ten-minute drill for the family.</description>
-  </item>
-  <item>
-    <title>Как хранить биткоин самому: четыре проверки</title>
-    <link>https://blog.anchorvaultcoin.com/kak-hranit-bitkoin-samomu-chetyre-proverki.html</link>
-    <guid>https://blog.anchorvaultcoin.com/kak-hranit-bitkoin-samomu-chetyre-proverki.html</guid>
-    <description>Заморозка, кража, потеря, наследники: четыре вопроса покажут слабое место в хранении биткоина. Что исправляет каждый способ и как проверить себя за десять минут.</description>
   </item>
   <item>
     <title>Защита криптовалюты от кражи: рождественская волна взломов</title>

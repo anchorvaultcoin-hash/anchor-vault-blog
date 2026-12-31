@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bitcoin self-custody: four tests before you trust your setup</title>
-<meta name="description" content="Freeze, theft, loss, heirs: four questions that show where your bitcoin setup breaks, what each tool really fixes, and a ten-minute drill for the family.">
+<title>Bitcoin self-custody: five tests before you trust your setup</title>
+<meta name="description" content="Freeze, theft, loss, heirs, restore: five questions that show where your bitcoin setup breaks, what each tool really fixes, and a ten-minute drill for the family.">
 <link rel="canonical" href="https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests.html">
 <link rel="alternate" hreflang="en" href="https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests.html">
 <link rel="alternate" hreflang="ru" href="https://blog.anchorvaultcoin.com/kak-hranit-bitkoin-samomu-chetyre-proverki.html">
@@ -12,8 +12,8 @@
 <link rel="alternate" hreflang="x-default" href="https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests.html">
 <meta name="yandex-verification" content="c44efc0436415d5b">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Bitcoin self-custody: four tests before you trust your setup — AnchorVaultCoin">
-<meta property="og:description" content="Freeze, theft, loss, heirs: four questions that show where your bitcoin setup breaks, what each tool really fixes, and a ten-minute drill for the family.">
+<meta property="og:title" content="Bitcoin self-custody: five tests before you trust your setup — AnchorVaultCoin">
+<meta property="og:description" content="Freeze, theft, loss, heirs, restore: five questions that show where your bitcoin setup breaks, what each tool really fixes, and a ten-minute drill for the family.">
 <meta property="og:url" content="https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests.html">
 <meta property="og:image" content="https://blog.anchorvaultcoin.com/img/bitcoin-self-custody-four-tests.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -77,18 +77,18 @@ hr{border:none; border-top:1px solid var(--border); margin:36px 0}
 .meta{color:var(--text3); font-size:14px; margin-bottom:34px}
 .lead{font-size:18px; color:var(--text2); margin-bottom:30px}
 .card{
-  display:flex; gap:18px; align-items:flex-start;
+  display:flex; gap:22px; align-items:center;
   padding:22px; margin-bottom:16px; border:1px solid var(--border);
   border-radius:12px; background:var(--bg3); transition:border-color .2s, transform .2s;
 }
 .card-body{flex:1; min-width:0}
 .card-thumb{
-  width:104px; height:104px; flex-shrink:0; object-fit:cover;
-  border-radius:10px; border:1px solid var(--border); background:var(--bg2);
+  width:auto; height:auto; max-width:236px; max-height:158px; flex-shrink:0; margin:0;
+  border-radius:10px; border:1px solid var(--border); background:var(--bg2); box-shadow:none;
 }
 @media(max-width:600px){
-  .card{gap:13px; padding:18px}
-  .card-thumb{width:74px; height:74px}
+  .card{flex-direction:column-reverse; align-items:stretch; gap:14px; padding:16px}
+  .card-thumb{width:100%; max-width:100%; max-height:none}
 }
 .card:hover{border-color:var(--gold2); text-decoration:none; transform:translateY(-2px)}
 .card h2{margin:0 0 8px; font-size:20px; color:var(--text)}
@@ -158,8 +158,8 @@ main figcaption{
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BlogPosting",
-"headline":"Bitcoin self-custody: four tests before you trust your setup",
-"description":"Freeze, theft, loss, heirs: four questions that show where your bitcoin setup breaks, what each tool really fixes, and a ten-minute drill for the family.",
+"headline":"Bitcoin self-custody: five tests before you trust your setup",
+"description":"Freeze, theft, loss, heirs, restore: five questions that show where your bitcoin setup breaks, what each tool really fixes, and a ten-minute drill for the family.",
 "datePublished":"2026-12-29","inLanguage":"en",
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests.html"},
 "image":"https://blog.anchorvaultcoin.com/img/bitcoin-self-custody-four-tests.jpg",
@@ -186,11 +186,11 @@ main figcaption{
 </div></header>
 <main><div class="wrap">
 <a class="back" href="https://blog.anchorvaultcoin.com/">← All articles</a>
-<h1>Bitcoin self-custody: four tests before you trust your setup</h1>
+<h1>Bitcoin self-custody: five tests before you trust your setup</h1>
 <div class="meta">2026-12-29</div>
-<p><img alt="Bitcoin self-custody: four tests before you trust your setup" src="https://blog.anchorvaultcoin.com/img/bitcoin-self-custody-four-tests.jpg" /></p>
-<p>Most self-custody advice ends with &ldquo;write down your words and hide the paper&rdquo;. That&rsquo;s a start, but it answers only one question out of four.</p>
-<p>Here are the four questions I ask about any bitcoin setup, including the one I build myself. You don&rsquo;t need special knowledge for this. You need ten minutes and an honest answer.</p>
+<p><img alt="Bitcoin self-custody: five tests before you trust your setup" src="https://blog.anchorvaultcoin.com/img/bitcoin-self-custody-four-tests.jpg" /></p>
+<p>Most self-custody advice ends with &ldquo;write down your words and hide the paper&rdquo;. That&rsquo;s a start, but it answers only one question out of five.</p>
+<p>Here are the five questions I ask about any bitcoin setup, including the one I build myself. You don&rsquo;t need special knowledge for this. You need ten minutes and an honest answer.</p>
 <h2>1. The freeze test</h2>
 <p><strong>Can anyone stop you from spending your own coins?</strong></p>
 <p>Josh Guest, who writes The HiFi Bitcoin Letters, says it in one line: &ldquo;if a team can pause it, the custody was always borrowed.&rdquo; Coins on an exchange fail this test. So does any service where a company has to approve your withdrawal.</p>
@@ -206,6 +206,11 @@ main figcaption{
 <h2>4. The heirs test</h2>
 <p><strong>If you&rsquo;re not around, can your family reach the coins? And is it impossible for them to take the coins today?</strong></p>
 <p>These are two questions, and both matter. If nobody knows where the phrase is, the coins disappear with you. If a relative already knows the phrase, that relative already has your bitcoin. They&rsquo;re just being polite about it.</p>
+<h2>5. The restore test</h2>
+<p><strong>Have you ever brought the wallet back from the backup alone?</strong></p>
+<p>I asked Josh Guest what was missing here, and this is the answer. In Josh&rsquo;s experience, a first drill rarely breaks on the restore itself. It breaks on what the restore exposes. The backup turns out to be incomplete, and most often it&rsquo;s the passphrase that nobody wrote down. Or the instructions only make sense to the person who set everything up, and the family member gets stuck three steps in.</p>
+<p>&ldquo;The drill&rsquo;s real job is finding that out on a calm day,&rdquo; Josh says. &ldquo;The first one is where the gaps live.&rdquo;</p>
+<p>Two things I&rsquo;d add. Write the passphrase down, but keep it apart from the seed words. And let someone in the family do the restore from your page while you sit next to them and say nothing. Use a separate wallet with a small amount, so nobody sees your real phrase. Wherever they stop and ask, the page has a hole.</p>
 <h2>What each tool fixes, and what it doesn&rsquo;t</h2>
 <table>
 <thead>
@@ -261,30 +266,30 @@ main figcaption{
 <p><strong>Second key with a time lock.</strong> Bitcoin can hold a rule like &ldquo;this other key works only if the coins haven&rsquo;t moved for a year&rdquo;. Open-source wallets such as Liana are built around it. It&rsquo;s the closest thing to a will that the network itself enforces. A lock of this kind can last about fifteen months at most, so from time to time you have to send the coins to yourself. That&rsquo;s a useful habit anyway: it proves you still can.</p>
 <p><strong>Delay with a cancel.</strong> A withdrawal starts, then waits a few days, and during the wait you can call it off. This helps at the worst moment, when the thief already has the key that signs. The weak spot is just as clear: if nobody is watching during those days, the delay changes nothing. Bitcoin has no built-in instruction for this yet, so today it&rsquo;s done with transactions signed in advance. Those files need a backup too.</p>
 <h2>So which one is right?</h2>
-<p>No setup passes all four tests for free. My advice is to start with the test that scares you most. If you rent a room and move often, it&rsquo;s probably loss. If people know you own bitcoin, it&rsquo;s theft. If you have children, it&rsquo;s heirs.</p>
-<p>Fix that one first. Then run all four again, because the fix has moved something.</p>
+<p>No setup passes all five tests for free. My advice is to start with the test that scares you most. If you rent a room and move often, it&rsquo;s probably loss. If people know you own bitcoin, it&rsquo;s theft. If you have children, it&rsquo;s heirs.</p>
+<p>Fix that one first. Then run all five again, because the fix has moved something.</p>
 <p>Small amounts don&rsquo;t need all of this at once. For many families, a 2-of-3 with clear notes is enough. The right setup is the one your family can still use without you.</p>
 <h2>The ten-minute drill</h2>
 <p>Do it tonight, with one person you trust.</p>
 <ol>
-<li>Ask the four questions out loud. Write down the one where you went quiet.</li>
+<li>Ask the five questions out loud. Write down the one where you went quiet.</li>
 <li>Write one page for the family: what exists, where the device is, who to call. Don&rsquo;t put a single word of the phrase on that page.</li>
 <li>Add one rule to the page: nobody who calls, writes or offers help needs the phrase. Not support, not a bank, not a &ldquo;recovery service&rdquo;.</li>
 <li>Restore the wallet from its backup, on the device itself, never on a website. Try it with a small amount first. A backup you&rsquo;ve never tested is only a hope.</li>
 <li>Put today&rsquo;s date on the page and a reminder in your calendar for next year.</li>
 </ol>
 <h2>Conclusion</h2>
-<p>Freeze, theft, loss, heirs. If you can answer all four without a pause, you&rsquo;re ahead of most people who hold bitcoin.</p>
+<p>Freeze, theft, loss, heirs, restore. If you can answer all five without a pause, you&rsquo;re ahead of most people who hold bitcoin.</p>
 <p>I should say where I stand. The second question bothered me enough to build a vault around it: AnchorVaultCoin uses the delay and cancel from the table above. So weigh my words with that in mind. A vault like mine doesn&rsquo;t replace a backup, and it isn&rsquo;t a plan for heirs.</p>
-<p>If you know a fifth test, tell me. I&rsquo;ll add it here with your name.</p>
+<p>If you know a sixth test, tell me. I&rsquo;ll add it here with your name, as I did with Josh&rsquo;s.</p>
 
 <p class="site-links"><strong>Related on the AnchorVaultCoin site:</strong> <a href="https://anchorvaultcoin.com/en/bitcoin-vault/">Related page</a> · <a href="https://anchorvaultcoin.com/en/faq/">FAQ</a></p>
-<nav class="related" aria-label="Read also"><p><strong>Read also</strong></p><ul><li><a href="https://blog.anchorvaultcoin.com/kriptoseyf-ili-apparatnyy-koshelek-en.html">Crypto Vault vs Hardware Wallet: Which One Do You Need?</a></li><li><a href="https://blog.anchorvaultcoin.com/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu-en.html">The seed phrase was stolen: what happens next and why the money cannot be recovered</a></li><li><a href="https://blog.anchorvaultcoin.com/otravlenie-adresa-en.html">Address poisoning: how copy-pasting from a wallet history cost a person $50 million.</a></li></ul></nav>
+<nav class="related" aria-label="Read also"><p><strong>Read also</strong></p><ul><li><a href="https://blog.anchorvaultcoin.com/lost-seed-phrase-built-crypto-vault.html">I lost my seed phrase in 2025, so I built a crypto vault</a></li><li><a href="https://blog.anchorvaultcoin.com/kriptoseyf-ili-apparatnyy-koshelek-en.html">Crypto Vault vs Hardware Wallet: Which One Do You Need?</a></li><li><a href="https://blog.anchorvaultcoin.com/ukrali-sid-frazu-chto-proishodit-dalshe-i-pochemu-en.html">The seed phrase was stolen: what happens next and why the money cannot be recovered</a></li></ul></nav>
 <div class="share">
-  <a class="share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fblog.anchorvaultcoin.com%2Fbitcoin-self-custody-four-tests.html&text=Bitcoin%20self-custody%3A%20four%20tests%20before%20you%20trust%20your%20setup%20%E2%80%94%20Freeze%2C%20theft%2C%20loss%2C%20heirs%3A%20four%20questions%20that%20show%20where%20your%20bitcoin%20setup%20breaks%2C%20what%20each%20tool%20really%20fixes%2C%20and%20a%20ten-minute%20drill%20for%20the%20family." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.11z"/></svg> X</a>
-  <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fblog.anchorvaultcoin.com%2Fbitcoin-self-custody-four-tests.html&text=Bitcoin%20self-custody%3A%20four%20tests%20before%20you%20trust%20your%20setup%20%E2%80%94%20Freeze%2C%20theft%2C%20loss%2C%20heirs%3A%20four%20questions%20that%20show%20where%20your%20bitcoin%20setup%20breaks%2C%20what%20each%20tool%20really%20fixes%2C%20and%20a%20ten-minute%20drill%20for%20the%20family." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M11.94 15.4l-.2 2.83c.29 0 .41-.12.56-.27l1.35-1.29 2.8 2.05c.51.29.88.141.02-.47l1.85-8.67c.17-.76-.28-1.06-.78-.88L4.4 13.1c-.75.29-.74.71-.13.9l3.5 1.098.12-5.11c.38-.25.73-.11.44.14z"/></svg> Telegram</a>
-  <a class="share-btn" href="https://api.whatsapp.com/send?text=Bitcoin%20self-custody%3A%20four%20tests%20before%20you%20trust%20your%20setup%20%E2%80%94%20Freeze%2C%20theft%2C%20loss%2C%20heirs%3A%20four%20questions%20that%20show%20where%20your%20bitcoin%20setup%20breaks%2C%20what%20each%20tool%20really%20fixes%2C%20and%20a%20ten-minute%20drill%20for%20the%20family.%20https%3A%2F%2Fblog.anchorvaultcoin.com%2Fbitcoin-self-custody-four-tests.html" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-  <a class="share-btn" href="https://www.reddit.com/submit?url=https%3A%2F%2Fblog.anchorvaultcoin.com%2Fbitcoin-self-custody-four-tests.html&title=Bitcoin%20self-custody%3A%20four%20tests%20before%20you%20trust%20your%20setup%20%E2%80%94%20Freeze%2C%20theft%2C%20loss%2C%20heirs%3A%20four%20questions%20that%20show%20where%20your%20bitcoin%20setup%20breaks%2C%20what%20each%20tool%20really%20fixes%2C%20and%20a%20ten-minute%20drill%20for%20the%20family." target="_blank" rel="noopener noreferrer">Reddit</a>
+  <a class="share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fblog.anchorvaultcoin.com%2Fbitcoin-self-custody-four-tests.html&text=Bitcoin%20self-custody%3A%20five%20tests%20before%20you%20trust%20your%20setup%20%E2%80%94%20Freeze%2C%20theft%2C%20loss%2C%20heirs%2C%20restore%3A%20five%20questions%20that%20show%20where%20your%20bitcoin%20setup%20breaks%2C%20what%20each%20tool%20really%20fixes%2C%20and%20a%20ten-minute%20drill%20for%20the%20family." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.11z"/></svg> X</a>
+  <a class="share-btn" href="https://t.me/share/url?url=https%3A%2F%2Fblog.anchorvaultcoin.com%2Fbitcoin-self-custody-four-tests.html&text=Bitcoin%20self-custody%3A%20five%20tests%20before%20you%20trust%20your%20setup%20%E2%80%94%20Freeze%2C%20theft%2C%20loss%2C%20heirs%2C%20restore%3A%20five%20questions%20that%20show%20where%20your%20bitcoin%20setup%20breaks%2C%20what%20each%20tool%20really%20fixes%2C%20and%20a%20ten-minute%20drill%20for%20the%20family." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M11.94 15.4l-.2 2.83c.29 0 .41-.12.56-.27l1.35-1.29 2.8 2.05c.51.29.88.141.02-.47l1.85-8.67c.17-.76-.28-1.06-.78-.88L4.4 13.1c-.75.29-.74.71-.13.9l3.5 1.098.12-5.11c.38-.25.73-.11.44.14z"/></svg> Telegram</a>
+  <a class="share-btn" href="https://api.whatsapp.com/send?text=Bitcoin%20self-custody%3A%20five%20tests%20before%20you%20trust%20your%20setup%20%E2%80%94%20Freeze%2C%20theft%2C%20loss%2C%20heirs%2C%20restore%3A%20five%20questions%20that%20show%20where%20your%20bitcoin%20setup%20breaks%2C%20what%20each%20tool%20really%20fixes%2C%20and%20a%20ten-minute%20drill%20for%20the%20family.%20https%3A%2F%2Fblog.anchorvaultcoin.com%2Fbitcoin-self-custody-four-tests.html" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <a class="share-btn" href="https://www.reddit.com/submit?url=https%3A%2F%2Fblog.anchorvaultcoin.com%2Fbitcoin-self-custody-four-tests.html&title=Bitcoin%20self-custody%3A%20five%20tests%20before%20you%20trust%20your%20setup%20%E2%80%94%20Freeze%2C%20theft%2C%20loss%2C%20heirs%2C%20restore%3A%20five%20questions%20that%20show%20where%20your%20bitcoin%20setup%20breaks%2C%20what%20each%20tool%20really%20fixes%2C%20and%20a%20ten-minute%20drill%20for%20the%20family." target="_blank" rel="noopener noreferrer">Reddit</a>
   <button class="share-btn" onclick="navigator.clipboard.writeText('https://blog.anchorvaultcoin.com/bitcoin-self-custody-four-tests.html');this.textContent='Copied'" type="button">Copy link</button>
 </div>
 

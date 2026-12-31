@@ -1,17 +1,17 @@
 ---
-title: Bitcoin self-custody: four tests before you trust your setup
-description: Freeze, theft, loss, heirs: four questions that show where your bitcoin setup breaks, what each tool really fixes, and a ten-minute drill for the family.
+title: Bitcoin self-custody: five tests before you trust your setup
+description: Freeze, theft, loss, heirs, restore: five questions that show where your bitcoin setup breaks, what each tool really fixes, and a ten-minute drill for the family.
 date: 2026-12-29
 lang: en
 slug: bitcoin-self-custody-four-tests
 group: bitcoin-self-custody-four-tests
 ---
 
-![Bitcoin self-custody: four tests before you trust your setup](https://blog.anchorvaultcoin.com/img/bitcoin-self-custody-four-tests.jpg)
+![Bitcoin self-custody: five tests before you trust your setup](https://blog.anchorvaultcoin.com/img/bitcoin-self-custody-four-tests.jpg)
 
-Most self-custody advice ends with "write down your words and hide the paper". That's a start, but it answers only one question out of four.
+Most self-custody advice ends with "write down your words and hide the paper". That's a start, but it answers only one question out of five.
 
-Here are the four questions I ask about any bitcoin setup, including the one I build myself. You don't need special knowledge for this. You need ten minutes and an honest answer.
+Here are the five questions I ask about any bitcoin setup, including the one I build myself. You don't need special knowledge for this. You need ten minutes and an honest answer.
 
 ## 1. The freeze test
 
@@ -43,6 +43,16 @@ But look at what just happened to test two: there are now two places where the p
 
 These are two questions, and both matter. If nobody knows where the phrase is, the coins disappear with you. If a relative already knows the phrase, that relative already has your bitcoin. They're just being polite about it.
 
+## 5. The restore test
+
+**Have you ever brought the wallet back from the backup alone?**
+
+I asked Josh Guest what was missing here, and this is the answer. In Josh's experience, a first drill rarely breaks on the restore itself. It breaks on what the restore exposes. The backup turns out to be incomplete, and most often it's the passphrase that nobody wrote down. Or the instructions only make sense to the person who set everything up, and the family member gets stuck three steps in.
+
+"The drill's real job is finding that out on a calm day," Josh says. "The first one is where the gaps live."
+
+Two things I'd add. Write the passphrase down, but keep it apart from the seed words. And let someone in the family do the restore from your page while you sit next to them and say nothing. Use a separate wallet with a small amount, so nobody sees your real phrase. Wherever they stop and ask, the page has a hole.
+
 ## What each tool fixes, and what it doesn't
 
 | Setup | One secret is stolen | One secret is lost | Heirs | The price |
@@ -65,9 +75,9 @@ A few things people often learn too late:
 
 ## So which one is right?
 
-No setup passes all four tests for free. My advice is to start with the test that scares you most. If you rent a room and move often, it's probably loss. If people know you own bitcoin, it's theft. If you have children, it's heirs.
+No setup passes all five tests for free. My advice is to start with the test that scares you most. If you rent a room and move often, it's probably loss. If people know you own bitcoin, it's theft. If you have children, it's heirs.
 
-Fix that one first. Then run all four again, because the fix has moved something.
+Fix that one first. Then run all five again, because the fix has moved something.
 
 Small amounts don't need all of this at once. For many families, a 2-of-3 with clear notes is enough. The right setup is the one your family can still use without you.
 
@@ -75,7 +85,7 @@ Small amounts don't need all of this at once. For many families, a 2-of-3 with c
 
 Do it tonight, with one person you trust.
 
-1. Ask the four questions out loud. Write down the one where you went quiet.
+1. Ask the five questions out loud. Write down the one where you went quiet.
 2. Write one page for the family: what exists, where the device is, who to call. Don't put a single word of the phrase on that page.
 3. Add one rule to the page: nobody who calls, writes or offers help needs the phrase. Not support, not a bank, not a "recovery service".
 4. Restore the wallet from its backup, on the device itself, never on a website. Try it with a small amount first. A backup you've never tested is only a hope.
@@ -83,9 +93,9 @@ Do it tonight, with one person you trust.
 
 ## Conclusion
 
-Freeze, theft, loss, heirs. If you can answer all four without a pause, you're ahead of most people who hold bitcoin.
+Freeze, theft, loss, heirs, restore. If you can answer all five without a pause, you're ahead of most people who hold bitcoin.
 
 I should say where I stand. The second question bothered me enough to build a vault around it: AnchorVaultCoin uses the delay and cancel from the table above. So weigh my words with that in mind. A vault like mine doesn't replace a backup, and it isn't a plan for heirs.
 
-If you know a fifth test, tell me. I'll add it here with your name.
+If you know a sixth test, tell me. I'll add it here with your name, as I did with Josh's.
 
