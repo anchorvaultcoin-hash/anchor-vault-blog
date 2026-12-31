@@ -47,7 +47,9 @@ These are two questions, and both matter. If nobody knows where the phrase is, t
 
 **Have you ever brought the wallet back from the backup alone?**
 
-I asked Josh Guest what was missing here, and this is the answer. In Josh's experience, a first drill rarely breaks on the restore itself. It breaks on what the restore exposes. The backup turns out to be incomplete, and most often it's the passphrase that nobody wrote down. Or the instructions only make sense to the person who set everything up, and the family member gets stuck three steps in.
+I asked Josh Guest what was missing here, and this is the answer: can you rebuild the wallet from the backup alone, on a fresh device, with the original out of reach, and see the same balance? A backup that has never been restored is, in Josh's words, "a hope, not a plan".
+
+In Josh's experience, a first drill rarely breaks on the restore itself. It breaks on what the restore exposes. The backup turns out to be incomplete, and most often it's the passphrase that nobody wrote down. Or the instructions only make sense to the person who set everything up, and the family member gets stuck three steps in.
 
 "The drill's real job is finding that out on a calm day," Josh says. "The first one is where the gaps live."
 
