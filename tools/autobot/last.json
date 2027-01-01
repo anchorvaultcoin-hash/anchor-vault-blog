@@ -1,22 +1,22 @@
 {
- "topic": "exchange-hot-wallet",
- "image": "/home/runner/work/anchor-vault-blog/anchor-vault-blog/docs/img/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh.jpg",
- "image_url": "https://blog.anchorvaultcoin.com/img/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh.jpg",
+ "topic": "hack",
+ "image": "/home/runner/work/anchor-vault-blog/anchor-vault-blog/docs/img/zashchita-kriptovalyuty-ot-krazhi-uroki-komprometacii-zapier.jpg",
+ "image_url": "https://blog.anchorvaultcoin.com/img/zashchita-kriptovalyuty-ot-krazhi-uroki-komprometacii-zapier.jpg",
  "posts": {
   "ru": {
-   "title": "Защита криптовалюты от кражи: уроки взломов бирж",
-   "social": "Горячие кошельки бирж — лакомый кусок для хакеров. Разбираем реальные кейсы Bybit, WazirX и DMM Bitcoin, а также смотрим, как задержка вывода и аварийный адрес спасают активы. Читайте наш подробный разбор! 🛡️💼📈",
-   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh.html"
+   "title": "Защита криптовалюты от кражи: уроки компрометации Zapier",
+   "social": "🚨 Серьёзная утечка данных в Zapier, Datadog и сервисе ScyllaDB затронула API-ключи и конфигурации пользователей! 🔑 Хакеры находят новые пути к конфиденциальным данным. Что делать при компрометации учетных данных и как обезопасить средства? Читайте разбор от редакции! 🛡️",
+   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-komprometacii-zapier.html"
   },
   "en": {
-   "title": "Crypto Emergency Withdrawal & Vault Safety",
-   "social": "Hot wallets are prime targets for hackers. Analyzing Bybit, WazirX, and DMM Bitcoin cases, and seeing how delayed withdrawals and vaults save assets. Read our detailed breakdown! 🛡️💼📈",
-   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh-en.html"
+   "title": "Protect Crypto from Theft: Zapier Breach Lessons",
+   "social": "🚨 Major data breaches at Zapier, Datadog, and ScyllaDB impacted API keys and user configurations! 🔑 Hackers are finding new routes to sensitive data. What should you do during credential compromise and how can you keep your funds safe? Read our editorial breakdown! 🛡️",
+   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-komprometacii-zapier-en.html"
   },
   "zh": {
-   "title": "数字资产保险库：从交易所被黑看如何防止加密货币被盗",
-   "social": "交易所热钱包一直是黑客盯上的肥肉。本文解析 Bybit、WazirX 与 DMM Bitcoin 的真实入侵案例，揭示提现延迟与紧急地址如何保护资产安全。欢迎阅读深度剖析！🛡️💼📈",
-   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-vzlomov-birzh-zh.html"
+   "title": "防止加密货币被盗：Zapier数据泄露事件的教训",
+   "social": "🚨 Zapier、Datadog 和 ScyllaDB 严重数据泄露，影响多项 API 密钥和用户配置！🔑 黑客正寻找获取敏感数据的新途径。凭据泄露后该怎么办？如何保障资金安全？快来看看编辑部的深度解析！🛡️",
+   "url": "https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-komprometacii-zapier-zh.html"
   }
  }
 }

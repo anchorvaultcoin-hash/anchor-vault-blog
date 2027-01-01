@@ -4,11 +4,12 @@
   "dao-treasury",
   "exchange-hot-wallet"
  ],
- "last_date": "2026-12-30",
- "last_kind": "topic",
+ "last_date": "2027-01-01",
+ "last_kind": "hack",
  "hack_links": [
   "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
  ],
  "hack_names": [
   [
@@ -16,6 +17,18 @@
   ],
   [
    "Christmas"
+  ],
+  [
+   "Access",
+   "Breach",
+   "Compromised",
+   "Customer",
+   "Exposes",
+   "Have",
+   "Keys",
+   "Records",
+   "Tokens",
+   "Zapier"
   ]
  ]
 }

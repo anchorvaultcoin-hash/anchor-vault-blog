@@ -104,3 +104,6 @@
 - [Потерял сид-фразу и сделал криптосейф: история проекта](https://blog.anchorvaultcoin.com/poteryal-sid-frazu-istoriya-kriptoseyfa.html)
 - [I lost my seed phrase in 2025, so I built a crypto vault](https://blog.anchorvaultcoin.com/lost-seed-phrase-built-crypto-vault.html)
 - [丢失助记词之后，我做了一个加密保险库](https://blog.anchorvaultcoin.com/lost-seed-phrase-built-crypto-vault-zh.html)
+- [Защита криптовалюты от кражи: уроки компрометации Zapier](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-komprometacii-zapier.html)
+- [Protect Crypto from Theft: Zapier Breach Lessons](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-komprometacii-zapier-en.html)
+- [防止加密货币被盗：Zapier数据泄露事件的教训](https://blog.anchorvaultcoin.com/zashchita-kriptovalyuty-ot-krazhi-uroki-komprometacii-zapier-zh.html)
